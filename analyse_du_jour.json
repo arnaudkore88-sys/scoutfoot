@@ -1,11 +1,6 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "jours": {
-    "2026-12-03": {
-      "matchs": {},
-      "infos": {},
-      "combines": []
-    },
     "2026-12-04": {
       "matchs": {
         "Telstar - Groningen": [
@@ -364,7 +359,7 @@
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 62.6,
+            "proba": 62.5,
             "cote_estimee": 1.6
           },
           {
@@ -384,12 +379,12 @@
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 52.5,
+            "proba": 52.6,
             "cote_estimee": 1.9
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 37.4,
+            "proba": 37.5,
             "cote_estimee": 2.67
           },
           {
@@ -410,7 +405,7 @@
           {
             "marche": "Victoire West Ham",
             "proba": 12.6,
-            "cote_estimee": 7.94
+            "cote_estimee": 7.95
           },
           {
             "marche": "Score exact : 2-0",
@@ -426,18 +421,18 @@
           },
           {
             "marche": "Espanyol ou nul",
-            "proba": 69.3,
-            "cote_estimee": 1.44
+            "proba": 69.7,
+            "cote_estimee": 1.43
           },
           {
             "marche": "Alavés ou nul",
-            "proba": 65.5,
-            "cote_estimee": 1.53
+            "proba": 65.1,
+            "cote_estimee": 1.54
           },
           {
             "marche": "Alavés ou nul et moins de 3,5 buts",
-            "proba": 58.8,
-            "cote_estimee": 1.7
+            "proba": 58.5,
+            "cote_estimee": 1.71
           },
           {
             "marche": "But en 1re mi-temps",
@@ -451,13 +446,13 @@
           },
           {
             "marche": "1re équipe à marquer : Espanyol",
-            "proba": 43.4,
-            "cote_estimee": 2.3
+            "proba": 43.8,
+            "cote_estimee": 2.28
           },
           {
             "marche": "1re équipe à marquer : Alavés",
-            "proba": 40.3,
-            "cote_estimee": 2.48
+            "proba": 39.9,
+            "cote_estimee": 2.51
           },
           {
             "marche": "Les deux équipes marquent",
@@ -465,19 +460,19 @@
             "cote_estimee": 2.73
           },
           {
+            "marche": "Victoire Espanyol",
+            "proba": 34.9,
+            "cote_estimee": 2.87
+          },
+          {
             "marche": "Match nul",
             "proba": 34.8,
             "cote_estimee": 2.87
           },
           {
-            "marche": "Victoire Espanyol",
-            "proba": 34.5,
-            "cote_estimee": 2.9
-          },
-          {
             "marche": "Victoire Alavés",
-            "proba": 30.7,
-            "cote_estimee": 3.26
+            "proba": 30.3,
+            "cote_estimee": 3.3
           },
           {
             "marche": "Plus de 2,5 buts",
@@ -485,19 +480,19 @@
             "cote_estimee": 3.66
           },
           {
-            "marche": "Alavés gagne et plus de 1,5 but",
-            "proba": 17.5,
-            "cote_estimee": 5.7
-          },
-          {
             "marche": "Score exact : 0-0",
             "proba": 17.4,
             "cote_estimee": 5.76
           },
           {
+            "marche": "Alavés gagne et plus de 1,5 but",
+            "proba": 17.3,
+            "cote_estimee": 5.79
+          },
+          {
             "marche": "Plus de 3,5 buts",
             "proba": 11.1,
-            "cote_estimee": 9.01
+            "cote_estimee": 9.0
           }
         ],
         "Sporting CP - Marítimo": [
@@ -760,7 +755,7 @@
           "forme_ext": "DVNVN",
           "buts_attendus": [
             0.87,
-            0.94
+            0.95
           ],
           "scores": [
             [
@@ -773,7 +768,7 @@
             ],
             [
               "0-1",
-              14.3
+              14.4
             ]
           ],
           "explication": [
@@ -863,88 +858,6 @@
     },
     "2026-12-05": {
       "matchs": {
-        "Bristol City - Swansea": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 79.0,
-            "cote_estimee": 1.27
-          },
-          {
-            "marche": "Swansea ou nul",
-            "proba": 72.5,
-            "cote_estimee": 1.38
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 72.5,
-            "cote_estimee": 1.38
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 67.6,
-            "cote_estimee": 1.48
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 57.9,
-            "cote_estimee": 1.73
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 54.7,
-            "cote_estimee": 1.83
-          },
-          {
-            "marche": "1re équipe à marquer : Swansea",
-            "proba": 54.1,
-            "cote_estimee": 1.85
-          },
-          {
-            "marche": "Bristol City ou nul",
-            "proba": 53.7,
-            "cote_estimee": 1.86
-          },
-          {
-            "marche": "Victoire Swansea",
-            "proba": 46.3,
-            "cote_estimee": 2.16
-          },
-          {
-            "marche": "1re équipe à marquer : Bristol City",
-            "proba": 40.2,
-            "cote_estimee": 2.49
-          },
-          {
-            "marche": "Bristol City ou nul et moins de 3,5 buts",
-            "proba": 37.9,
-            "cote_estimee": 2.64
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 32.4,
-            "cote_estimee": 3.09
-          },
-          {
-            "marche": "Victoire Bristol City",
-            "proba": 27.5,
-            "cote_estimee": 3.63
-          },
-          {
-            "marche": "Match nul",
-            "proba": 26.1,
-            "cote_estimee": 3.83
-          },
-          {
-            "marche": "Bristol City gagne et plus de 1,5 but",
-            "proba": 21.5,
-            "cote_estimee": 4.65
-          },
-          {
-            "marche": "Score exact : 1-1",
-            "proba": 12.3,
-            "cote_estimee": 8.11
-          }
-        ],
         "Bolton - Blackburn": [
           {
             "marche": "Plus de 1,5 buts",
@@ -1009,7 +922,7 @@
           {
             "marche": "Bolton ou nul et moins de 3,5 buts",
             "proba": 35.9,
-            "cote_estimee": 2.79
+            "cote_estimee": 2.78
           },
           {
             "marche": "Bolton gagne et plus de 1,5 but",
@@ -1024,89 +937,89 @@
           {
             "marche": "Score exact : 1-1",
             "proba": 10.5,
-            "cote_estimee": 9.54
+            "cote_estimee": 9.53
           }
         ],
-        "Chelsea - Liverpool": [
+        "Bristol City - Swansea": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 87.5,
-            "cote_estimee": 1.14
+            "proba": 79.0,
+            "cote_estimee": 1.27
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 79.6,
-            "cote_estimee": 1.26
+            "proba": 72.5,
+            "cote_estimee": 1.38
           },
           {
-            "marche": "Liverpool ou nul",
-            "proba": 74.8,
-            "cote_estimee": 1.34
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 68.5,
-            "cote_estimee": 1.46
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 67.5,
-            "cote_estimee": 1.48
-          },
-          {
-            "marche": "1re équipe à marquer : Liverpool",
-            "proba": 57.8,
-            "cote_estimee": 1.73
+            "marche": "Swansea ou nul",
+            "proba": 72.4,
+            "cote_estimee": 1.38
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 52.9,
-            "cote_estimee": 1.89
+            "proba": 67.6,
+            "cote_estimee": 1.48
           },
           {
-            "marche": "Victoire Liverpool",
-            "proba": 52.4,
-            "cote_estimee": 1.91
+            "marche": "Les deux équipes marquent",
+            "proba": 57.9,
+            "cote_estimee": 1.73
           },
           {
-            "marche": "Chelsea ou nul",
-            "proba": 47.6,
-            "cote_estimee": 2.1
+            "marche": "Plus de 2,5 buts",
+            "proba": 54.7,
+            "cote_estimee": 1.83
+          },
+          {
+            "marche": "1re équipe à marquer : Swansea",
+            "proba": 54.1,
+            "cote_estimee": 1.85
+          },
+          {
+            "marche": "Bristol City ou nul",
+            "proba": 53.7,
+            "cote_estimee": 1.86
+          },
+          {
+            "marche": "Victoire Swansea",
+            "proba": 46.3,
+            "cote_estimee": 2.16
+          },
+          {
+            "marche": "1re équipe à marquer : Bristol City",
+            "proba": 40.3,
+            "cote_estimee": 2.48
+          },
+          {
+            "marche": "Bristol City ou nul et moins de 3,5 buts",
+            "proba": 37.9,
+            "cote_estimee": 2.64
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 47.1,
-            "cote_estimee": 2.12
+            "proba": 32.4,
+            "cote_estimee": 3.09
           },
           {
-            "marche": "1re équipe à marquer : Chelsea",
-            "proba": 39.3,
-            "cote_estimee": 2.55
-          },
-          {
-            "marche": "Chelsea ou nul et moins de 3,5 buts",
-            "proba": 27.3,
-            "cote_estimee": 3.67
-          },
-          {
-            "marche": "Victoire Chelsea",
-            "proba": 25.2,
-            "cote_estimee": 3.96
+            "marche": "Victoire Bristol City",
+            "proba": 27.6,
+            "cote_estimee": 3.63
           },
           {
             "marche": "Match nul",
-            "proba": 22.4,
-            "cote_estimee": 4.47
+            "proba": 26.1,
+            "cote_estimee": 3.83
           },
           {
-            "marche": "Chelsea gagne et plus de 1,5 but",
-            "proba": 21.8,
-            "cote_estimee": 4.59
+            "marche": "Bristol City gagne et plus de 1,5 but",
+            "proba": 21.5,
+            "cote_estimee": 4.64
           },
           {
             "marche": "Score exact : 1-1",
-            "proba": 9.5,
-            "cote_estimee": 10.54
+            "proba": 12.3,
+            "cote_estimee": 8.11
           }
         ],
         "Middlesbrough - Derby County": [
@@ -1178,7 +1091,7 @@
           {
             "marche": "Match nul",
             "proba": 16.3,
-            "cote_estimee": 6.13
+            "cote_estimee": 6.14
           },
           {
             "marche": "Score exact : 2-0",
@@ -1189,6 +1102,88 @@
             "marche": "Victoire Derby County",
             "proba": 6.6,
             "cote_estimee": 15.14
+          }
+        ],
+        "Chelsea - Liverpool": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 87.5,
+            "cote_estimee": 1.14
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 79.6,
+            "cote_estimee": 1.26
+          },
+          {
+            "marche": "Liverpool ou nul",
+            "proba": 74.8,
+            "cote_estimee": 1.34
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 68.6,
+            "cote_estimee": 1.46
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 67.5,
+            "cote_estimee": 1.48
+          },
+          {
+            "marche": "1re équipe à marquer : Liverpool",
+            "proba": 57.8,
+            "cote_estimee": 1.73
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 52.9,
+            "cote_estimee": 1.89
+          },
+          {
+            "marche": "Victoire Liverpool",
+            "proba": 52.4,
+            "cote_estimee": 1.91
+          },
+          {
+            "marche": "Chelsea ou nul",
+            "proba": 47.6,
+            "cote_estimee": 2.1
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 47.1,
+            "cote_estimee": 2.12
+          },
+          {
+            "marche": "1re équipe à marquer : Chelsea",
+            "proba": 39.3,
+            "cote_estimee": 2.55
+          },
+          {
+            "marche": "Chelsea ou nul et moins de 3,5 buts",
+            "proba": 27.2,
+            "cote_estimee": 3.67
+          },
+          {
+            "marche": "Victoire Chelsea",
+            "proba": 25.2,
+            "cote_estimee": 3.97
+          },
+          {
+            "marche": "Match nul",
+            "proba": 22.4,
+            "cote_estimee": 4.47
+          },
+          {
+            "marche": "Chelsea gagne et plus de 1,5 but",
+            "proba": 21.8,
+            "cote_estimee": 4.6
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 9.5,
+            "cote_estimee": 10.55
           }
         ],
         "Watford - Millwall": [
@@ -1276,83 +1271,83 @@
         "Santander - Deportivo": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 86.8,
+            "proba": 86.7,
             "cote_estimee": 1.15
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 79.0,
+            "proba": 78.9,
             "cote_estimee": 1.27
           },
           {
             "marche": "Santander ou nul",
-            "proba": 74.8,
-            "cote_estimee": 1.34
+            "proba": 74.3,
+            "cote_estimee": 1.35
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 67.3,
+            "proba": 67.2,
             "cote_estimee": 1.49
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 66.5,
+            "proba": 66.6,
             "cote_estimee": 1.5
           },
           {
             "marche": "1re équipe à marquer : Santander",
-            "proba": 57.7,
-            "cote_estimee": 1.73
+            "proba": 57.3,
+            "cote_estimee": 1.74
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 54.4,
-            "cote_estimee": 1.84
+            "proba": 54.5,
+            "cote_estimee": 1.83
           },
           {
             "marche": "Victoire Santander",
-            "proba": 52.2,
-            "cote_estimee": 1.92
+            "proba": 51.5,
+            "cote_estimee": 1.94
           },
           {
             "marche": "Deportivo ou nul",
-            "proba": 47.8,
-            "cote_estimee": 2.09
+            "proba": 48.5,
+            "cote_estimee": 2.06
           },
           {
             "marche": "Santander gagne et plus de 1,5 but",
-            "proba": 46.4,
-            "cote_estimee": 2.15
+            "proba": 45.8,
+            "cote_estimee": 2.18
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 45.6,
-            "cote_estimee": 2.19
+            "proba": 45.5,
+            "cote_estimee": 2.2
           },
           {
             "marche": "Santander ou nul et moins de 3,5 buts",
-            "proba": 39.9,
+            "proba": 39.8,
             "cote_estimee": 2.51
           },
           {
             "marche": "1re équipe à marquer : Deportivo",
-            "proba": 39.1,
-            "cote_estimee": 2.56
+            "proba": 39.5,
+            "cote_estimee": 2.53
           },
           {
             "marche": "Victoire Deportivo",
-            "proba": 25.2,
-            "cote_estimee": 3.97
+            "proba": 25.7,
+            "cote_estimee": 3.9
           },
           {
             "marche": "Match nul",
-            "proba": 22.7,
-            "cote_estimee": 4.41
+            "proba": 22.8,
+            "cote_estimee": 4.39
           },
           {
             "marche": "Score exact : 1-1",
             "proba": 9.8,
-            "cote_estimee": 10.25
+            "cote_estimee": 10.19
           }
         ],
         "Monza - Como 1907": [
@@ -1413,7 +1408,7 @@
           },
           {
             "marche": "Monza ou nul et moins de 3,5 buts",
-            "proba": 15.6,
+            "proba": 15.5,
             "cote_estimee": 6.43
           },
           {
@@ -1424,7 +1419,7 @@
           {
             "marche": "Score exact : 0-2",
             "proba": 9.7,
-            "cote_estimee": 10.28
+            "cote_estimee": 10.29
           },
           {
             "marche": "Victoire Monza",
@@ -1434,89 +1429,7 @@
           {
             "marche": "Monza gagne et plus de 1,5 but",
             "proba": 7.1,
-            "cote_estimee": 14.14
-          }
-        ],
-        "Leverkusen - M'gladbach": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 94.2,
-            "cote_estimee": 1.06
-          },
-          {
-            "marche": "Leverkusen ou nul",
-            "proba": 92.2,
-            "cote_estimee": 1.08
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 86.8,
-            "cote_estimee": 1.15
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 82.7,
-            "cote_estimee": 1.21
-          },
-          {
-            "marche": "Victoire Leverkusen",
-            "proba": 80.4,
-            "cote_estimee": 1.24
-          },
-          {
-            "marche": "Leverkusen gagne et plus de 1,5 but",
-            "proba": 76.9,
-            "cote_estimee": 1.3
-          },
-          {
-            "marche": "1re équipe à marquer : Leverkusen",
-            "proba": 74.8,
-            "cote_estimee": 1.34
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 65.8,
-            "cote_estimee": 1.52
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 64.7,
-            "cote_estimee": 1.55
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 34.2,
-            "cote_estimee": 2.92
-          },
-          {
-            "marche": "Leverkusen ou nul et moins de 3,5 buts",
-            "proba": 30.1,
-            "cote_estimee": 3.32
-          },
-          {
-            "marche": "1re équipe à marquer : M'gladbach",
-            "proba": 24.0,
-            "cote_estimee": 4.16
-          },
-          {
-            "marche": "M'gladbach ou nul",
-            "proba": 19.6,
-            "cote_estimee": 5.1
-          },
-          {
-            "marche": "Match nul",
-            "proba": 11.8,
-            "cote_estimee": 8.48
-          },
-          {
-            "marche": "Score exact : 3-1",
-            "proba": 8.0,
-            "cote_estimee": 12.49
-          },
-          {
-            "marche": "Victoire M'gladbach",
-            "proba": 7.8,
-            "cote_estimee": 12.8
+            "cote_estimee": 14.13
           }
         ],
         "Augsburg - 1. FC Köln": [
@@ -1682,42 +1595,91 @@
             "proba": 7.0,
             "cote_estimee": 14.38
           }
+        ],
+        "Union Berlin - HSV": [
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 75.5,
+            "cote_estimee": 1.32
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 72.6,
+            "cote_estimee": 1.38
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 67.7,
+            "cote_estimee": 1.48
+          },
+          {
+            "marche": "Union Berlin ou nul",
+            "proba": 67.6,
+            "cote_estimee": 1.48
+          },
+          {
+            "marche": "HSV ou nul",
+            "proba": 61.3,
+            "cote_estimee": 1.63
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 52.1,
+            "cote_estimee": 1.92
+          },
+          {
+            "marche": "Union Berlin ou nul et moins de 3,5 buts",
+            "proba": 51.2,
+            "cote_estimee": 1.95
+          },
+          {
+            "marche": "1re équipe à marquer : Union Berlin",
+            "proba": 48.3,
+            "cote_estimee": 2.07
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 46.0,
+            "cote_estimee": 2.18
+          },
+          {
+            "marche": "1re équipe à marquer : HSV",
+            "proba": 43.6,
+            "cote_estimee": 2.3
+          },
+          {
+            "marche": "Victoire Union Berlin",
+            "proba": 38.7,
+            "cote_estimee": 2.59
+          },
+          {
+            "marche": "Victoire HSV",
+            "proba": 32.4,
+            "cote_estimee": 3.08
+          },
+          {
+            "marche": "Union Berlin gagne et plus de 1,5 but",
+            "proba": 29.0,
+            "cote_estimee": 3.45
+          },
+          {
+            "marche": "Match nul",
+            "proba": 28.9,
+            "cote_estimee": 3.46
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 24.5,
+            "cote_estimee": 4.08
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 13.8,
+            "cote_estimee": 7.26
+          }
         ]
       },
       "infos": {
-        "Bristol City - Swansea": {
-          "heure": "2026-12-05T12:30:00Z",
-          "ligue": "Championship",
-          "dom": "Bristol City",
-          "ext": "Swansea",
-          "logo_dom": "https://crests.football-data.org/387.png",
-          "logo_ext": "https://crests.football-data.org/72.png",
-          "forme_dom": "DDDND",
-          "forme_ext": "DDNDV",
-          "buts_attendus": [
-            1.22,
-            1.65
-          ],
-          "scores": [
-            [
-              "1-1",
-              12.3
-            ],
-            [
-              "1-2",
-              9.4
-            ],
-            [
-              "0-1",
-              8.4
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Bristol City 0V 1N 4D, Swansea 1V 1N 3D.",
-            "Bristol City marque peu; Bristol City encaisse beaucoup; Swansea marque plus que la moyenne.",
-            "Swansea est favori (1,6 but attendu contre 1,2) malgré le déplacement."
-          ]
-        },
         "Bolton - Blackburn": {
           "heure": "2026-12-05T12:30:00Z",
           "ligue": "Championship",
@@ -1751,37 +1713,37 @@
             "Match équilibré (1,7 - 1,7 buts attendus)."
           ]
         },
-        "Chelsea - Liverpool": {
+        "Bristol City - Swansea": {
           "heure": "2026-12-05T12:30:00Z",
-          "ligue": "Premier League",
-          "dom": "Chelsea",
-          "ext": "Liverpool",
-          "logo_dom": "https://crests.football-data.org/61.png",
-          "logo_ext": "https://crests.football-data.org/64.png",
-          "forme_dom": "VDDDV",
-          "forme_ext": "VVVNV",
+          "ligue": "Championship",
+          "dom": "Bristol City",
+          "ext": "Swansea",
+          "logo_dom": "https://crests.football-data.org/387.png",
+          "logo_ext": "https://crests.football-data.org/72.png",
+          "forme_dom": "DDDND",
+          "forme_ext": "DDNDV",
           "buts_attendus": [
-            1.43,
-            2.1
+            1.23,
+            1.65
           ],
           "scores": [
             [
               "1-1",
-              9.5
+              12.3
             ],
             [
               "1-2",
-              9.2
+              9.4
             ],
             [
-              "2-2",
-              6.6
+              "0-1",
+              8.4
             ]
           ],
           "explication": [
-            "Forme sur les 5 derniers matchs : Chelsea 2V 0N 3D, Liverpool 4V 1N 0D.",
-            "Chelsea encaisse beaucoup; Liverpool marque plus que la moyenne; Liverpool encaisse peu.",
-            "Liverpool est favori (2,1 buts attendus contre 1,4) malgré le déplacement."
+            "Forme sur les 5 derniers matchs : Bristol City 0V 1N 4D, Swansea 1V 1N 3D.",
+            "Bristol City marque peu; Bristol City encaisse beaucoup; Swansea marque plus que la moyenne.",
+            "Swansea est favori (1,6 but attendu contre 1,2) malgré le déplacement."
           ]
         },
         "Middlesbrough - Derby County": {
@@ -1815,6 +1777,39 @@
             "Forme sur les 5 derniers matchs : Middlesbrough 2V 1N 2D, Derby County 1V 1N 3D.",
             "Middlesbrough encaisse peu; Derby County marque peu; Derby County encaisse beaucoup.",
             "Middlesbrough est favori (2,4 buts attendus contre 0,6), aidé par le terrain."
+          ]
+        },
+        "Chelsea - Liverpool": {
+          "heure": "2026-12-05T12:30:00Z",
+          "ligue": "Premier League",
+          "dom": "Chelsea",
+          "ext": "Liverpool",
+          "logo_dom": "https://crests.football-data.org/61.png",
+          "logo_ext": "https://crests.football-data.org/64.png",
+          "forme_dom": "VDDDV",
+          "forme_ext": "VVVNV",
+          "buts_attendus": [
+            1.43,
+            2.11
+          ],
+          "scores": [
+            [
+              "1-1",
+              9.5
+            ],
+            [
+              "1-2",
+              9.2
+            ],
+            [
+              "2-2",
+              6.6
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Chelsea 2V 0N 3D, Liverpool 4V 1N 0D.",
+            "Chelsea encaisse beaucoup; Liverpool marque plus que la moyenne; Liverpool encaisse peu.",
+            "Liverpool est favori (2,1 buts attendus contre 1,4) malgré le déplacement."
           ]
         },
         "Watford - Millwall": {
@@ -1860,8 +1855,8 @@
           "forme_dom": "VDVVV",
           "forme_ext": "DVNDD",
           "buts_attendus": [
-            2.07,
-            1.4
+            2.05,
+            1.41
           ],
           "scores": [
             [
@@ -1874,13 +1869,13 @@
             ],
             [
               "2-0",
-              6.7
+              6.6
             ]
           ],
           "explication": [
             "Forme sur les 5 derniers matchs : Santander 4V 0N 1D, Deportivo 1V 1N 3D.",
             "Santander encaisse beaucoup; Deportivo marque peu; Deportivo encaisse beaucoup.",
-            "Santander est favori (2,1 buts attendus contre 1,4), aidé par le terrain."
+            "Santander est favori (2,0 buts attendus contre 1,4), aidé par le terrain."
           ]
         },
         "Monza - Como 1907": {
@@ -1914,39 +1909,6 @@
             "Forme sur les 5 derniers matchs : Monza 1V 0N 4D, Como 1907 4V 0N 1D.",
             "Monza encaisse beaucoup; Como 1907 marque plus que la moyenne; Como 1907 encaisse peu.",
             "Como 1907 est favori (2,8 buts attendus contre 0,9) malgré le déplacement."
-          ]
-        },
-        "Leverkusen - M'gladbach": {
-          "heure": "2026-12-05T14:30:00Z",
-          "ligue": "Bundesliga",
-          "dom": "Leverkusen",
-          "ext": "M'gladbach",
-          "logo_dom": "https://crests.football-data.org/3.png",
-          "logo_ext": "https://crests.football-data.org/18.png",
-          "forme_dom": "DDVVV",
-          "forme_ext": "VNDDN",
-          "buts_attendus": [
-            3.41,
-            1.1
-          ],
-          "scores": [
-            [
-              "3-1",
-              8.0
-            ],
-            [
-              "3-0",
-              7.3
-            ],
-            [
-              "2-1",
-              7.0
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Leverkusen 3V 0N 2D, M'gladbach 1V 2N 2D.",
-            "Leverkusen marque plus que la moyenne; M'gladbach encaisse beaucoup.",
-            "Leverkusen est favori (3,4 buts attendus contre 1,1), aidé par le terrain."
           ]
         },
         "Augsburg - 1. FC Köln": {
@@ -2014,6 +1976,39 @@
             "RB Leipzig marque plus que la moyenne; Mainz encaisse beaucoup.",
             "RB Leipzig est favori (3,7 buts attendus contre 1,5), aidé par le terrain."
           ]
+        },
+        "Union Berlin - HSV": {
+          "heure": "2026-12-05T14:30:00Z",
+          "ligue": "Bundesliga",
+          "dom": "Union Berlin",
+          "ext": "HSV",
+          "logo_dom": "https://crests.football-data.org/28.png",
+          "logo_ext": "https://crests.football-data.org/7.png",
+          "forme_dom": "NNDDD",
+          "forme_ext": "DDVDN",
+          "buts_attendus": [
+            1.32,
+            1.19
+          ],
+          "scores": [
+            [
+              "1-1",
+              13.8
+            ],
+            [
+              "1-0",
+              9.7
+            ],
+            [
+              "0-0",
+              9.1
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Union Berlin 0V 2N 3D, HSV 1V 1N 3D.",
+            "Union Berlin marque peu; Union Berlin encaisse beaucoup; HSV marque peu.",
+            "Match équilibré (1,3 - 1,2 buts attendus)."
+          ]
         }
       },
       "combines": [
@@ -2038,25 +2033,25 @@
         },
         {
           "taille": 4,
-          "proba": 60.1,
-          "cote_estimee": 1.66,
+          "proba": 60.0,
+          "cote_estimee": 1.67,
           "selections": [
             "RB Leipzig - Mainz : Plus de 2,5 buts (89.1 %)",
             "Monza - Como 1907 : Plus de 1,5 buts (88.8 %)",
             "Chelsea - Liverpool : Plus de 1,5 buts (87.5 %)",
-            "Santander - Deportivo : Plus de 1,5 buts (86.8 %)"
+            "Santander - Deportivo : Plus de 1,5 buts (86.7 %)"
           ]
         },
         {
           "taille": 5,
-          "proba": 52.2,
-          "cote_estimee": 1.92,
+          "proba": 51.8,
+          "cote_estimee": 1.93,
           "selections": [
             "RB Leipzig - Mainz : Plus de 2,5 buts (89.1 %)",
             "Monza - Como 1907 : Plus de 1,5 buts (88.8 %)",
             "Chelsea - Liverpool : Plus de 1,5 buts (87.5 %)",
-            "Santander - Deportivo : Plus de 1,5 buts (86.8 %)",
-            "Leverkusen - M'gladbach : But en 1re mi-temps (86.8 %)"
+            "Santander - Deportivo : Plus de 1,5 buts (86.7 %)",
+            "Augsburg - 1. FC Köln : Plus de 1,5 buts (86.3 %)"
           ]
         }
       ]
@@ -2072,7 +2067,7 @@
           {
             "marche": "But en 1re mi-temps",
             "proba": 82.3,
-            "cote_estimee": 1.21
+            "cote_estimee": 1.22
           },
           {
             "marche": "Plus de 2,5 buts",
@@ -2081,7 +2076,7 @@
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 73.6,
+            "proba": 73.5,
             "cote_estimee": 1.36
           },
           {
@@ -2096,8 +2091,8 @@
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 53.7,
-            "cote_estimee": 1.86
+            "proba": 53.6,
+            "cote_estimee": 1.87
           },
           {
             "marche": "1re équipe à marquer : Heerenveen",
@@ -2111,7 +2106,7 @@
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 46.3,
+            "proba": 46.4,
             "cote_estimee": 2.16
           },
           {
@@ -2131,7 +2126,7 @@
           },
           {
             "marche": "Heerenveen ou nul et moins de 3,5 buts",
-            "proba": 29.0,
+            "proba": 29.1,
             "cote_estimee": 3.44
           },
           {
@@ -2142,7 +2137,7 @@
           {
             "marche": "Score exact : 1-1",
             "proba": 8.5,
-            "cote_estimee": 11.74
+            "cote_estimee": 11.73
           }
         ],
         "Genoa - Torino": [
@@ -2245,7 +2240,7 @@
           },
           {
             "marche": "Preston NE ou nul",
-            "proba": 67.6,
+            "proba": 67.7,
             "cote_estimee": 1.48
           },
           {
@@ -2285,7 +2280,7 @@
           },
           {
             "marche": "Victoire Burnley",
-            "proba": 32.4,
+            "proba": 32.3,
             "cote_estimee": 3.09
           },
           {
@@ -2317,12 +2312,12 @@
           },
           {
             "marche": "Elche ou nul",
-            "proba": 70.7,
+            "proba": 71.1,
             "cote_estimee": 1.41
           },
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 68.1,
+            "proba": 68.2,
             "cote_estimee": 1.47
           },
           {
@@ -2332,18 +2327,18 @@
           },
           {
             "marche": "Osasuna ou nul",
-            "proba": 59.5,
-            "cote_estimee": 1.68
+            "proba": 59.0,
+            "cote_estimee": 1.69
           },
           {
             "marche": "1re équipe à marquer : Elche",
-            "proba": 49.4,
-            "cote_estimee": 2.02
+            "proba": 49.8,
+            "cote_estimee": 2.01
           },
           {
             "marche": "Osasuna ou nul et moins de 3,5 buts",
-            "proba": 48.6,
-            "cote_estimee": 2.06
+            "proba": 48.2,
+            "cote_estimee": 2.07
           },
           {
             "marche": "Les deux équipes marquent",
@@ -2351,44 +2346,44 @@
             "cote_estimee": 2.11
           },
           {
-            "marche": "Plus de 2,5 buts",
-            "proba": 40.6,
-            "cote_estimee": 2.47
+            "marche": "Victoire Elche",
+            "proba": 41.0,
+            "cote_estimee": 2.44
           },
           {
-            "marche": "1re équipe à marquer : Osasuna",
+            "marche": "Plus de 2,5 buts",
             "proba": 40.6,
             "cote_estimee": 2.46
           },
           {
-            "marche": "Victoire Elche",
-            "proba": 40.5,
-            "cote_estimee": 2.47
+            "marche": "1re équipe à marquer : Osasuna",
+            "proba": 40.2,
+            "cote_estimee": 2.49
           },
           {
             "marche": "Match nul",
-            "proba": 30.2,
-            "cote_estimee": 3.31
+            "proba": 30.1,
+            "cote_estimee": 3.32
           },
           {
             "marche": "Victoire Osasuna",
-            "proba": 29.3,
-            "cote_estimee": 3.41
+            "proba": 28.9,
+            "cote_estimee": 3.46
           },
           {
             "marche": "Plus de 3,5 buts",
             "proba": 20.2,
-            "cote_estimee": 4.95
+            "cote_estimee": 4.94
           },
           {
             "marche": "Osasuna gagne et plus de 1,5 but",
-            "proba": 20.0,
-            "cote_estimee": 5.0
+            "proba": 19.7,
+            "cote_estimee": 5.08
           },
           {
             "marche": "Score exact : 1-1",
-            "proba": 14.2,
-            "cote_estimee": 7.06
+            "proba": 14.1,
+            "cote_estimee": 7.07
           }
         ],
         "Ajax - Utrecht": [
@@ -2409,12 +2404,12 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 79.5,
+            "proba": 79.4,
             "cote_estimee": 1.26
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 73.4,
+            "proba": 73.3,
             "cote_estimee": 1.36
           },
           {
@@ -2449,13 +2444,13 @@
           },
           {
             "marche": "1re équipe à marquer : Utrecht",
-            "proba": 35.3,
+            "proba": 35.2,
             "cote_estimee": 2.84
           },
           {
             "marche": "Ajax ou nul et moins de 3,5 buts",
-            "proba": 30.1,
-            "cote_estimee": 3.32
+            "proba": 30.2,
+            "cote_estimee": 3.31
           },
           {
             "marche": "Victoire Utrecht",
@@ -2470,7 +2465,7 @@
           {
             "marche": "Score exact : 2-1",
             "proba": 8.1,
-            "cote_estimee": 12.33
+            "cote_estimee": 12.32
           }
         ],
         "Go Ahead - Twente": [
@@ -2496,7 +2491,7 @@
           },
           {
             "marche": "1re équipe à marquer : Twente",
-            "proba": 76.3,
+            "proba": 76.2,
             "cote_estimee": 1.31
           },
           {
@@ -2506,7 +2501,7 @@
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 52.3,
+            "proba": 52.4,
             "cote_estimee": 1.91
           },
           {
@@ -2516,7 +2511,7 @@
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 47.7,
+            "proba": 47.6,
             "cote_estimee": 2.1
           },
           {
@@ -2536,7 +2531,7 @@
           },
           {
             "marche": "Match nul",
-            "proba": 14.0,
+            "proba": 14.1,
             "cote_estimee": 7.12
           },
           {
@@ -2552,7 +2547,89 @@
           {
             "marche": "Go Ahead gagne et plus de 1,5 but",
             "proba": 5.4,
-            "cote_estimee": 18.62
+            "cote_estimee": 18.61
+          }
+        ],
+        "Newcastle - Sunderland": [
+          {
+            "marche": "Newcastle ou nul",
+            "proba": 85.9,
+            "cote_estimee": 1.16
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 79.1,
+            "cote_estimee": 1.26
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 68.7,
+            "cote_estimee": 1.45
+          },
+          {
+            "marche": "Newcastle ou nul et moins de 3,5 buts",
+            "proba": 67.0,
+            "cote_estimee": 1.49
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 65.1,
+            "cote_estimee": 1.54
+          },
+          {
+            "marche": "1re équipe à marquer : Newcastle",
+            "proba": 64.1,
+            "cote_estimee": 1.56
+          },
+          {
+            "marche": "Victoire Newcastle",
+            "proba": 60.2,
+            "cote_estimee": 1.66
+          },
+          {
+            "marche": "Newcastle gagne et plus de 1,5 but",
+            "proba": 45.1,
+            "cote_estimee": 2.22
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 41.5,
+            "cote_estimee": 2.41
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 40.8,
+            "cote_estimee": 2.45
+          },
+          {
+            "marche": "Sunderland ou nul",
+            "proba": 39.8,
+            "cote_estimee": 2.51
+          },
+          {
+            "marche": "1re équipe à marquer : Sunderland",
+            "proba": 26.2,
+            "cote_estimee": 3.81
+          },
+          {
+            "marche": "Match nul",
+            "proba": 25.7,
+            "cote_estimee": 3.89
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 20.9,
+            "cote_estimee": 4.78
+          },
+          {
+            "marche": "Score exact : 1-0",
+            "proba": 15.1,
+            "cote_estimee": 6.62
+          },
+          {
+            "marche": "Victoire Sunderland",
+            "proba": 14.1,
+            "cote_estimee": 7.09
           }
         ],
         "Everton - Fulham": [
@@ -2573,7 +2650,7 @@
           },
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 58.0,
+            "proba": 58.1,
             "cote_estimee": 1.72
           },
           {
@@ -2598,7 +2675,7 @@
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 38.9,
+            "proba": 39.0,
             "cote_estimee": 2.57
           },
           {
@@ -2618,7 +2695,7 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 29.9,
+            "proba": 30.0,
             "cote_estimee": 3.34
           },
           {
@@ -2629,7 +2706,7 @@
           {
             "marche": "Score exact : 0-0",
             "proba": 15.9,
-            "cote_estimee": 6.3
+            "cote_estimee": 6.31
           },
           {
             "marche": "Plus de 3,5 buts",
@@ -2641,7 +2718,7 @@
           {
             "marche": "Plus de 1,5 buts",
             "proba": 93.9,
-            "cote_estimee": 1.07
+            "cote_estimee": 1.06
           },
           {
             "marche": "Lazio ou nul",
@@ -2695,23 +2772,23 @@
           },
           {
             "marche": "1re équipe à marquer : Atalanta",
-            "proba": 26.5,
+            "proba": 26.4,
             "cote_estimee": 3.78
           },
           {
             "marche": "Atalanta ou nul",
             "proba": 23.2,
-            "cote_estimee": 4.31
+            "cote_estimee": 4.32
           },
           {
             "marche": "Match nul",
             "proba": 13.3,
-            "cote_estimee": 7.49
+            "cote_estimee": 7.5
           },
           {
             "marche": "Victoire Atalanta",
             "proba": 9.8,
-            "cote_estimee": 10.16
+            "cote_estimee": 10.17
           },
           {
             "marche": "Score exact : 3-1",
@@ -2799,88 +2876,6 @@
             "marche": "Score exact : 1-1",
             "proba": 13.2,
             "cote_estimee": 7.55
-          }
-        ],
-        "Newcastle - Sunderland": [
-          {
-            "marche": "Newcastle ou nul",
-            "proba": 85.9,
-            "cote_estimee": 1.16
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 79.1,
-            "cote_estimee": 1.26
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 68.7,
-            "cote_estimee": 1.45
-          },
-          {
-            "marche": "Newcastle ou nul et moins de 3,5 buts",
-            "proba": 67.0,
-            "cote_estimee": 1.49
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 65.1,
-            "cote_estimee": 1.54
-          },
-          {
-            "marche": "1re équipe à marquer : Newcastle",
-            "proba": 64.1,
-            "cote_estimee": 1.56
-          },
-          {
-            "marche": "Victoire Newcastle",
-            "proba": 60.2,
-            "cote_estimee": 1.66
-          },
-          {
-            "marche": "Newcastle gagne et plus de 1,5 but",
-            "proba": 45.1,
-            "cote_estimee": 2.22
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 41.5,
-            "cote_estimee": 2.41
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 40.8,
-            "cote_estimee": 2.45
-          },
-          {
-            "marche": "Sunderland ou nul",
-            "proba": 39.8,
-            "cote_estimee": 2.51
-          },
-          {
-            "marche": "1re équipe à marquer : Sunderland",
-            "proba": 26.2,
-            "cote_estimee": 3.81
-          },
-          {
-            "marche": "Match nul",
-            "proba": 25.7,
-            "cote_estimee": 3.89
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 20.9,
-            "cote_estimee": 4.78
-          },
-          {
-            "marche": "Score exact : 1-0",
-            "proba": 15.1,
-            "cote_estimee": 6.62
-          },
-          {
-            "marche": "Victoire Sunderland",
-            "proba": 14.1,
-            "cote_estimee": 7.09
           }
         ]
       },
@@ -2994,13 +2989,13 @@
           "forme_dom": "DDNVN",
           "forme_ext": "VDDND",
           "buts_attendus": [
-            1.04,
-            1.27
+            1.03,
+            1.28
           ],
           "scores": [
             [
               "1-1",
-              14.2
+              14.1
             ],
             [
               "0-1",
@@ -3028,7 +3023,7 @@
           "forme_ext": "NDDDV",
           "buts_attendus": [
             2.72,
-            1.52
+            1.51
           ],
           "scores": [
             [
@@ -3061,7 +3056,7 @@
           "forme_ext": "VVNVV",
           "buts_attendus": [
             0.77,
-            2.8
+            2.79
           ],
           "scores": [
             [
@@ -3081,6 +3076,39 @@
             "Forme sur les 5 derniers matchs : Go Ahead 2V 0N 3D, Twente 4V 1N 0D.",
             "Go Ahead marque peu; Go Ahead encaisse beaucoup; Twente marque plus que la moyenne.",
             "Twente est favori (2,8 buts attendus contre 0,8) malgré le déplacement."
+          ]
+        },
+        "Newcastle - Sunderland": {
+          "heure": "2026-12-06T14:00:00Z",
+          "ligue": "Premier League",
+          "dom": "Newcastle",
+          "ext": "Sunderland",
+          "logo_dom": "https://crests.football-data.org/67.png",
+          "logo_ext": "https://crests.football-data.org/71.png",
+          "forme_dom": "DNNVV",
+          "forme_ext": "DVNDD",
+          "buts_attendus": [
+            1.66,
+            0.68
+          ],
+          "scores": [
+            [
+              "1-0",
+              15.1
+            ],
+            [
+              "2-0",
+              13.3
+            ],
+            [
+              "1-1",
+              11.7
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Newcastle 2V 2N 1D, Sunderland 1V 1N 3D.",
+            "Sunderland marque peu; Sunderland encaisse beaucoup.",
+            "Newcastle est favori (1,7 but attendu contre 0,7), aidé par le terrain."
           ]
         },
         "Everton - Fulham": {
@@ -3181,39 +3209,6 @@
             "Troyes marque peu; Troyes encaisse beaucoup.",
             "Olympique Lyon est favori (1,5 but attendu contre 1,0) malgré le déplacement."
           ]
-        },
-        "Newcastle - Sunderland": {
-          "heure": "2026-12-06T14:00:00Z",
-          "ligue": "Premier League",
-          "dom": "Newcastle",
-          "ext": "Sunderland",
-          "logo_dom": "https://crests.football-data.org/67.png",
-          "logo_ext": "https://crests.football-data.org/71.png",
-          "forme_dom": "DNNVV",
-          "forme_ext": "DVNDD",
-          "buts_attendus": [
-            1.66,
-            0.68
-          ],
-          "scores": [
-            [
-              "1-0",
-              15.1
-            ],
-            [
-              "2-0",
-              13.3
-            ],
-            [
-              "1-1",
-              11.7
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Newcastle 2V 2N 1D, Sunderland 1V 1N 3D.",
-            "Sunderland marque peu; Sunderland encaisse beaucoup.",
-            "Newcastle est favori (1,7 but attendu contre 0,7), aidé par le terrain."
-          ]
         }
       },
       "combines": [
@@ -3276,12 +3271,12 @@
           },
           {
             "marche": "Venezia FC ou nul",
-            "proba": 69.1,
+            "proba": 69.2,
             "cote_estimee": 1.45
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 66.9,
+            "proba": 67.0,
             "cote_estimee": 1.49
           },
           {
@@ -3311,7 +3306,7 @@
           },
           {
             "marche": "1re équipe à marquer : Sassuolo",
-            "proba": 42.2,
+            "proba": 42.1,
             "cote_estimee": 2.37
           },
           {
@@ -3321,13 +3316,13 @@
           },
           {
             "marche": "Victoire Sassuolo",
-            "proba": 30.9,
-            "cote_estimee": 3.24
+            "proba": 30.8,
+            "cote_estimee": 3.25
           },
           {
             "marche": "Venezia FC gagne et plus de 1,5 but",
             "proba": 29.7,
-            "cote_estimee": 3.37
+            "cote_estimee": 3.36
           },
           {
             "marche": "Match nul",
@@ -3348,7 +3343,7 @@
         "Fiorentina - Cagliari": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 78.4,
+            "proba": 78.5,
             "cote_estimee": 1.27
           },
           {
@@ -3358,7 +3353,7 @@
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 72.1,
+            "proba": 72.2,
             "cote_estimee": 1.39
           },
           {
@@ -3373,7 +3368,7 @@
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 55.4,
+            "proba": 55.5,
             "cote_estimee": 1.8
           },
           {
@@ -3384,7 +3379,7 @@
           {
             "marche": "Victoire Fiorentina",
             "proba": 52.8,
-            "cote_estimee": 1.9
+            "cote_estimee": 1.89
           },
           {
             "marche": "Fiorentina ou nul et moins de 3,5 buts",
@@ -3398,18 +3393,18 @@
           },
           {
             "marche": "Fiorentina gagne et plus de 1,5 but",
-            "proba": 43.3,
+            "proba": 43.4,
             "cote_estimee": 2.31
           },
           {
             "marche": "1re équipe à marquer : Cagliari",
-            "proba": 35.6,
+            "proba": 35.5,
             "cote_estimee": 2.81
           },
           {
             "marche": "Plus de 3,5 buts",
             "proba": 31.7,
-            "cote_estimee": 3.16
+            "cote_estimee": 3.15
           },
           {
             "marche": "Match nul",
@@ -3424,89 +3419,89 @@
           {
             "marche": "Score exact : 1-1",
             "proba": 12.0,
-            "cote_estimee": 8.36
+            "cote_estimee": 8.37
           }
         ],
         "Sevilla FC - Málaga": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 86.6,
-            "cote_estimee": 1.15
+            "proba": 86.5,
+            "cote_estimee": 1.16
           },
           {
             "marche": "Sevilla FC ou nul",
-            "proba": 79.9,
-            "cote_estimee": 1.25
+            "proba": 79.4,
+            "cote_estimee": 1.26
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 78.9,
+            "proba": 78.8,
             "cote_estimee": 1.27
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 67.0,
-            "cote_estimee": 1.49
+            "proba": 66.9,
+            "cote_estimee": 1.5
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 64.1,
+            "proba": 64.2,
             "cote_estimee": 1.56
           },
           {
             "marche": "1re équipe à marquer : Sevilla FC",
-            "proba": 61.8,
-            "cote_estimee": 1.62
+            "proba": 61.4,
+            "cote_estimee": 1.63
           },
           {
             "marche": "Victoire Sevilla FC",
-            "proba": 58.4,
-            "cote_estimee": 1.71
+            "proba": 57.8,
+            "cote_estimee": 1.73
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 54.7,
-            "cote_estimee": 1.83
+            "proba": 54.9,
+            "cote_estimee": 1.82
           },
           {
             "marche": "Sevilla FC gagne et plus de 1,5 but",
-            "proba": 52.1,
-            "cote_estimee": 1.92
+            "proba": 51.5,
+            "cote_estimee": 1.94
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 45.3,
-            "cote_estimee": 2.21
+            "proba": 45.1,
+            "cote_estimee": 2.22
           },
           {
             "marche": "Sevilla FC ou nul et moins de 3,5 buts",
             "proba": 42.5,
-            "cote_estimee": 2.35
+            "cote_estimee": 2.36
           },
           {
             "marche": "Málaga ou nul",
-            "proba": 41.6,
-            "cote_estimee": 2.4
+            "proba": 42.2,
+            "cote_estimee": 2.37
           },
           {
             "marche": "1re équipe à marquer : Málaga",
-            "proba": 35.0,
-            "cote_estimee": 2.86
+            "proba": 35.4,
+            "cote_estimee": 2.83
           },
           {
             "marche": "Match nul",
-            "proba": 21.4,
-            "cote_estimee": 4.66
+            "proba": 21.6,
+            "cote_estimee": 4.63
           },
           {
             "marche": "Victoire Málaga",
-            "proba": 20.1,
-            "cote_estimee": 4.96
+            "proba": 20.6,
+            "cote_estimee": 4.86
           },
           {
             "marche": "Score exact : 2-1",
             "proba": 9.6,
-            "cote_estimee": 10.41
+            "cote_estimee": 10.42
           }
         ],
         "Alverca - Moreirense": [
@@ -3669,8 +3664,8 @@
           "forme_dom": "VDNNV",
           "forme_ext": "NDDDD",
           "buts_attendus": [
-            2.21,
-            1.25
+            2.19,
+            1.26
           ],
           "scores": [
             [
@@ -3679,17 +3674,17 @@
             ],
             [
               "1-1",
-              9.4
+              9.5
             ],
             [
               "2-0",
-              7.7
+              7.6
             ]
           ],
           "explication": [
             "Forme sur les 5 derniers matchs : Sevilla FC 2V 2N 1D, Málaga 0V 1N 4D.",
             "Málaga encaisse beaucoup.",
-            "Sevilla FC est favori (2,2 buts attendus contre 1,2), aidé par le terrain."
+            "Sevilla FC est favori (2,2 buts attendus contre 1,3), aidé par le terrain."
           ]
         },
         "Alverca - Moreirense": {
@@ -3731,8 +3726,8 @@
           "proba": 67.9,
           "cote_estimee": 1.47,
           "selections": [
-            "Sevilla FC - Málaga : Plus de 1,5 buts (86.6 %)",
-            "Fiorentina - Cagliari : Plus de 1,5 buts (78.4 %)"
+            "Sevilla FC - Málaga : Plus de 1,5 buts (86.5 %)",
+            "Fiorentina - Cagliari : Plus de 1,5 buts (78.5 %)"
           ]
         },
         {
@@ -3740,18 +3735,18 @@
           "proba": 52.3,
           "cote_estimee": 1.91,
           "selections": [
-            "Sevilla FC - Málaga : Plus de 1,5 buts (86.6 %)",
-            "Fiorentina - Cagliari : Plus de 1,5 buts (78.4 %)",
+            "Sevilla FC - Málaga : Plus de 1,5 buts (86.5 %)",
+            "Fiorentina - Cagliari : Plus de 1,5 buts (78.5 %)",
             "Alverca - Moreirense : Moins de 3,5 buts (77.0 %)"
           ]
         },
         {
           "taille": 4,
-          "proba": 40.0,
+          "proba": 40.1,
           "cote_estimee": 2.5,
           "selections": [
-            "Sevilla FC - Málaga : Plus de 1,5 buts (86.6 %)",
-            "Fiorentina - Cagliari : Plus de 1,5 buts (78.4 %)",
+            "Sevilla FC - Málaga : Plus de 1,5 buts (86.5 %)",
+            "Fiorentina - Cagliari : Plus de 1,5 buts (78.5 %)",
             "Alverca - Moreirense : Moins de 3,5 buts (77.0 %)",
             "Venezia FC - Sassuolo : Moins de 3,5 buts (76.6 %)"
           ]
@@ -3778,12 +3773,12 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 72.4,
+            "proba": 72.3,
             "cote_estimee": 1.38
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 70.4,
+            "proba": 70.3,
             "cote_estimee": 1.42
           },
           {
@@ -3799,7 +3794,7 @@
           {
             "marche": "Plus de 3,5 buts",
             "proba": 51.7,
-            "cote_estimee": 1.93
+            "cote_estimee": 1.94
           },
           {
             "marche": "Viking gagne et plus de 1,5 but",
@@ -3829,7 +3824,7 @@
           {
             "marche": "Victoire Feyenoord",
             "proba": 25.2,
-            "cote_estimee": 3.97
+            "cote_estimee": 3.96
           },
           {
             "marche": "Match nul",
@@ -3839,7 +3834,7 @@
           {
             "marche": "Score exact : 2-1",
             "proba": 8.9,
-            "cote_estimee": 11.25
+            "cote_estimee": 11.24
           }
         ],
         "Villarreal - Sabah FK": [
@@ -3924,88 +3919,6 @@
             "cote_estimee": 10.39
           }
         ],
-        "West Brom - Cardiff": [
-          {
-            "marche": "West Brom ou nul",
-            "proba": 95.1,
-            "cote_estimee": 1.05
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 93.6,
-            "cote_estimee": 1.07
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 86.1,
-            "cote_estimee": 1.16
-          },
-          {
-            "marche": "Victoire West Brom",
-            "proba": 85.5,
-            "cote_estimee": 1.17
-          },
-          {
-            "marche": "West Brom gagne et plus de 1,5 but",
-            "proba": 81.4,
-            "cote_estimee": 1.23
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 81.3,
-            "cote_estimee": 1.23
-          },
-          {
-            "marche": "1re équipe à marquer : West Brom",
-            "proba": 79.5,
-            "cote_estimee": 1.26
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 63.8,
-            "cote_estimee": 1.57
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 56.1,
-            "cote_estimee": 1.78
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 36.2,
-            "cote_estimee": 2.76
-          },
-          {
-            "marche": "West Brom ou nul et moins de 3,5 buts",
-            "proba": 33.3,
-            "cote_estimee": 3.01
-          },
-          {
-            "marche": "1re équipe à marquer : Cardiff",
-            "proba": 19.2,
-            "cote_estimee": 5.2
-          },
-          {
-            "marche": "Cardiff ou nul",
-            "proba": 14.5,
-            "cote_estimee": 6.92
-          },
-          {
-            "marche": "Match nul",
-            "proba": 9.6,
-            "cote_estimee": 10.42
-          },
-          {
-            "marche": "Score exact : 3-0",
-            "proba": 9.1,
-            "cote_estimee": 10.93
-          },
-          {
-            "marche": "Victoire Cardiff",
-            "proba": 4.9,
-            "cote_estimee": 20.58
-          }
-        ],
         "Millwall - Sheffield Utd": [
           {
             "marche": "Sheffield Utd ou nul",
@@ -4045,7 +3958,7 @@
           {
             "marche": "Millwall ou nul",
             "proba": 46.8,
-            "cote_estimee": 2.13
+            "cote_estimee": 2.14
           },
           {
             "marche": "Plus de 2,5 buts",
@@ -4170,6 +4083,88 @@
             "cote_estimee": 6.92
           }
         ],
+        "West Brom - Cardiff": [
+          {
+            "marche": "West Brom ou nul",
+            "proba": 95.1,
+            "cote_estimee": 1.05
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 93.6,
+            "cote_estimee": 1.07
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 86.1,
+            "cote_estimee": 1.16
+          },
+          {
+            "marche": "Victoire West Brom",
+            "proba": 85.5,
+            "cote_estimee": 1.17
+          },
+          {
+            "marche": "West Brom gagne et plus de 1,5 but",
+            "proba": 81.4,
+            "cote_estimee": 1.23
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 81.3,
+            "cote_estimee": 1.23
+          },
+          {
+            "marche": "1re équipe à marquer : West Brom",
+            "proba": 79.5,
+            "cote_estimee": 1.26
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 63.8,
+            "cote_estimee": 1.57
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 56.1,
+            "cote_estimee": 1.78
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 36.2,
+            "cote_estimee": 2.76
+          },
+          {
+            "marche": "West Brom ou nul et moins de 3,5 buts",
+            "proba": 33.3,
+            "cote_estimee": 3.01
+          },
+          {
+            "marche": "1re équipe à marquer : Cardiff",
+            "proba": 19.3,
+            "cote_estimee": 5.19
+          },
+          {
+            "marche": "Cardiff ou nul",
+            "proba": 14.5,
+            "cote_estimee": 6.91
+          },
+          {
+            "marche": "Match nul",
+            "proba": 9.6,
+            "cote_estimee": 10.41
+          },
+          {
+            "marche": "Score exact : 3-0",
+            "proba": 9.1,
+            "cote_estimee": 10.94
+          },
+          {
+            "marche": "Victoire Cardiff",
+            "proba": 4.9,
+            "cote_estimee": 20.54
+          }
+        ],
         "Wrexham - Charlton": [
           {
             "marche": "Moins de 3,5 buts",
@@ -4188,8 +4183,8 @@
           },
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 60.1,
-            "cote_estimee": 1.66
+            "proba": 60.0,
+            "cote_estimee": 1.67
           },
           {
             "marche": "But en 1re mi-temps",
@@ -4224,12 +4219,12 @@
           {
             "marche": "Plus de 2,5 buts",
             "proba": 32.0,
-            "cote_estimee": 3.12
+            "cote_estimee": 3.13
           },
           {
             "marche": "Match nul",
             "proba": 31.2,
-            "cote_estimee": 3.21
+            "cote_estimee": 3.2
           },
           {
             "marche": "1re équipe à marquer : Charlton",
@@ -4280,7 +4275,7 @@
           },
           {
             "marche": "Victoire Swansea",
-            "proba": 64.6,
+            "proba": 64.5,
             "cote_estimee": 1.55
           },
           {
@@ -4295,7 +4290,7 @@
           },
           {
             "marche": "Swansea gagne et plus de 1,5 but",
-            "proba": 61.1,
+            "proba": 61.0,
             "cote_estimee": 1.64
           },
           {
@@ -4305,13 +4300,13 @@
           },
           {
             "marche": "Bolton ou nul",
-            "proba": 35.4,
+            "proba": 35.5,
             "cote_estimee": 2.82
           },
           {
             "marche": "1re équipe à marquer : Bolton",
-            "proba": 34.0,
-            "cote_estimee": 2.94
+            "proba": 34.1,
+            "cote_estimee": 2.93
           },
           {
             "marche": "Swansea ou nul et moins de 3,5 buts",
@@ -4321,17 +4316,17 @@
           {
             "marche": "Victoire Bolton",
             "proba": 17.8,
-            "cote_estimee": 5.62
+            "cote_estimee": 5.61
           },
           {
             "marche": "Match nul",
-            "proba": 17.6,
-            "cote_estimee": 5.67
+            "proba": 17.7,
+            "cote_estimee": 5.66
           },
           {
             "marche": "Score exact : 2-1",
             "proba": 8.1,
-            "cote_estimee": 12.35
+            "cote_estimee": 12.34
           }
         ],
         "Blackburn - Norwich": [
@@ -4382,12 +4377,12 @@
           },
           {
             "marche": "1re équipe à marquer : Blackburn",
-            "proba": 41.8,
-            "cote_estimee": 2.39
+            "proba": 41.7,
+            "cote_estimee": 2.4
           },
           {
             "marche": "Blackburn ou nul et moins de 3,5 buts",
-            "proba": 37.7,
+            "proba": 37.8,
             "cote_estimee": 2.65
           },
           {
@@ -4413,95 +4408,13 @@
           {
             "marche": "Score exact : 1-1",
             "proba": 12.1,
-            "cote_estimee": 8.26
-          }
-        ],
-        "Aston Villa - PSG": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 83.0,
-            "cote_estimee": 1.21
-          },
-          {
-            "marche": "PSG ou nul",
-            "proba": 78.3,
-            "cote_estimee": 1.28
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 75.7,
-            "cote_estimee": 1.32
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 61.5,
-            "cote_estimee": 1.63
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 60.9,
-            "cote_estimee": 1.64
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 60.3,
-            "cote_estimee": 1.66
-          },
-          {
-            "marche": "1re équipe à marquer : PSG",
-            "proba": 59.8,
-            "cote_estimee": 1.67
-          },
-          {
-            "marche": "Victoire PSG",
-            "proba": 54.9,
-            "cote_estimee": 1.82
-          },
-          {
-            "marche": "Aston Villa ou nul",
-            "proba": 45.1,
-            "cote_estimee": 2.22
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 38.5,
-            "cote_estimee": 2.6
-          },
-          {
-            "marche": "1re équipe à marquer : Aston Villa",
-            "proba": 35.9,
-            "cote_estimee": 2.79
-          },
-          {
-            "marche": "Aston Villa ou nul et moins de 3,5 buts",
-            "proba": 30.2,
-            "cote_estimee": 3.31
-          },
-          {
-            "marche": "Match nul",
-            "proba": 23.4,
-            "cote_estimee": 4.28
-          },
-          {
-            "marche": "Victoire Aston Villa",
-            "proba": 21.7,
-            "cote_estimee": 4.6
-          },
-          {
-            "marche": "Aston Villa gagne et plus de 1,5 but",
-            "proba": 17.5,
-            "cote_estimee": 5.73
-          },
-          {
-            "marche": "Score exact : 1-1",
-            "proba": 10.8,
-            "cote_estimee": 9.28
+            "cote_estimee": 8.25
           }
         ],
         "Napoli - Club Brugge": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 86.5,
+            "proba": 86.6,
             "cote_estimee": 1.16
           },
           {
@@ -4521,7 +4434,7 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 66.8,
+            "proba": 66.9,
             "cote_estimee": 1.5
           },
           {
@@ -4561,7 +4474,7 @@
           },
           {
             "marche": "Napoli ou nul et moins de 3,5 buts",
-            "proba": 37.8,
+            "proba": 37.7,
             "cote_estimee": 2.65
           },
           {
@@ -4578,6 +4491,88 @@
             "marche": "Score exact : 1-1",
             "proba": 10.1,
             "cote_estimee": 9.88
+          }
+        ],
+        "West Ham - Middlesbrough": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 75.4,
+            "cote_estimee": 1.33
+          },
+          {
+            "marche": "Middlesbrough ou nul",
+            "proba": 72.7,
+            "cote_estimee": 1.38
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 72.3,
+            "cote_estimee": 1.38
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 69.8,
+            "cote_estimee": 1.43
+          },
+          {
+            "marche": "West Ham ou nul",
+            "proba": 54.7,
+            "cote_estimee": 1.83
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 54.1,
+            "cote_estimee": 1.85
+          },
+          {
+            "marche": "1re équipe à marquer : Middlesbrough",
+            "proba": 53.3,
+            "cote_estimee": 1.87
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 49.7,
+            "cote_estimee": 2.01
+          },
+          {
+            "marche": "Victoire Middlesbrough",
+            "proba": 45.3,
+            "cote_estimee": 2.21
+          },
+          {
+            "marche": "West Ham ou nul et moins de 3,5 buts",
+            "proba": 41.1,
+            "cote_estimee": 2.44
+          },
+          {
+            "marche": "1re équipe à marquer : West Ham",
+            "proba": 39.7,
+            "cote_estimee": 2.52
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 27.7,
+            "cote_estimee": 3.61
+          },
+          {
+            "marche": "Match nul",
+            "proba": 27.4,
+            "cote_estimee": 3.65
+          },
+          {
+            "marche": "Victoire West Ham",
+            "proba": 27.3,
+            "cote_estimee": 3.66
+          },
+          {
+            "marche": "West Ham gagne et plus de 1,5 but",
+            "proba": 20.3,
+            "cote_estimee": 4.92
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 13.1,
+            "cote_estimee": 7.65
           }
         ]
       },
@@ -4648,39 +4643,6 @@
             "Villarreal est favori (2,3 buts attendus contre 1,1), aidé par le terrain."
           ]
         },
-        "West Brom - Cardiff": {
-          "heure": "2026-12-08T19:45:00Z",
-          "ligue": "Championship",
-          "dom": "West Brom",
-          "ext": "Cardiff",
-          "logo_dom": "https://crests.football-data.org/74.png",
-          "logo_ext": "https://crests.football-data.org/715.png",
-          "forme_dom": "NVNVV",
-          "forme_ext": "NVDDD",
-          "buts_attendus": [
-            3.53,
-            0.85
-          ],
-          "scores": [
-            [
-              "3-0",
-              9.1
-            ],
-            [
-              "4-0",
-              8.1
-            ],
-            [
-              "3-1",
-              7.8
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : West Brom 3V 2N 0D, Cardiff 1V 1N 3D.",
-            "West Brom marque plus que la moyenne; West Brom encaisse peu; Cardiff encaisse beaucoup.",
-            "West Brom est favori (3,5 buts attendus contre 0,9), aidé par le terrain."
-          ]
-        },
         "Millwall - Sheffield Utd": {
           "heure": "2026-12-08T19:45:00Z",
           "ligue": "Championship",
@@ -4745,6 +4707,39 @@
             "Forme sur les 5 derniers matchs : QPR 2V 3N 0D, Wolverhampton 3V 2N 0D.",
             "Wolverhampton encaisse peu.",
             "Match équilibré (1,1 - 1,1 buts attendus)."
+          ]
+        },
+        "West Brom - Cardiff": {
+          "heure": "2026-12-08T19:45:00Z",
+          "ligue": "Championship",
+          "dom": "West Brom",
+          "ext": "Cardiff",
+          "logo_dom": "https://crests.football-data.org/74.png",
+          "logo_ext": "https://crests.football-data.org/715.png",
+          "forme_dom": "NVNVV",
+          "forme_ext": "NVDDD",
+          "buts_attendus": [
+            3.53,
+            0.86
+          ],
+          "scores": [
+            [
+              "3-0",
+              9.1
+            ],
+            [
+              "4-0",
+              8.1
+            ],
+            [
+              "3-1",
+              7.8
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : West Brom 3V 2N 0D, Cardiff 1V 1N 3D.",
+            "West Brom marque plus que la moyenne; West Brom encaisse peu; Cardiff encaisse beaucoup.",
+            "West Brom est favori (3,5 buts attendus contre 0,9), aidé par le terrain."
           ]
         },
         "Wrexham - Charlton": {
@@ -4846,39 +4841,6 @@
             "Norwich est favori (1,7 but attendu contre 1,3) malgré le déplacement."
           ]
         },
-        "Aston Villa - PSG": {
-          "heure": "2026-12-08T20:00:00Z",
-          "ligue": "UEFA Champions League",
-          "dom": "Aston Villa",
-          "ext": "PSG",
-          "logo_dom": "https://crests.football-data.org/58.png",
-          "logo_ext": "https://crests.football-data.org/524.png",
-          "forme_dom": "NNDNV",
-          "forme_ext": "VVVNV",
-          "buts_attendus": [
-            1.18,
-            1.97
-          ],
-          "scores": [
-            [
-              "1-1",
-              10.8
-            ],
-            [
-              "1-2",
-              9.8
-            ],
-            [
-              "0-2",
-              8.3
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Aston Villa 1V 3N 1D, PSG 4V 1N 0D.",
-            "Aston Villa marque peu; Aston Villa encaisse peu; PSG marque plus que la moyenne.",
-            "PSG est favori (2,0 buts attendus contre 1,2) malgré le déplacement."
-          ]
-        },
         "Napoli - Club Brugge": {
           "heure": "2026-12-08T20:00:00Z",
           "ligue": "UEFA Champions League",
@@ -4910,6 +4872,39 @@
             "Forme sur les 5 derniers matchs : Napoli 1V 3N 1D, Club Brugge 3V 0N 2D.",
             "Match équilibré (1,9 - 1,5 buts attendus)."
           ]
+        },
+        "West Ham - Middlesbrough": {
+          "heure": "2026-12-08T20:00:00Z",
+          "ligue": "Championship",
+          "dom": "West Ham",
+          "ext": "Middlesbrough",
+          "logo_dom": "https://crests.football-data.org/563.png",
+          "logo_ext": "https://crests.football-data.org/343.png",
+          "forme_dom": "NDNDV",
+          "forme_ext": "DNVVD",
+          "buts_attendus": [
+            1.13,
+            1.53
+          ],
+          "scores": [
+            [
+              "1-1",
+              13.1
+            ],
+            [
+              "0-1",
+              9.7
+            ],
+            [
+              "1-2",
+              9.2
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : West Ham 1V 2N 2D, Middlesbrough 2V 1N 2D.",
+            "West Ham encaisse beaucoup; Middlesbrough encaisse peu.",
+            "Middlesbrough est favori (1,5 but attendu contre 1,1) malgré le déplacement."
+          ]
         }
       },
       "combines": [
@@ -4924,12 +4919,12 @@
         },
         {
           "taille": 3,
-          "proba": 67.2,
+          "proba": 67.3,
           "cote_estimee": 1.49,
           "selections": [
             "Viking - Feyenoord : Plus de 1,5 buts (89.5 %)",
             "Villarreal - Sabah FK : Plus de 1,5 buts (86.8 %)",
-            "Napoli - Club Brugge : Plus de 1,5 buts (86.5 %)"
+            "Napoli - Club Brugge : Plus de 1,5 buts (86.6 %)"
           ]
         },
         {
@@ -4939,18 +4934,18 @@
           "selections": [
             "Viking - Feyenoord : Plus de 1,5 buts (89.5 %)",
             "Villarreal - Sabah FK : Plus de 1,5 buts (86.8 %)",
-            "Napoli - Club Brugge : Plus de 1,5 buts (86.5 %)",
+            "Napoli - Club Brugge : Plus de 1,5 buts (86.6 %)",
             "West Brom - Cardiff : But en 1re mi-temps (86.1 %)"
           ]
         },
         {
           "taille": 5,
-          "proba": 49.7,
+          "proba": 49.8,
           "cote_estimee": 2.01,
           "selections": [
             "Viking - Feyenoord : Plus de 1,5 buts (89.5 %)",
             "Villarreal - Sabah FK : Plus de 1,5 buts (86.8 %)",
-            "Napoli - Club Brugge : Plus de 1,5 buts (86.5 %)",
+            "Napoli - Club Brugge : Plus de 1,5 buts (86.6 %)",
             "West Brom - Cardiff : But en 1re mi-temps (86.1 %)",
             "Wrexham - Charlton : Moins de 3,5 buts (85.9 %)"
           ]
@@ -5013,7 +5008,7 @@
           {
             "marche": "1re équipe à marquer : Real Betis",
             "proba": 31.9,
-            "cote_estimee": 3.14
+            "cote_estimee": 3.13
           },
           {
             "marche": "Match nul",
@@ -5038,7 +5033,7 @@
           {
             "marche": "Real Betis gagne et plus de 1,5 but",
             "proba": 12.6,
-            "cote_estimee": 7.94
+            "cote_estimee": 7.93
           }
         ],
         "Sl. Bratislava - Shaktar": [
@@ -5131,12 +5126,12 @@
           },
           {
             "marche": "Athletic ou nul",
-            "proba": 71.3,
+            "proba": 71.7,
             "cote_estimee": 1.4
           },
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 70.4,
+            "proba": 70.5,
             "cote_estimee": 1.42
           },
           {
@@ -5146,13 +5141,13 @@
           },
           {
             "marche": "Rayo Vallecano ou nul",
-            "proba": 58.1,
-            "cote_estimee": 1.72
+            "proba": 57.6,
+            "cote_estimee": 1.74
           },
           {
             "marche": "1re équipe à marquer : Athletic",
-            "proba": 50.7,
-            "cote_estimee": 1.97
+            "proba": 51.0,
+            "cote_estimee": 1.96
           },
           {
             "marche": "Les deux équipes marquent",
@@ -5161,48 +5156,48 @@
           },
           {
             "marche": "Rayo Vallecano ou nul et moins de 3,5 buts",
-            "proba": 46.3,
-            "cote_estimee": 2.16
+            "proba": 46.0,
+            "cote_estimee": 2.18
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 43.3,
+            "proba": 43.4,
             "cote_estimee": 2.31
           },
           {
             "marche": "Victoire Athletic",
-            "proba": 41.9,
-            "cote_estimee": 2.38
+            "proba": 42.4,
+            "cote_estimee": 2.36
           },
           {
             "marche": "1re équipe à marquer : Rayo Vallecano",
-            "proba": 40.4,
-            "cote_estimee": 2.48
+            "proba": 40.0,
+            "cote_estimee": 2.5
           },
           {
             "marche": "Match nul",
             "proba": 29.3,
-            "cote_estimee": 3.41
+            "cote_estimee": 3.42
           },
           {
             "marche": "Victoire Rayo Vallecano",
-            "proba": 28.7,
-            "cote_estimee": 3.48
+            "proba": 28.3,
+            "cote_estimee": 3.53
           },
           {
             "marche": "Plus de 3,5 buts",
             "proba": 22.4,
-            "cote_estimee": 4.47
+            "cote_estimee": 4.46
           },
           {
             "marche": "Rayo Vallecano gagne et plus de 1,5 but",
-            "proba": 20.2,
-            "cote_estimee": 4.95
+            "proba": 19.9,
+            "cote_estimee": 5.03
           },
           {
             "marche": "Score exact : 1-1",
             "proba": 13.9,
-            "cote_estimee": 7.19
+            "cote_estimee": 7.21
           }
         ],
         "Lincoln City - Stoke": [
@@ -5330,7 +5325,7 @@
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 42.1,
+            "proba": 42.0,
             "cote_estimee": 2.38
           },
           {
@@ -5361,7 +5356,7 @@
           {
             "marche": "Plus de 3,5 buts",
             "proba": 16.3,
-            "cote_estimee": 6.14
+            "cote_estimee": 6.15
           },
           {
             "marche": "Score exact : 1-0",
@@ -5413,7 +5408,7 @@
           {
             "marche": "Victoire Derby County",
             "proba": 42.5,
-            "cote_estimee": 2.35
+            "cote_estimee": 2.36
           },
           {
             "marche": "Plus de 2,5 buts",
@@ -5449,88 +5444,6 @@
             "marche": "Score exact : 1-1",
             "proba": 14.0,
             "cote_estimee": 7.12
-          }
-        ],
-        "Arsenal - Real Madrid": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 74.9,
-            "cote_estimee": 1.33
-          },
-          {
-            "marche": "Real Madrid ou nul",
-            "proba": 73.0,
-            "cote_estimee": 1.37
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 72.8,
-            "cote_estimee": 1.37
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 69.5,
-            "cote_estimee": 1.44
-          },
-          {
-            "marche": "Arsenal ou nul",
-            "proba": 54.5,
-            "cote_estimee": 1.83
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 53.5,
-            "cote_estimee": 1.87
-          },
-          {
-            "marche": "1re équipe à marquer : Real Madrid",
-            "proba": 53.5,
-            "cote_estimee": 1.87
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 49.1,
-            "cote_estimee": 2.04
-          },
-          {
-            "marche": "Victoire Real Madrid",
-            "proba": 45.5,
-            "cote_estimee": 2.2
-          },
-          {
-            "marche": "Arsenal ou nul et moins de 3,5 buts",
-            "proba": 41.2,
-            "cote_estimee": 2.42
-          },
-          {
-            "marche": "1re équipe à marquer : Arsenal",
-            "proba": 39.4,
-            "cote_estimee": 2.54
-          },
-          {
-            "marche": "Match nul",
-            "proba": 27.5,
-            "cote_estimee": 3.64
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 27.2,
-            "cote_estimee": 3.68
-          },
-          {
-            "marche": "Victoire Arsenal",
-            "proba": 27.0,
-            "cote_estimee": 3.7
-          },
-          {
-            "marche": "Arsenal gagne et plus de 1,5 but",
-            "proba": 20.0,
-            "cote_estimee": 5.01
-          },
-          {
-            "marche": "Score exact : 1-1",
-            "proba": 13.1,
-            "cote_estimee": 7.62
           }
         ],
         "Southampton - Burnley": [
@@ -5592,7 +5505,7 @@
           {
             "marche": "Burnley ou nul",
             "proba": 27.9,
-            "cote_estimee": 3.58
+            "cote_estimee": 3.59
           },
           {
             "marche": "1re équipe à marquer : Burnley",
@@ -5778,6 +5691,88 @@
             "proba": 12.0,
             "cote_estimee": 8.34
           }
+        ],
+        "RC Lens - Bodø/Glimt": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 82.7,
+            "cote_estimee": 1.21
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 75.5,
+            "cote_estimee": 1.32
+          },
+          {
+            "marche": "RC Lens ou nul",
+            "proba": 64.5,
+            "cote_estimee": 1.55
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 63.3,
+            "cote_estimee": 1.58
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 61.9,
+            "cote_estimee": 1.61
+          },
+          {
+            "marche": "Bodø/Glimt ou nul",
+            "proba": 61.0,
+            "cote_estimee": 1.64
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 60.4,
+            "cote_estimee": 1.66
+          },
+          {
+            "marche": "1re équipe à marquer : RC Lens",
+            "proba": 49.0,
+            "cote_estimee": 2.04
+          },
+          {
+            "marche": "1re équipe à marquer : Bodø/Glimt",
+            "proba": 46.6,
+            "cote_estimee": 2.15
+          },
+          {
+            "marche": "RC Lens ou nul et moins de 3,5 buts",
+            "proba": 40.3,
+            "cote_estimee": 2.48
+          },
+          {
+            "marche": "Victoire RC Lens",
+            "proba": 39.0,
+            "cote_estimee": 2.56
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 38.1,
+            "cote_estimee": 2.63
+          },
+          {
+            "marche": "Victoire Bodø/Glimt",
+            "proba": 35.5,
+            "cote_estimee": 2.81
+          },
+          {
+            "marche": "RC Lens gagne et plus de 1,5 but",
+            "proba": 32.8,
+            "cote_estimee": 3.05
+          },
+          {
+            "marche": "Match nul",
+            "proba": 25.4,
+            "cote_estimee": 3.93
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 11.6,
+            "cote_estimee": 8.64
+          }
         ]
       },
       "infos": {
@@ -5857,8 +5852,8 @@
           "forme_dom": "DVDDV",
           "forme_ext": "VVNDV",
           "buts_attendus": [
-            1.07,
-            1.34
+            1.06,
+            1.35
           ],
           "scores": [
             [
@@ -5867,7 +5862,7 @@
             ],
             [
               "0-1",
-              11.0
+              11.1
             ],
             [
               "0-0",
@@ -5877,7 +5872,7 @@
           "explication": [
             "Forme sur les 5 derniers matchs : Rayo Vallecano 2V 0N 3D, Athletic 3V 1N 1D.",
             "Rayo Vallecano marque peu; Athletic encaisse peu.",
-            "Athletic est favori (1,3 but attendu contre 1,1) malgré le déplacement."
+            "Athletic est favori (1,4 but attendu contre 1,1) malgré le déplacement."
           ]
         },
         "Lincoln City - Stoke": {
@@ -5966,7 +5961,7 @@
             ],
             [
               "1-0",
-              11.9
+              11.8
             ],
             [
               "0-0",
@@ -5977,39 +5972,6 @@
             "Forme sur les 5 derniers matchs : Derby County 1V 1N 3D, Bristol City 0V 1N 4D.",
             "Derby County marque peu; Derby County encaisse beaucoup; Bristol City marque peu.",
             "Derby County est favori (1,3 but attendu contre 1,0), aidé par le terrain."
-          ]
-        },
-        "Arsenal - Real Madrid": {
-          "heure": "2026-12-09T20:00:00Z",
-          "ligue": "UEFA Champions League",
-          "dom": "Arsenal",
-          "ext": "Real Madrid",
-          "logo_dom": "https://crests.football-data.org/57.png",
-          "logo_ext": "https://crests.football-data.org/86.png",
-          "forme_dom": "VNNNN",
-          "forme_ext": "VVVDV",
-          "buts_attendus": [
-            1.12,
-            1.52
-          ],
-          "scores": [
-            [
-              "1-1",
-              13.1
-            ],
-            [
-              "0-1",
-              9.9
-            ],
-            [
-              "1-2",
-              9.2
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Arsenal 1V 4N 0D, Real Madrid 4V 0N 1D.",
-            "Arsenal marque peu; Arsenal encaisse peu; Real Madrid marque plus que la moyenne.",
-            "Real Madrid est favori (1,5 but attendu contre 1,1) malgré le déplacement."
           ]
         },
         "Southampton - Burnley": {
@@ -6110,6 +6072,39 @@
             "PSV marque plus que la moyenne; PSV encaisse peu; Atleti encaisse peu.",
             "PSV est favori (1,7 but attendu contre 1,2), aidé par le terrain."
           ]
+        },
+        "RC Lens - Bodø/Glimt": {
+          "heure": "2026-12-09T20:00:00Z",
+          "ligue": "UEFA Champions League",
+          "dom": "RC Lens",
+          "ext": "Bodø/Glimt",
+          "logo_dom": "https://crests.football-data.org/546.png",
+          "logo_ext": "https://crests.football-data.org/5721.png",
+          "forme_dom": "DDNDV",
+          "forme_ext": "DVDNV",
+          "buts_attendus": [
+            1.6,
+            1.52
+          ],
+          "scores": [
+            [
+              "1-1",
+              11.6
+            ],
+            [
+              "2-1",
+              8.6
+            ],
+            [
+              "1-2",
+              8.2
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : RC Lens 1V 1N 3D, Bodø/Glimt 2V 1N 2D.",
+            "RC Lens marque peu; RC Lens encaisse beaucoup; Bodø/Glimt marque peu.",
+            "Match équilibré (1,6 - 1,5 buts attendus)."
+          ]
         }
       },
       "combines": [
@@ -6145,24 +6140,879 @@
         },
         {
           "taille": 5,
-          "proba": 41.1,
+          "proba": 41.2,
           "cote_estimee": 2.43,
           "selections": [
             "Lincoln City - Stoke : Moins de 3,5 buts (86.2 %)",
             "Preston NE - Portsmouth : Moins de 3,5 buts (83.7 %)",
             "Stuttgart - Lille : Moins de 3,5 buts (83.2 %)",
             "Southampton - Burnley : Plus de 1,5 buts (82.9 %)",
-            "Sl. Bratislava - Shaktar : Shaktar ou nul (82.6 %)"
+            "RC Lens - Bodø/Glimt : Plus de 1,5 buts (82.7 %)"
           ]
         }
       ]
+    },
+    "2026-12-10": {
+      "matchs": {},
+      "infos": {},
+      "combines": []
     }
   },
-  "matchs": {},
-  "infos": {},
-  "combines": [],
+  "matchs": {
+    "Telstar - Groningen": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 91.2,
+        "cote_estimee": 1.1
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 83.3,
+        "cote_estimee": 1.2
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 75.8,
+        "cote_estimee": 1.32
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 74.1,
+        "cote_estimee": 1.35
+      },
+      {
+        "marche": "Groningen ou nul",
+        "proba": 70.8,
+        "cote_estimee": 1.41
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 56.2,
+        "cote_estimee": 1.78
+      },
+      {
+        "marche": "1re équipe à marquer : Groningen",
+        "proba": 55.6,
+        "cote_estimee": 1.8
+      },
+      {
+        "marche": "Telstar ou nul",
+        "proba": 50.5,
+        "cote_estimee": 1.98
+      },
+      {
+        "marche": "Victoire Groningen",
+        "proba": 49.5,
+        "cote_estimee": 2.02
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 43.8,
+        "cote_estimee": 2.28
+      },
+      {
+        "marche": "1re équipe à marquer : Telstar",
+        "proba": 42.5,
+        "cote_estimee": 2.35
+      },
+      {
+        "marche": "Victoire Telstar",
+        "proba": 29.2,
+        "cote_estimee": 3.42
+      },
+      {
+        "marche": "Telstar gagne et plus de 1,5 but",
+        "proba": 26.6,
+        "cote_estimee": 3.76
+      },
+      {
+        "marche": "Telstar ou nul et moins de 3,5 buts",
+        "proba": 23.7,
+        "cote_estimee": 4.23
+      },
+      {
+        "marche": "Match nul",
+        "proba": 21.3,
+        "cote_estimee": 4.69
+      },
+      {
+        "marche": "Score exact : 1-2",
+        "proba": 8.2,
+        "cote_estimee": 12.19
+      }
+    ],
+    "Bayern - SC Paderborn": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 86.2,
+        "cote_estimee": 1.16
+      },
+      {
+        "marche": "Bayern ou nul",
+        "proba": 83.2,
+        "cote_estimee": 1.2
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 78.5,
+        "cote_estimee": 1.27
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 66.4,
+        "cote_estimee": 1.51
+      },
+      {
+        "marche": "1re équipe à marquer : Bayern",
+        "proba": 64.8,
+        "cote_estimee": 1.54
+      },
+      {
+        "marche": "Victoire Bayern",
+        "proba": 62.8,
+        "cote_estimee": 1.59
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 61.4,
+        "cote_estimee": 1.63
+      },
+      {
+        "marche": "Bayern gagne et plus de 1,5 but",
+        "proba": 55.9,
+        "cote_estimee": 1.79
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 55.5,
+        "cote_estimee": 1.8
+      },
+      {
+        "marche": "Bayern ou nul et moins de 3,5 buts",
+        "proba": 44.8,
+        "cote_estimee": 2.23
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 44.5,
+        "cote_estimee": 2.25
+      },
+      {
+        "marche": "SC Paderborn ou nul",
+        "proba": 37.2,
+        "cote_estimee": 2.69
+      },
+      {
+        "marche": "1re équipe à marquer : SC Paderborn",
+        "proba": 31.9,
+        "cote_estimee": 3.13
+      },
+      {
+        "marche": "Match nul",
+        "proba": 20.4,
+        "cote_estimee": 4.9
+      },
+      {
+        "marche": "Victoire SC Paderborn",
+        "proba": 16.8,
+        "cote_estimee": 5.95
+      },
+      {
+        "marche": "Score exact : 2-1",
+        "proba": 9.7,
+        "cote_estimee": 10.31
+      }
+    ],
+    "Bologna - Roma": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 87.4,
+        "cote_estimee": 1.14
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 79.5,
+        "cote_estimee": 1.26
+      },
+      {
+        "marche": "Roma ou nul",
+        "proba": 74.1,
+        "cote_estimee": 1.35
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 68.4,
+        "cote_estimee": 1.46
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 67.6,
+        "cote_estimee": 1.48
+      },
+      {
+        "marche": "1re équipe à marquer : Roma",
+        "proba": 57.3,
+        "cote_estimee": 1.75
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 53.1,
+        "cote_estimee": 1.88
+      },
+      {
+        "marche": "Victoire Roma",
+        "proba": 51.5,
+        "cote_estimee": 1.94
+      },
+      {
+        "marche": "Bologna ou nul",
+        "proba": 48.5,
+        "cote_estimee": 2.06
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 46.9,
+        "cote_estimee": 2.13
+      },
+      {
+        "marche": "1re équipe à marquer : Bologna",
+        "proba": 39.8,
+        "cote_estimee": 2.51
+      },
+      {
+        "marche": "Bologna ou nul et moins de 3,5 buts",
+        "proba": 27.7,
+        "cote_estimee": 3.61
+      },
+      {
+        "marche": "Victoire Bologna",
+        "proba": 25.9,
+        "cote_estimee": 3.85
+      },
+      {
+        "marche": "Match nul",
+        "proba": 22.6,
+        "cote_estimee": 4.43
+      },
+      {
+        "marche": "Bologna gagne et plus de 1,5 but",
+        "proba": 22.4,
+        "cote_estimee": 4.47
+      },
+      {
+        "marche": "Score exact : 1-1",
+        "proba": 9.6,
+        "cote_estimee": 10.45
+      }
+    ],
+    "Toulouse - PSG": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 87.7,
+        "cote_estimee": 1.14
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 79.9,
+        "cote_estimee": 1.25
+      },
+      {
+        "marche": "PSG ou nul",
+        "proba": 77.5,
+        "cote_estimee": 1.29
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 69.1,
+        "cote_estimee": 1.45
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 66.8,
+        "cote_estimee": 1.5
+      },
+      {
+        "marche": "1re équipe à marquer : PSG",
+        "proba": 60.0,
+        "cote_estimee": 1.67
+      },
+      {
+        "marche": "Victoire PSG",
+        "proba": 55.8,
+        "cote_estimee": 1.79
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 52.3,
+        "cote_estimee": 1.91
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 47.7,
+        "cote_estimee": 2.1
+      },
+      {
+        "marche": "Toulouse ou nul",
+        "proba": 44.2,
+        "cote_estimee": 2.26
+      },
+      {
+        "marche": "1re équipe à marquer : Toulouse",
+        "proba": 37.2,
+        "cote_estimee": 2.69
+      },
+      {
+        "marche": "Toulouse ou nul et moins de 3,5 buts",
+        "proba": 25.5,
+        "cote_estimee": 3.92
+      },
+      {
+        "marche": "Victoire Toulouse",
+        "proba": 22.5,
+        "cote_estimee": 4.44
+      },
+      {
+        "marche": "Match nul",
+        "proba": 21.6,
+        "cote_estimee": 4.62
+      },
+      {
+        "marche": "Toulouse gagne et plus de 1,5 but",
+        "proba": 19.4,
+        "cote_estimee": 5.16
+      },
+      {
+        "marche": "Score exact : 1-2",
+        "proba": 9.4,
+        "cote_estimee": 10.69
+      }
+    ],
+    "Sheffield Utd - West Ham": [
+      {
+        "marche": "Sheffield Utd ou nul",
+        "proba": 87.4,
+        "cote_estimee": 1.14
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 82.2,
+        "cote_estimee": 1.22
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 75.2,
+        "cote_estimee": 1.33
+      },
+      {
+        "marche": "1re équipe à marquer : Sheffield Utd",
+        "proba": 68.7,
+        "cote_estimee": 1.46
+      },
+      {
+        "marche": "Victoire Sheffield Utd",
+        "proba": 67.5,
+        "cote_estimee": 1.48
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 62.5,
+        "cote_estimee": 1.6
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 59.8,
+        "cote_estimee": 1.67
+      },
+      {
+        "marche": "Sheffield Utd gagne et plus de 1,5 but",
+        "proba": 58.1,
+        "cote_estimee": 1.72
+      },
+      {
+        "marche": "Sheffield Utd ou nul et moins de 3,5 buts",
+        "proba": 53.3,
+        "cote_estimee": 1.88
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 52.6,
+        "cote_estimee": 1.9
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 37.5,
+        "cote_estimee": 2.67
+      },
+      {
+        "marche": "West Ham ou nul",
+        "proba": 32.5,
+        "cote_estimee": 3.07
+      },
+      {
+        "marche": "1re équipe à marquer : West Ham",
+        "proba": 26.8,
+        "cote_estimee": 3.73
+      },
+      {
+        "marche": "Match nul",
+        "proba": 19.9,
+        "cote_estimee": 5.01
+      },
+      {
+        "marche": "Victoire West Ham",
+        "proba": 12.6,
+        "cote_estimee": 7.95
+      },
+      {
+        "marche": "Score exact : 2-0",
+        "proba": 11.2,
+        "cote_estimee": 8.93
+      }
+    ],
+    "Alavés - Espanyol": [
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 88.9,
+        "cote_estimee": 1.12
+      },
+      {
+        "marche": "Espanyol ou nul",
+        "proba": 69.7,
+        "cote_estimee": 1.43
+      },
+      {
+        "marche": "Alavés ou nul",
+        "proba": 65.1,
+        "cote_estimee": 1.54
+      },
+      {
+        "marche": "Alavés ou nul et moins de 3,5 buts",
+        "proba": 58.5,
+        "cote_estimee": 1.71
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 55.8,
+        "cote_estimee": 1.79
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 55.2,
+        "cote_estimee": 1.81
+      },
+      {
+        "marche": "1re équipe à marquer : Espanyol",
+        "proba": 43.8,
+        "cote_estimee": 2.28
+      },
+      {
+        "marche": "1re équipe à marquer : Alavés",
+        "proba": 39.9,
+        "cote_estimee": 2.51
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 36.6,
+        "cote_estimee": 2.73
+      },
+      {
+        "marche": "Victoire Espanyol",
+        "proba": 34.9,
+        "cote_estimee": 2.87
+      },
+      {
+        "marche": "Match nul",
+        "proba": 34.8,
+        "cote_estimee": 2.87
+      },
+      {
+        "marche": "Victoire Alavés",
+        "proba": 30.3,
+        "cote_estimee": 3.3
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 27.3,
+        "cote_estimee": 3.66
+      },
+      {
+        "marche": "Score exact : 0-0",
+        "proba": 17.4,
+        "cote_estimee": 5.76
+      },
+      {
+        "marche": "Alavés gagne et plus de 1,5 but",
+        "proba": 17.3,
+        "cote_estimee": 5.79
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 11.1,
+        "cote_estimee": 9.0
+      }
+    ],
+    "Sporting CP - Marítimo": [
+      {
+        "marche": "Sporting CP ou nul",
+        "proba": 86.0,
+        "cote_estimee": 1.16
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 82.9,
+        "cote_estimee": 1.21
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 75.8,
+        "cote_estimee": 1.32
+      },
+      {
+        "marche": "1re équipe à marquer : Sporting CP",
+        "proba": 67.2,
+        "cote_estimee": 1.49
+      },
+      {
+        "marche": "Victoire Sporting CP",
+        "proba": 65.6,
+        "cote_estimee": 1.53
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 61.3,
+        "cote_estimee": 1.63
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 61.0,
+        "cote_estimee": 1.64
+      },
+      {
+        "marche": "Sporting CP gagne et plus de 1,5 but",
+        "proba": 56.8,
+        "cote_estimee": 1.76
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 55.0,
+        "cote_estimee": 1.82
+      },
+      {
+        "marche": "Sporting CP ou nul et moins de 3,5 buts",
+        "proba": 51.4,
+        "cote_estimee": 1.95
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 38.7,
+        "cote_estimee": 2.59
+      },
+      {
+        "marche": "Marítimo ou nul",
+        "proba": 34.4,
+        "cote_estimee": 2.9
+      },
+      {
+        "marche": "1re équipe à marquer : Marítimo",
+        "proba": 28.5,
+        "cote_estimee": 3.51
+      },
+      {
+        "marche": "Match nul",
+        "proba": 20.4,
+        "cote_estimee": 4.9
+      },
+      {
+        "marche": "Victoire Marítimo",
+        "proba": 14.0,
+        "cote_estimee": 7.14
+      },
+      {
+        "marche": "Score exact : 2-0",
+        "proba": 10.5,
+        "cote_estimee": 9.55
+      }
+    ]
+  },
+  "infos": {
+    "Telstar - Groningen": {
+      "heure": "2026-12-04T19:00:00Z",
+      "ligue": "Eredivisie",
+      "dom": "Telstar",
+      "ext": "Groningen",
+      "logo_dom": "https://crests.football-data.org/1912.png",
+      "logo_ext": "https://crests.football-data.org/677.png",
+      "forme_dom": "DVNDD",
+      "forme_ext": "NDDDN",
+      "buts_attendus": [
+        1.72,
+        2.25
+      ],
+      "scores": [
+        [
+          "1-2",
+          8.2
+        ],
+        [
+          "1-1",
+          7.9
+        ],
+        [
+          "2-2",
+          7.1
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Telstar 1V 1N 3D, Groningen 0V 2N 3D.",
+        "Telstar marque peu.",
+        "Groningen est favori (2,3 buts attendus contre 1,7) malgré le déplacement."
+      ]
+    },
+    "Bayern - SC Paderborn": {
+      "heure": "2026-12-04T19:30:00Z",
+      "ligue": "Bundesliga",
+      "dom": "Bayern",
+      "ext": "SC Paderborn",
+      "logo_dom": "https://crests.football-data.org/5.png",
+      "logo_ext": "https://crests.football-data.org/29.png",
+      "forme_dom": "VVNDN",
+      "forme_ext": "VNNDV",
+      "buts_attendus": [
+        2.29,
+        1.13
+      ],
+      "scores": [
+        [
+          "2-1",
+          9.7
+        ],
+        [
+          "1-1",
+          9.1
+        ],
+        [
+          "2-0",
+          8.6
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Bayern 2V 2N 1D, SC Paderborn 2V 2N 1D.",
+        "Bayern encaisse peu.",
+        "Bayern est favori (2,3 buts attendus contre 1,1), aidé par le terrain."
+      ]
+    },
+    "Bologna - Roma": {
+      "heure": "2026-12-04T19:45:00Z",
+      "ligue": "Serie A",
+      "dom": "Bologna",
+      "ext": "Roma",
+      "logo_dom": "https://crests.football-data.org/103.png",
+      "logo_ext": "https://crests.football-data.org/100.png",
+      "forme_dom": "VVVNN",
+      "forme_ext": "DVVNV",
+      "buts_attendus": [
+        1.45,
+        2.08
+      ],
+      "scores": [
+        [
+          "1-1",
+          9.6
+        ],
+        [
+          "1-2",
+          9.2
+        ],
+        [
+          "2-2",
+          6.7
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Bologna 3V 2N 0D, Roma 3V 1N 1D.",
+        "Bologna encaisse peu; Roma marque plus que la moyenne.",
+        "Roma est favori (2,1 buts attendus contre 1,4) malgré le déplacement."
+      ]
+    },
+    "Toulouse - PSG": {
+      "heure": "2026-12-04T19:45:00Z",
+      "ligue": "Ligue 1",
+      "dom": "Toulouse",
+      "ext": "PSG",
+      "logo_dom": "https://crests.football-data.org/511.png",
+      "logo_ext": "https://crests.football-data.org/524.png",
+      "forme_dom": "NDVNV",
+      "forme_ext": "VVVNV",
+      "buts_attendus": [
+        1.36,
+        2.2
+      ],
+      "scores": [
+        [
+          "1-2",
+          9.4
+        ],
+        [
+          "1-1",
+          9.2
+        ],
+        [
+          "0-2",
+          6.9
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Toulouse 2V 2N 1D, PSG 4V 1N 0D.",
+        "PSG marque plus que la moyenne; PSG encaisse peu.",
+        "PSG est favori (2,2 buts attendus contre 1,4) malgré le déplacement."
+      ]
+    },
+    "Sheffield Utd - West Ham": {
+      "heure": "2026-12-04T20:00:00Z",
+      "ligue": "Championship",
+      "dom": "Sheffield Utd",
+      "ext": "West Ham",
+      "logo_dom": "https://crests.football-data.org/356.png",
+      "logo_ext": "https://crests.football-data.org/563.png",
+      "forme_dom": "VDVNN",
+      "forme_ext": "NDNDV",
+      "buts_attendus": [
+        2.23,
+        0.87
+      ],
+      "scores": [
+        [
+          "2-0",
+          11.2
+        ],
+        [
+          "2-1",
+          9.7
+        ],
+        [
+          "1-1",
+          9.5
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Sheffield Utd 2V 2N 1D, West Ham 1V 2N 2D.",
+        "Sheffield Utd marque plus que la moyenne; Sheffield Utd encaisse peu; West Ham encaisse beaucoup.",
+        "Sheffield Utd est favori (2,2 buts attendus contre 0,9), aidé par le terrain."
+      ]
+    },
+    "Alavés - Espanyol": {
+      "heure": "2026-12-04T20:00:00Z",
+      "ligue": "Primera Division",
+      "dom": "Alavés",
+      "ext": "Espanyol",
+      "logo_dom": "https://crests.football-data.org/263.png",
+      "logo_ext": "https://crests.football-data.org/80.png",
+      "forme_dom": "NDNVV",
+      "forme_ext": "DVNVN",
+      "buts_attendus": [
+        0.87,
+        0.95
+      ],
+      "scores": [
+        [
+          "0-0",
+          17.4
+        ],
+        [
+          "1-1",
+          14.5
+        ],
+        [
+          "0-1",
+          14.4
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Alavés 2V 2N 1D, Espanyol 2V 2N 1D.",
+        "Alavés marque peu; Espanyol marque peu; Espanyol encaisse peu.",
+        "Match équilibré (0,9 - 0,9 buts attendus)."
+      ]
+    },
+    "Sporting CP - Marítimo": {
+      "heure": "2026-12-04T20:15:00Z",
+      "ligue": "Primeira Liga",
+      "dom": "Sporting CP",
+      "ext": "Marítimo",
+      "logo_dom": "https://crests.football-data.org/498.png",
+      "logo_ext": "https://crests.football-data.org/5575.png",
+      "forme_dom": "VVVND",
+      "forme_ext": "NDDDD",
+      "buts_attendus": [
+        2.21,
+        0.94
+      ],
+      "scores": [
+        [
+          "2-0",
+          10.5
+        ],
+        [
+          "2-1",
+          9.8
+        ],
+        [
+          "1-1",
+          9.6
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Sporting CP 3V 1N 1D, Marítimo 0V 1N 4D.",
+        "Marítimo marque peu; Marítimo encaisse beaucoup.",
+        "Sporting CP est favori (2,2 buts attendus contre 0,9), aidé par le terrain."
+      ]
+    }
+  },
+  "combines": [
+    {
+      "taille": 2,
+      "proba": 78.0,
+      "cote_estimee": 1.28,
+      "selections": [
+        "Alavés - Espanyol : Moins de 3,5 buts (88.9 %)",
+        "Toulouse - PSG : Plus de 1,5 buts (87.7 %)"
+      ]
+    },
+    {
+      "taille": 3,
+      "proba": 68.1,
+      "cote_estimee": 1.47,
+      "selections": [
+        "Alavés - Espanyol : Moins de 3,5 buts (88.9 %)",
+        "Toulouse - PSG : Plus de 1,5 buts (87.7 %)",
+        "Bologna - Roma : Plus de 1,5 buts (87.4 %)"
+      ]
+    },
+    {
+      "taille": 4,
+      "proba": 59.6,
+      "cote_estimee": 1.68,
+      "selections": [
+        "Alavés - Espanyol : Moins de 3,5 buts (88.9 %)",
+        "Toulouse - PSG : Plus de 1,5 buts (87.7 %)",
+        "Bologna - Roma : Plus de 1,5 buts (87.4 %)",
+        "Sheffield Utd - West Ham : Sheffield Utd ou nul (87.4 %)"
+      ]
+    },
+    {
+      "taille": 5,
+      "proba": 51.3,
+      "cote_estimee": 1.95,
+      "selections": [
+        "Alavés - Espanyol : Moins de 3,5 buts (88.9 %)",
+        "Toulouse - PSG : Plus de 1,5 buts (87.7 %)",
+        "Bologna - Roma : Plus de 1,5 buts (87.4 %)",
+        "Sheffield Utd - West Ham : Sheffield Utd ou nul (87.4 %)",
+        "Bayern - SC Paderborn : Plus de 1,5 buts (86.2 %)"
+      ]
+    }
+  ],
   "couverture_selections": null,
-  "genere_le": "2026-12-03T22:58:47.179280+00:00",
+  "genere_le": "2026-12-04T12:10:54.215485+00:00",
   "combines_semaine": [
     {
       "taille": 10,
@@ -6196,8 +7046,8 @@
         "04/12 · Bologna - Roma : Plus de 1,5 buts (87.4 %)",
         "04/12 · Sheffield Utd - West Ham : Sheffield Utd ou nul (87.4 %)",
         "06/12 · Everton - Fulham : Moins de 3,5 buts (87.3 %)",
-        "05/12 · Santander - Deportivo : Plus de 1,5 buts (86.8 %)",
-        "05/12 · Leverkusen - M'gladbach : But en 1re mi-temps (86.8 %)"
+        "08/12 · Villarreal - Sabah FK : Plus de 1,5 buts (86.8 %)",
+        "05/12 · Santander - Deportivo : Plus de 1,5 buts (86.7 %)"
       ]
     }
   ],
