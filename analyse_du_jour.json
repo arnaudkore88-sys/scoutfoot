@@ -1,93 +1,88 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "jours": {
-    "2026-12-25": {
-      "matchs": {},
-      "infos": {},
-      "combines": []
-    },
     "2026-12-26": {
       "matchs": {
-        "Sheffield Utd - Middlesbrough": [
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 82.2,
-            "cote_estimee": 1.22
-          },
-          {
-            "marche": "Sheffield Utd ou nul",
-            "proba": 68.9,
-            "cote_estimee": 1.45
-          },
+        "Bolton - Burnley": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 65.3,
-            "cote_estimee": 1.53
+            "proba": 89.0,
+            "cote_estimee": 1.12
+          },
+          {
+            "marche": "Bolton ou nul",
+            "proba": 81.1,
+            "cote_estimee": 1.23
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 62.6,
-            "cote_estimee": 1.6
-          },
-          {
-            "marche": "Middlesbrough ou nul",
-            "proba": 62.3,
-            "cote_estimee": 1.6
-          },
-          {
-            "marche": "Sheffield Utd ou nul et moins de 3,5 buts",
-            "proba": 56.9,
-            "cote_estimee": 1.76
-          },
-          {
-            "marche": "1re équipe à marquer : Sheffield Utd",
-            "proba": 47.0,
-            "cote_estimee": 2.13
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 45.1,
-            "cote_estimee": 2.21
-          },
-          {
-            "marche": "1re équipe à marquer : Middlesbrough",
-            "proba": 41.7,
-            "cote_estimee": 2.4
-          },
-          {
-            "marche": "Victoire Sheffield Utd",
-            "proba": 37.7,
-            "cote_estimee": 2.66
+            "proba": 81.1,
+            "cote_estimee": 1.23
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 37.4,
-            "cote_estimee": 2.67
+            "proba": 71.4,
+            "cote_estimee": 1.4
           },
           {
-            "marche": "Match nul",
-            "proba": 31.3,
-            "cote_estimee": 3.2
+            "marche": "Les deux équipes marquent",
+            "proba": 66.8,
+            "cote_estimee": 1.5
           },
           {
-            "marche": "Victoire Middlesbrough",
-            "proba": 31.1,
-            "cote_estimee": 3.22
+            "marche": "1re équipe à marquer : Bolton",
+            "proba": 63.2,
+            "cote_estimee": 1.58
           },
           {
-            "marche": "Sheffield Utd gagne et plus de 1,5 but",
-            "proba": 25.7,
-            "cote_estimee": 3.89
+            "marche": "Victoire Bolton",
+            "proba": 61.1,
+            "cote_estimee": 1.64
+          },
+          {
+            "marche": "Bolton gagne et plus de 1,5 but",
+            "proba": 55.8,
+            "cote_estimee": 1.79
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 17.8,
-            "cote_estimee": 5.61
+            "proba": 50.6,
+            "cote_estimee": 1.98
           },
           {
-            "marche": "Score exact : 1-1",
-            "proba": 14.4,
-            "cote_estimee": 6.92
+            "marche": "Moins de 3,5 buts",
+            "proba": 49.4,
+            "cote_estimee": 2.02
+          },
+          {
+            "marche": "Burnley ou nul",
+            "proba": 38.9,
+            "cote_estimee": 2.57
+          },
+          {
+            "marche": "Bolton ou nul et moins de 3,5 buts",
+            "proba": 38.8,
+            "cote_estimee": 2.58
+          },
+          {
+            "marche": "1re équipe à marquer : Burnley",
+            "proba": 34.3,
+            "cote_estimee": 2.92
+          },
+          {
+            "marche": "Match nul",
+            "proba": 20.0,
+            "cote_estimee": 5.0
+          },
+          {
+            "marche": "Victoire Burnley",
+            "proba": 18.9,
+            "cote_estimee": 5.29
+          },
+          {
+            "marche": "Score exact : 2-1",
+            "proba": 9.3,
+            "cote_estimee": 10.8
           }
         ],
         "Aston Villa - Leeds United": [
@@ -144,7 +139,7 @@
           {
             "marche": "Victoire Aston Villa",
             "proba": 36.7,
-            "cote_estimee": 2.73
+            "cote_estimee": 2.72
           },
           {
             "marche": "Victoire Leeds United",
@@ -159,525 +154,197 @@
           {
             "marche": "Aston Villa gagne et plus de 1,5 but",
             "proba": 27.9,
-            "cote_estimee": 3.59
+            "cote_estimee": 3.58
           },
           {
             "marche": "Plus de 3,5 buts",
             "proba": 26.4,
-            "cote_estimee": 3.79
+            "cote_estimee": 3.78
           },
           {
             "marche": "Score exact : 1-1",
-            "proba": 13.6,
+            "proba": 13.5,
             "cote_estimee": 7.38
           }
         ],
-        "Bolton - Burnley": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 89.0,
-            "cote_estimee": 1.12
-          },
-          {
-            "marche": "Bolton ou nul",
-            "proba": 81.1,
-            "cote_estimee": 1.23
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 81.1,
-            "cote_estimee": 1.23
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 71.5,
-            "cote_estimee": 1.4
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 66.8,
-            "cote_estimee": 1.5
-          },
-          {
-            "marche": "1re équipe à marquer : Bolton",
-            "proba": 63.3,
-            "cote_estimee": 1.58
-          },
-          {
-            "marche": "Victoire Bolton",
-            "proba": 61.1,
-            "cote_estimee": 1.64
-          },
-          {
-            "marche": "Bolton gagne et plus de 1,5 but",
-            "proba": 55.8,
-            "cote_estimee": 1.79
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 50.6,
-            "cote_estimee": 1.98
-          },
+        "Sheffield Utd - Middlesbrough": [
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 49.4,
-            "cote_estimee": 2.02
-          },
-          {
-            "marche": "Burnley ou nul",
-            "proba": 38.9,
-            "cote_estimee": 2.57
-          },
-          {
-            "marche": "Bolton ou nul et moins de 3,5 buts",
-            "proba": 38.8,
-            "cote_estimee": 2.58
-          },
-          {
-            "marche": "1re équipe à marquer : Burnley",
-            "proba": 34.3,
-            "cote_estimee": 2.92
-          },
-          {
-            "marche": "Match nul",
-            "proba": 20.0,
-            "cote_estimee": 5.0
-          },
-          {
-            "marche": "Victoire Burnley",
-            "proba": 18.9,
-            "cote_estimee": 5.29
-          },
-          {
-            "marche": "Score exact : 2-1",
-            "proba": 9.3,
-            "cote_estimee": 10.81
-          }
-        ],
-        "Wolverhampton - Swansea": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 81.6,
+            "proba": 82.2,
             "cote_estimee": 1.22
           },
           {
-            "marche": "Wolverhampton ou nul",
-            "proba": 81.1,
-            "cote_estimee": 1.23
+            "marche": "Sheffield Utd ou nul",
+            "proba": 69.0,
+            "cote_estimee": 1.45
           },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 74.7,
-            "cote_estimee": 1.34
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 63.6,
-            "cote_estimee": 1.57
-          },
-          {
-            "marche": "1re équipe à marquer : Wolverhampton",
-            "proba": 62.2,
-            "cote_estimee": 1.61
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 58.8,
-            "cote_estimee": 1.7
-          },
-          {
-            "marche": "Victoire Wolverhampton",
-            "proba": 58.1,
-            "cote_estimee": 1.72
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 57.3,
-            "cote_estimee": 1.75
-          },
-          {
-            "marche": "Wolverhampton ou nul et moins de 3,5 buts",
-            "proba": 50.5,
-            "cote_estimee": 1.98
-          },
-          {
-            "marche": "Wolverhampton gagne et plus de 1,5 but",
-            "proba": 49.5,
-            "cote_estimee": 2.02
-          },
-          {
-            "marche": "Swansea ou nul",
-            "proba": 41.9,
-            "cote_estimee": 2.39
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 36.4,
-            "cote_estimee": 2.74
-          },
-          {
-            "marche": "1re équipe à marquer : Swansea",
-            "proba": 33.1,
-            "cote_estimee": 3.02
-          },
-          {
-            "marche": "Match nul",
-            "proba": 23.0,
-            "cote_estimee": 4.35
-          },
-          {
-            "marche": "Victoire Swansea",
-            "proba": 18.9,
-            "cote_estimee": 5.3
-          },
-          {
-            "marche": "Score exact : 1-1",
-            "proba": 10.8,
-            "cote_estimee": 9.27
-          }
-        ],
-        "Charlton - Southampton": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 76.6,
-            "cote_estimee": 1.31
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 70.8,
-            "cote_estimee": 1.41
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 70.7,
-            "cote_estimee": 1.41
-          },
-          {
-            "marche": "Charlton ou nul",
-            "proba": 69.7,
-            "cote_estimee": 1.43
-          },
-          {
-            "marche": "Southampton ou nul",
-            "proba": 57.6,
-            "cote_estimee": 1.74
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 55.9,
-            "cote_estimee": 1.79
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 51.3,
-            "cote_estimee": 1.95
-          },
-          {
-            "marche": "1re équipe à marquer : Charlton",
-            "proba": 51.3,
-            "cote_estimee": 1.95
-          },
-          {
-            "marche": "Charlton ou nul et moins de 3,5 buts",
-            "proba": 49.3,
-            "cote_estimee": 2.03
-          },
-          {
-            "marche": "Victoire Charlton",
-            "proba": 42.4,
-            "cote_estimee": 2.36
-          },
-          {
-            "marche": "1re équipe à marquer : Southampton",
-            "proba": 42.2,
-            "cote_estimee": 2.37
-          },
-          {
-            "marche": "Charlton gagne et plus de 1,5 but",
-            "proba": 33.6,
-            "cote_estimee": 2.98
-          },
-          {
-            "marche": "Victoire Southampton",
-            "proba": 30.3,
-            "cote_estimee": 3.3
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 29.2,
-            "cote_estimee": 3.42
-          },
-          {
-            "marche": "Match nul",
-            "proba": 27.3,
-            "cote_estimee": 3.66
-          },
-          {
-            "marche": "Score exact : 1-1",
-            "proba": 13.0,
-            "cote_estimee": 7.69
-          }
-        ],
-        "Stoke - Wrexham": [
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 90.4,
-            "cote_estimee": 1.11
-          },
-          {
-            "marche": "Stoke ou nul",
-            "proba": 72.0,
-            "cote_estimee": 1.39
-          },
-          {
-            "marche": "Stoke ou nul et moins de 3,5 buts",
             "proba": 65.3,
             "cote_estimee": 1.53
           },
           {
-            "marche": "Wrexham ou nul",
-            "proba": 63.8,
-            "cote_estimee": 1.57
-          },
-          {
             "marche": "But en 1re mi-temps",
-            "proba": 53.8,
-            "cote_estimee": 1.86
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 52.2,
-            "cote_estimee": 1.91
-          },
-          {
-            "marche": "1re équipe à marquer : Stoke",
-            "proba": 44.6,
-            "cote_estimee": 2.24
-          },
-          {
-            "marche": "1re équipe à marquer : Wrexham",
-            "proba": 37.5,
-            "cote_estimee": 2.67
-          },
-          {
-            "marche": "Victoire Stoke",
-            "proba": 36.2,
-            "cote_estimee": 2.76
-          },
-          {
-            "marche": "Match nul",
-            "proba": 35.8,
-            "cote_estimee": 2.79
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 34.0,
-            "cote_estimee": 2.94
-          },
-          {
-            "marche": "Victoire Wrexham",
-            "proba": 28.0,
-            "cote_estimee": 3.58
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 24.7,
-            "cote_estimee": 4.05
-          },
-          {
-            "marche": "Stoke gagne et plus de 1,5 but",
-            "proba": 20.5,
-            "cote_estimee": 4.87
-          },
-          {
-            "marche": "Score exact : 0-0",
-            "proba": 19.0,
-            "cote_estimee": 5.26
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 9.6,
-            "cote_estimee": 10.46
-          }
-        ],
-        "Fulham - Brighton Hove": [
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 87.6,
-            "cote_estimee": 1.14
-          },
-          {
-            "marche": "Brighton Hove ou nul",
-            "proba": 81.2,
-            "cote_estimee": 1.23
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 57.4,
-            "cote_estimee": 1.74
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 57.4,
-            "cote_estimee": 1.74
-          },
-          {
-            "marche": "1re équipe à marquer : Brighton Hove",
-            "proba": 55.4,
-            "cote_estimee": 1.81
-          },
-          {
-            "marche": "Fulham ou nul",
-            "proba": 50.8,
-            "cote_estimee": 1.97
-          },
-          {
-            "marche": "Victoire Brighton Hove",
-            "proba": 49.2,
-            "cote_estimee": 2.03
-          },
-          {
-            "marche": "Fulham ou nul et moins de 3,5 buts",
-            "proba": 46.2,
-            "cote_estimee": 2.16
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 35.2,
-            "cote_estimee": 2.84
-          },
-          {
-            "marche": "Match nul",
-            "proba": 32.0,
-            "cote_estimee": 3.13
-          },
-          {
-            "marche": "1re équipe à marquer : Fulham",
-            "proba": 29.6,
-            "cote_estimee": 3.38
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 29.5,
-            "cote_estimee": 3.39
-          },
-          {
-            "marche": "Victoire Fulham",
-            "proba": 18.8,
-            "cote_estimee": 5.31
-          },
-          {
-            "marche": "Score exact : 0-1",
-            "proba": 17.6,
-            "cote_estimee": 5.68
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 12.4,
-            "cote_estimee": 8.05
-          },
-          {
-            "marche": "Fulham gagne et plus de 1,5 but",
-            "proba": 9.9,
-            "cote_estimee": 10.1
-          }
-        ],
-        "Blackburn - Birmingham": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 82.4,
-            "cote_estimee": 1.21
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 75.2,
-            "cote_estimee": 1.33
-          },
-          {
-            "marche": "Birmingham ou nul",
-            "proba": 65.2,
-            "cote_estimee": 1.53
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 62.9,
-            "cote_estimee": 1.59
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 62.4,
+            "proba": 62.7,
             "cote_estimee": 1.6
           },
           {
-            "marche": "Blackburn ou nul",
-            "proba": 60.3,
-            "cote_estimee": 1.66
+            "marche": "Middlesbrough ou nul",
+            "proba": 62.3,
+            "cote_estimee": 1.6
+          },
+          {
+            "marche": "Sheffield Utd ou nul et moins de 3,5 buts",
+            "proba": 56.9,
+            "cote_estimee": 1.76
+          },
+          {
+            "marche": "1re équipe à marquer : Sheffield Utd",
+            "proba": 47.1,
+            "cote_estimee": 2.12
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 45.2,
+            "cote_estimee": 2.21
+          },
+          {
+            "marche": "1re équipe à marquer : Middlesbrough",
+            "proba": 41.7,
+            "cote_estimee": 2.4
+          },
+          {
+            "marche": "Victoire Sheffield Utd",
+            "proba": 37.7,
+            "cote_estimee": 2.65
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 59.9,
-            "cote_estimee": 1.67
-          },
-          {
-            "marche": "1re équipe à marquer : Birmingham",
-            "proba": 49.5,
-            "cote_estimee": 2.02
-          },
-          {
-            "marche": "1re équipe à marquer : Blackburn",
-            "proba": 46.0,
-            "cote_estimee": 2.17
-          },
-          {
-            "marche": "Victoire Birmingham",
-            "proba": 39.7,
-            "cote_estimee": 2.52
-          },
-          {
-            "marche": "Blackburn ou nul et moins de 3,5 buts",
-            "proba": 38.5,
-            "cote_estimee": 2.6
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 37.6,
-            "cote_estimee": 2.66
-          },
-          {
-            "marche": "Victoire Blackburn",
-            "proba": 34.8,
-            "cote_estimee": 2.87
-          },
-          {
-            "marche": "Blackburn gagne et plus de 1,5 but",
-            "proba": 29.0,
-            "cote_estimee": 3.45
+            "proba": 37.4,
+            "cote_estimee": 2.67
           },
           {
             "marche": "Match nul",
-            "proba": 25.5,
-            "cote_estimee": 3.92
+            "proba": 31.3,
+            "cote_estimee": 3.2
+          },
+          {
+            "marche": "Victoire Middlesbrough",
+            "proba": 31.0,
+            "cote_estimee": 3.22
+          },
+          {
+            "marche": "Sheffield Utd gagne et plus de 1,5 but",
+            "proba": 25.7,
+            "cote_estimee": 3.88
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 17.8,
+            "cote_estimee": 5.6
           },
           {
             "marche": "Score exact : 1-1",
-            "proba": 11.7,
-            "cote_estimee": 8.57
+            "proba": 14.4,
+            "cote_estimee": 6.92
           }
         ],
-        "Lincoln City - West Brom": [
+        "West Ham - Norwich": [
           {
-            "marche": "West Brom ou nul",
-            "proba": 83.1,
-            "cote_estimee": 1.2
+            "marche": "Plus de 1,5 buts",
+            "proba": 78.1,
+            "cote_estimee": 1.28
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 71.9,
+            "cote_estimee": 1.39
+          },
+          {
+            "marche": "Norwich ou nul",
+            "proba": 71.1,
+            "cote_estimee": 1.41
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 78.4,
+            "proba": 68.8,
+            "cote_estimee": 1.45
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 57.3,
+            "cote_estimee": 1.74
+          },
+          {
+            "marche": "West Ham ou nul",
+            "proba": 55.6,
+            "cote_estimee": 1.8
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 53.5,
+            "cote_estimee": 1.87
+          },
+          {
+            "marche": "1re équipe à marquer : Norwich",
+            "proba": 52.8,
+            "cote_estimee": 1.89
+          },
+          {
+            "marche": "Victoire Norwich",
+            "proba": 44.4,
+            "cote_estimee": 2.25
+          },
+          {
+            "marche": "1re équipe à marquer : West Ham",
+            "proba": 41.3,
+            "cote_estimee": 2.42
+          },
+          {
+            "marche": "West Ham ou nul et moins de 3,5 buts",
+            "proba": 39.6,
+            "cote_estimee": 2.52
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 31.2,
+            "cote_estimee": 3.2
+          },
+          {
+            "marche": "Victoire West Ham",
+            "proba": 28.9,
+            "cote_estimee": 3.46
+          },
+          {
+            "marche": "Match nul",
+            "proba": 26.6,
+            "cote_estimee": 3.76
+          },
+          {
+            "marche": "West Ham gagne et plus de 1,5 but",
+            "proba": 22.5,
+            "cote_estimee": 4.45
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 12.6,
+            "cote_estimee": 7.93
+          }
+        ],
+        "Preston NE - Derby County": [
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 78.3,
+            "cote_estimee": 1.28
+          },
+          {
+            "marche": "Preston NE ou nul",
+            "proba": 78.0,
             "cote_estimee": 1.28
           },
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 69.6,
+            "proba": 69.7,
             "cote_estimee": 1.44
           },
           {
@@ -686,64 +353,310 @@
             "cote_estimee": 1.52
           },
           {
-            "marche": "1re équipe à marquer : West Brom",
-            "proba": 61.3,
-            "cote_estimee": 1.63
+            "marche": "Preston NE ou nul et moins de 3,5 buts",
+            "proba": 60.5,
+            "cote_estimee": 1.65
           },
           {
-            "marche": "Victoire West Brom",
-            "proba": 56.4,
-            "cote_estimee": 1.77
+            "marche": "1re équipe à marquer : Preston NE",
+            "proba": 56.3,
+            "cote_estimee": 1.78
+          },
+          {
+            "marche": "Derby County ou nul",
+            "proba": 50.4,
+            "cote_estimee": 1.98
+          },
+          {
+            "marche": "Victoire Preston NE",
+            "proba": 49.6,
+            "cote_estimee": 2.02
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 43.9,
-            "cote_estimee": 2.28
-          },
-          {
-            "marche": "Lincoln City ou nul",
-            "proba": 43.6,
-            "cote_estimee": 2.29
+            "proba": 46.8,
+            "cote_estimee": 2.13
           },
           {
             "marche": "Plus de 2,5 buts",
+            "proba": 42.5,
+            "cote_estimee": 2.35
+          },
+          {
+            "marche": "Preston NE gagne et plus de 1,5 but",
+            "proba": 36.9,
+            "cote_estimee": 2.71
+          },
+          {
+            "marche": "1re équipe à marquer : Derby County",
+            "proba": 34.4,
+            "cote_estimee": 2.91
+          },
+          {
+            "marche": "Match nul",
+            "proba": 28.4,
+            "cote_estimee": 3.53
+          },
+          {
+            "marche": "Victoire Derby County",
+            "proba": 22.0,
+            "cote_estimee": 4.54
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 21.7,
+            "cote_estimee": 4.61
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 13.3,
+            "cote_estimee": 7.5
+          }
+        ],
+        "QPR - Bristol City": [
+          {
+            "marche": "QPR ou nul",
+            "proba": 88.7,
+            "cote_estimee": 1.13
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 80.9,
+            "cote_estimee": 1.24
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 74.1,
+            "cote_estimee": 1.35
+          },
+          {
+            "marche": "1re équipe à marquer : QPR",
+            "proba": 70.0,
+            "cote_estimee": 1.43
+          },
+          {
+            "marche": "Victoire QPR",
+            "proba": 69.0,
+            "cote_estimee": 1.45
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 64.6,
+            "cote_estimee": 1.55
+          },
+          {
+            "marche": "QPR gagne et plus de 1,5 but",
+            "proba": 58.8,
+            "cote_estimee": 1.7
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 57.8,
+            "cote_estimee": 1.73
+          },
+          {
+            "marche": "QPR ou nul et moins de 3,5 buts",
+            "proba": 55.9,
+            "cote_estimee": 1.79
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 49.5,
+            "cote_estimee": 2.02
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 35.4,
+            "cote_estimee": 2.82
+          },
+          {
+            "marche": "Bristol City ou nul",
+            "proba": 31.0,
+            "cote_estimee": 3.23
+          },
+          {
+            "marche": "1re équipe à marquer : Bristol City",
+            "proba": 25.1,
+            "cote_estimee": 3.98
+          },
+          {
+            "marche": "Match nul",
+            "proba": 19.7,
+            "cote_estimee": 5.08
+          },
+          {
+            "marche": "Score exact : 2-0",
+            "proba": 12.1,
+            "cote_estimee": 8.26
+          },
+          {
+            "marche": "Victoire Bristol City",
+            "proba": 11.3,
+            "cote_estimee": 8.84
+          }
+        ],
+        "Tottenham - Bournemouth": [
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 84.0,
+            "cote_estimee": 1.19
+          },
+          {
+            "marche": "Tottenham ou nul",
+            "proba": 73.5,
+            "cote_estimee": 1.36
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 62.9,
+            "cote_estimee": 1.59
+          },
+          {
+            "marche": "Tottenham ou nul et moins de 3,5 buts",
+            "proba": 61.6,
+            "cote_estimee": 1.62
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 61.0,
+            "cote_estimee": 1.64
+          },
+          {
+            "marche": "Bournemouth ou nul",
+            "proba": 58.2,
+            "cote_estimee": 1.72
+          },
+          {
+            "marche": "1re équipe à marquer : Tottenham",
+            "proba": 50.1,
+            "cote_estimee": 2.0
+          },
+          {
+            "marche": "Les deux équipes marquent",
             "proba": 42.4,
             "cote_estimee": 2.36
           },
           {
-            "marche": "Lincoln City ou nul et moins de 3,5 buts",
-            "proba": 36.8,
-            "cote_estimee": 2.72
+            "marche": "Victoire Tottenham",
+            "proba": 41.8,
+            "cote_estimee": 2.39
           },
           {
-            "marche": "1re équipe à marquer : Lincoln City",
-            "proba": 29.4,
-            "cote_estimee": 3.4
+            "marche": "1re équipe à marquer : Bournemouth",
+            "proba": 37.6,
+            "cote_estimee": 2.66
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 34.8,
+            "cote_estimee": 2.87
           },
           {
             "marche": "Match nul",
-            "proba": 26.7,
-            "cote_estimee": 3.74
+            "proba": 31.7,
+            "cote_estimee": 3.16
+          },
+          {
+            "marche": "Tottenham gagne et plus de 1,5 but",
+            "proba": 28.1,
+            "cote_estimee": 3.56
+          },
+          {
+            "marche": "Victoire Bournemouth",
+            "proba": 26.5,
+            "cote_estimee": 3.77
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 21.6,
-            "cote_estimee": 4.62
+            "proba": 16.0,
+            "cote_estimee": 6.25
           },
           {
-            "marche": "Victoire Lincoln City",
-            "proba": 16.9,
-            "cote_estimee": 5.91
+            "marche": "Score exact : 1-1",
+            "proba": 14.3,
+            "cote_estimee": 7.0
+          }
+        ],
+        "Portsmouth - Watford": [
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 85.1,
+            "cote_estimee": 1.17
           },
           {
-            "marche": "Score exact : 0-1",
-            "proba": 14.0,
-            "cote_estimee": 7.15
+            "marche": "Portsmouth ou nul",
+            "proba": 75.7,
+            "cote_estimee": 1.32
           },
           {
-            "marche": "Lincoln City gagne et plus de 1,5 but",
-            "proba": 10.7,
-            "cote_estimee": 9.35
+            "marche": "Portsmouth ou nul et moins de 3,5 buts",
+            "proba": 64.2,
+            "cote_estimee": 1.56
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 61.3,
+            "cote_estimee": 1.63
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 59.9,
+            "cote_estimee": 1.67
+          },
+          {
+            "marche": "Watford ou nul",
+            "proba": 56.2,
+            "cote_estimee": 1.78
+          },
+          {
+            "marche": "1re équipe à marquer : Portsmouth",
+            "proba": 51.5,
+            "cote_estimee": 1.94
+          },
+          {
+            "marche": "Victoire Portsmouth",
+            "proba": 43.8,
+            "cote_estimee": 2.28
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 40.5,
+            "cote_estimee": 2.47
+          },
+          {
+            "marche": "1re équipe à marquer : Watford",
+            "proba": 35.4,
+            "cote_estimee": 2.83
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 33.2,
+            "cote_estimee": 3.01
+          },
+          {
+            "marche": "Match nul",
+            "proba": 31.9,
+            "cote_estimee": 3.14
+          },
+          {
+            "marche": "Portsmouth gagne et plus de 1,5 but",
+            "proba": 29.1,
+            "cote_estimee": 3.44
+          },
+          {
+            "marche": "Victoire Watford",
+            "proba": 24.3,
+            "cote_estimee": 4.11
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 14.9,
+            "cote_estimee": 6.72
+          },
+          {
+            "marche": "Score exact : 1-0",
+            "proba": 14.7,
+            "cote_estimee": 6.79
           }
         ],
         "Everton - Sunderland": [
@@ -779,8 +692,8 @@
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 47.9,
-            "cote_estimee": 2.09
+            "proba": 48.0,
+            "cote_estimee": 2.08
           },
           {
             "marche": "1re équipe à marquer : Everton",
@@ -794,8 +707,8 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 40.7,
-            "cote_estimee": 2.46
+            "proba": 40.8,
+            "cote_estimee": 2.45
           },
           {
             "marche": "Victoire Everton",
@@ -814,88 +727,104 @@
           },
           {
             "marche": "Everton gagne et plus de 1,5 but",
-            "proba": 26.5,
-            "cote_estimee": 3.77
+            "proba": 26.6,
+            "cote_estimee": 3.76
           },
           {
             "marche": "Plus de 3,5 buts",
             "proba": 20.3,
-            "cote_estimee": 4.92
+            "cote_estimee": 4.91
           },
           {
             "marche": "Score exact : 1-1",
             "proba": 14.3,
             "cote_estimee": 7.01
           }
+        ],
+        "Cardiff - Millwall": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 90.5,
+            "cote_estimee": 1.11
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 82.5,
+            "cote_estimee": 1.21
+          },
+          {
+            "marche": "Cardiff ou nul",
+            "proba": 77.7,
+            "cote_estimee": 1.29
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 74.3,
+            "cote_estimee": 1.35
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 70.8,
+            "cote_estimee": 1.41
+          },
+          {
+            "marche": "1re équipe à marquer : Cardiff",
+            "proba": 60.6,
+            "cote_estimee": 1.65
+          },
+          {
+            "marche": "Victoire Cardiff",
+            "proba": 57.4,
+            "cote_estimee": 1.74
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 54.2,
+            "cote_estimee": 1.84
+          },
+          {
+            "marche": "Cardiff gagne et plus de 1,5 but",
+            "proba": 53.1,
+            "cote_estimee": 1.88
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 45.8,
+            "cote_estimee": 2.18
+          },
+          {
+            "marche": "Millwall ou nul",
+            "proba": 42.6,
+            "cote_estimee": 2.35
+          },
+          {
+            "marche": "1re équipe à marquer : Millwall",
+            "proba": 37.3,
+            "cote_estimee": 2.68
+          },
+          {
+            "marche": "Cardiff ou nul et moins de 3,5 buts",
+            "proba": 34.5,
+            "cote_estimee": 2.9
+          },
+          {
+            "marche": "Victoire Millwall",
+            "proba": 22.3,
+            "cote_estimee": 4.49
+          },
+          {
+            "marche": "Match nul",
+            "proba": 20.3,
+            "cote_estimee": 4.92
+          },
+          {
+            "marche": "Score exact : 2-1",
+            "proba": 8.8,
+            "cote_estimee": 11.35
+          }
         ]
       },
       "infos": {
-        "Sheffield Utd - Middlesbrough": {
-          "heure": "2026-12-26T12:30:00Z",
-          "ligue": "Championship",
-          "dom": "Sheffield Utd",
-          "ext": "Middlesbrough",
-          "logo_dom": "https://crests.football-data.org/356.png",
-          "logo_ext": "https://crests.football-data.org/343.png",
-          "forme_dom": "NNNVD",
-          "forme_ext": "DNVVV",
-          "buts_attendus": [
-            1.16,
-            1.03
-          ],
-          "scores": [
-            [
-              "1-1",
-              14.4
-            ],
-            [
-              "0-0",
-              12.3
-            ],
-            [
-              "1-0",
-              11.9
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Sheffield Utd 1V 3N 1D, Middlesbrough 3V 1N 1D.",
-            "Sheffield Utd encaisse peu; Middlesbrough encaisse peu.",
-            "Match équilibré (1,2 - 1,0 buts attendus)."
-          ]
-        },
-        "Aston Villa - Leeds United": {
-          "heure": "2026-12-26T12:30:00Z",
-          "ligue": "Premier League",
-          "dom": "Aston Villa",
-          "ext": "Leeds United",
-          "logo_dom": "https://crests.football-data.org/58.png",
-          "logo_ext": "https://crests.football-data.org/341.png",
-          "forme_dom": "VNNVV",
-          "forme_ext": "VDVNV",
-          "buts_attendus": [
-            1.32,
-            1.28
-          ],
-          "scores": [
-            [
-              "1-1",
-              13.6
-            ],
-            [
-              "1-0",
-              8.8
-            ],
-            [
-              "0-1",
-              8.5
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Aston Villa 3V 2N 0D, Leeds United 3V 1N 1D.",
-            "Aston Villa marque plus que la moyenne; Leeds United encaisse peu.",
-            "Match équilibré (1,3 - 1,3 buts attendus)."
-          ]
-        },
         "Bolton - Burnley": {
           "heure": "2026-12-26T12:30:00Z",
           "ligue": "Championship",
@@ -929,201 +858,235 @@
             "Bolton est favori (2,4 buts attendus contre 1,3), aidé par le terrain."
           ]
         },
-        "Wolverhampton - Swansea": {
-          "heure": "2026-12-26T15:00:00Z",
-          "ligue": "Championship",
-          "dom": "Wolverhampton",
-          "ext": "Swansea",
-          "logo_dom": "https://crests.football-data.org/76.png",
-          "logo_ext": "https://crests.football-data.org/72.png",
-          "forme_dom": "NVVND",
-          "forme_ext": "VVDNN",
+        "Aston Villa - Leeds United": {
+          "heure": "2026-12-26T12:30:00Z",
+          "ligue": "Premier League",
+          "dom": "Aston Villa",
+          "ext": "Leeds United",
+          "logo_dom": "https://crests.football-data.org/58.png",
+          "logo_ext": "https://crests.football-data.org/341.png",
+          "forme_dom": "VNNVV",
+          "forme_ext": "VDVNV",
           "buts_attendus": [
-            1.99,
-            1.06
+            1.32,
+            1.28
           ],
           "scores": [
             [
               "1-1",
-              10.8
-            ],
-            [
-              "2-1",
-              9.9
-            ],
-            [
-              "2-0",
-              9.4
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Wolverhampton 2V 2N 1D, Swansea 2V 2N 1D.",
-            "Wolverhampton marque plus que la moyenne; Wolverhampton encaisse peu; Swansea marque plus que la moyenne.",
-            "Wolverhampton est favori (2,0 buts attendus contre 1,1), aidé par le terrain."
-          ]
-        },
-        "Charlton - Southampton": {
-          "heure": "2026-12-26T15:00:00Z",
-          "ligue": "Championship",
-          "dom": "Charlton",
-          "ext": "Southampton",
-          "logo_dom": "https://crests.football-data.org/348.png",
-          "logo_ext": "https://crests.football-data.org/340.png",
-          "forme_dom": "DVDNN",
-          "forme_ext": "VDNDV",
-          "buts_attendus": [
-            1.5,
-            1.23
-          ],
-          "scores": [
-            [
-              "1-1",
-              13.0
-            ],
-            [
-              "2-1",
-              9.0
+              13.5
             ],
             [
               "1-0",
               8.8
+            ],
+            [
+              "0-1",
+              8.5
             ]
           ],
           "explication": [
-            "Forme sur les 5 derniers matchs : Charlton 1V 2N 2D, Southampton 2V 1N 2D.",
-            "Match équilibré (1,5 - 1,2 buts attendus)."
+            "Forme sur les 5 derniers matchs : Aston Villa 3V 2N 0D, Leeds United 3V 1N 1D.",
+            "Aston Villa marque plus que la moyenne; Leeds United encaisse peu.",
+            "Match équilibré (1,3 - 1,3 buts attendus)."
           ]
         },
-        "Stoke - Wrexham": {
-          "heure": "2026-12-26T15:00:00Z",
+        "Sheffield Utd - Middlesbrough": {
+          "heure": "2026-12-26T12:30:00Z",
           "ligue": "Championship",
-          "dom": "Stoke",
-          "ext": "Wrexham",
-          "logo_dom": "https://crests.football-data.org/70.png",
-          "logo_ext": "https://crests.football-data.org/404.png",
-          "forme_dom": "DVDVN",
-          "forme_ext": "VNVDV",
+          "dom": "Sheffield Utd",
+          "ext": "Middlesbrough",
+          "logo_dom": "https://crests.football-data.org/356.png",
+          "logo_ext": "https://crests.football-data.org/343.png",
+          "forme_dom": "NNNVD",
+          "forme_ext": "DNVVV",
           "buts_attendus": [
-            0.93,
-            0.78
+            1.16,
+            1.03
           ],
           "scores": [
             [
+              "1-1",
+              14.4
+            ],
+            [
               "0-0",
-              19.0
+              12.3
             ],
             [
               "1-0",
-              15.7
-            ],
-            [
-              "1-1",
-              14.2
+              11.9
             ]
           ],
           "explication": [
-            "Forme sur les 5 derniers matchs : Stoke 2V 1N 2D, Wrexham 3V 1N 1D.",
-            "Stoke encaisse peu; Wrexham encaisse peu.",
-            "Match équilibré (0,9 - 0,8 buts attendus)."
+            "Forme sur les 5 derniers matchs : Sheffield Utd 1V 3N 1D, Middlesbrough 3V 1N 1D.",
+            "Middlesbrough encaisse peu.",
+            "Match équilibré (1,2 - 1,0 buts attendus)."
           ]
         },
-        "Fulham - Brighton Hove": {
-          "heure": "2026-12-26T15:00:00Z",
-          "ligue": "Premier League",
-          "dom": "Fulham",
-          "ext": "Brighton Hove",
-          "logo_dom": "https://crests.football-data.org/63.png",
-          "logo_ext": "https://crests.football-data.org/397.png",
-          "forme_dom": "DNNDD",
-          "forme_ext": "DNNVV",
-          "buts_attendus": [
-            0.66,
-            1.24
-          ],
-          "scores": [
-            [
-              "0-1",
-              17.6
-            ],
-            [
-              "0-0",
-              16.0
-            ],
-            [
-              "1-1",
-              13.2
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Fulham 0V 2N 3D, Brighton Hove 2V 2N 1D.",
-            "Fulham marque peu; Brighton Hove encaisse peu.",
-            "Brighton Hove est favori (1,2 but attendu contre 0,7) malgré le déplacement."
-          ]
-        },
-        "Blackburn - Birmingham": {
+        "West Ham - Norwich": {
           "heure": "2026-12-26T15:00:00Z",
           "ligue": "Championship",
-          "dom": "Blackburn",
-          "ext": "Birmingham",
-          "logo_dom": "https://crests.football-data.org/59.png",
-          "logo_ext": "https://crests.football-data.org/332.png",
-          "forme_dom": "VDNDD",
-          "forme_ext": "DDNVD",
+          "dom": "West Ham",
+          "ext": "Norwich",
+          "logo_dom": "https://crests.football-data.org/563.png",
+          "logo_ext": "https://crests.football-data.org/68.png",
+          "forme_dom": "VNDVV",
+          "forme_ext": "NNNNV",
           "buts_attendus": [
-            1.5,
-            1.61
+            1.24,
+            1.58
           ],
           "scores": [
             [
               "1-1",
-              11.7
+              12.6
             ],
             [
               "1-2",
-              8.7
+              9.2
             ],
             [
-              "2-1",
-              8.1
+              "0-1",
+              8.5
             ]
           ],
           "explication": [
-            "Forme sur les 5 derniers matchs : Blackburn 1V 1N 3D, Birmingham 1V 1N 3D.",
-            "Blackburn encaisse beaucoup.",
-            "Match équilibré (1,5 - 1,6 buts attendus)."
+            "Forme sur les 5 derniers matchs : West Ham 3V 1N 1D, Norwich 1V 4N 0D.",
+            "Norwich marque plus que la moyenne.",
+            "Norwich est favori (1,6 but attendu contre 1,2) malgré le déplacement."
           ]
         },
-        "Lincoln City - West Brom": {
+        "Preston NE - Derby County": {
           "heure": "2026-12-26T15:00:00Z",
           "ligue": "Championship",
-          "dom": "Lincoln City",
-          "ext": "West Brom",
-          "logo_dom": "https://crests.football-data.org/1126.png",
-          "logo_ext": "https://crests.football-data.org/74.png",
-          "forme_dom": "NDVNN",
-          "forme_ext": "VVNDV",
+          "dom": "Preston NE",
+          "ext": "Derby County",
+          "logo_dom": "https://crests.football-data.org/1081.png",
+          "logo_ext": "https://crests.football-data.org/342.png",
+          "forme_dom": "NNDDN",
+          "forme_ext": "NNVVN",
           "buts_attendus": [
-            0.77,
-            1.61
+            1.48,
+            0.9
           ],
           "scores": [
             [
-              "0-1",
-              14.0
-            ],
-            [
               "1-1",
-              12.4
+              13.3
             ],
             [
-              "0-2",
-              12.0
+              "1-0",
+              12.7
+            ],
+            [
+              "0-0",
+              10.3
             ]
           ],
           "explication": [
-            "Forme sur les 5 derniers matchs : Lincoln City 1V 3N 1D, West Brom 3V 1N 1D.",
-            "Lincoln City marque peu; West Brom marque plus que la moyenne; West Brom encaisse peu.",
-            "West Brom est favori (1,6 but attendu contre 0,8) malgré le déplacement."
+            "Forme sur les 5 derniers matchs : Preston NE 0V 3N 2D, Derby County 2V 3N 0D.",
+            "Derby County marque peu.",
+            "Preston NE est favori (1,5 but attendu contre 0,9), aidé par le terrain."
+          ]
+        },
+        "QPR - Bristol City": {
+          "heure": "2026-12-26T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "QPR",
+          "ext": "Bristol City",
+          "logo_dom": "https://crests.football-data.org/69.png",
+          "logo_ext": "https://crests.football-data.org/387.png",
+          "forme_dom": "NDDVD",
+          "forme_ext": "DDDDD",
+          "buts_attendus": [
+            2.21,
+            0.79
+          ],
+          "scores": [
+            [
+              "2-0",
+              12.1
+            ],
+            [
+              "1-0",
+              10.3
+            ],
+            [
+              "2-1",
+              9.6
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : QPR 1V 1N 3D, Bristol City 0V 0N 5D.",
+            "QPR marque peu; Bristol City marque peu; Bristol City encaisse beaucoup.",
+            "QPR est favori (2,2 buts attendus contre 0,8), aidé par le terrain."
+          ]
+        },
+        "Tottenham - Bournemouth": {
+          "heure": "2026-12-26T15:00:00Z",
+          "ligue": "Premier League",
+          "dom": "Tottenham",
+          "ext": "Bournemouth",
+          "logo_dom": "https://crests.football-data.org/73.png",
+          "logo_ext": "https://crests.football-data.org/bournemouth.png",
+          "forme_dom": "VNNDD",
+          "forme_ext": "VNDDN",
+          "buts_attendus": [
+            1.2,
+            0.9
+          ],
+          "scores": [
+            [
+              "1-1",
+              14.3
+            ],
+            [
+              "1-0",
+              13.7
+            ],
+            [
+              "0-0",
+              13.4
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Tottenham 1V 2N 2D, Bournemouth 1V 2N 2D.",
+            "Tottenham encaisse peu; Bournemouth encaisse peu.",
+            "Tottenham est favori (1,2 but attendu contre 0,9), aidé par le terrain."
+          ]
+        },
+        "Portsmouth - Watford": {
+          "heure": "2026-12-26T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Portsmouth",
+          "ext": "Watford",
+          "logo_dom": "https://crests.football-data.org/325.png",
+          "logo_ext": "https://crests.football-data.org/346.png",
+          "forme_dom": "DDVDD",
+          "forme_ext": "NDNDV",
+          "buts_attendus": [
+            1.21,
+            0.83
+          ],
+          "scores": [
+            [
+              "1-0",
+              14.7
+            ],
+            [
+              "0-0",
+              14.1
+            ],
+            [
+              "1-1",
+              14.1
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Portsmouth 1V 0N 4D, Watford 1V 2N 2D.",
+            "Portsmouth marque peu; Portsmouth encaisse peu; Watford encaisse beaucoup.",
+            "Portsmouth est favori (1,2 but attendu contre 0,8), aidé par le terrain."
           ]
         },
         "Everton - Sunderland": {
@@ -1146,7 +1109,7 @@
             ],
             [
               "0-0",
-              11.0
+              10.9
             ],
             [
               "1-0",
@@ -1158,49 +1121,82 @@
             "Everton marque peu; Everton encaisse beaucoup; Sunderland marque peu.",
             "Match équilibré (1,2 - 1,1 buts attendus)."
           ]
+        },
+        "Cardiff - Millwall": {
+          "heure": "2026-12-26T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Cardiff",
+          "ext": "Millwall",
+          "logo_dom": "https://crests.football-data.org/715.png",
+          "logo_ext": "https://crests.football-data.org/384.png",
+          "forme_dom": "DVNVV",
+          "forme_ext": "DVNNN",
+          "buts_attendus": [
+            2.4,
+            1.48
+          ],
+          "scores": [
+            [
+              "2-1",
+              8.8
+            ],
+            [
+              "1-1",
+              7.9
+            ],
+            [
+              "3-1",
+              7.1
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Cardiff 3V 1N 1D, Millwall 1V 3N 1D.",
+            "Cardiff marque plus que la moyenne; Cardiff encaisse beaucoup; Millwall marque peu.",
+            "Cardiff est favori (2,4 buts attendus contre 1,5), aidé par le terrain."
+          ]
         }
       },
       "combines": [
         {
           "taille": 2,
-          "proba": 78.0,
-          "cote_estimee": 1.28,
+          "proba": 78.9,
+          "cote_estimee": 1.27,
           "selections": [
             "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
-            "Fulham - Brighton Hove : Moins de 3,5 buts (87.6 %)"
+            "QPR - Bristol City : QPR ou nul (88.7 %)"
           ]
         },
         {
           "taille": 3,
-          "proba": 64.8,
-          "cote_estimee": 1.54,
+          "proba": 67.2,
+          "cote_estimee": 1.49,
           "selections": [
             "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
-            "Fulham - Brighton Hove : Moins de 3,5 buts (87.6 %)",
-            "Lincoln City - West Brom : West Brom ou nul (83.1 %)"
+            "QPR - Bristol City : QPR ou nul (88.7 %)",
+            "Portsmouth - Watford : Moins de 3,5 buts (85.1 %)"
           ]
         },
         {
           "taille": 4,
-          "proba": 53.4,
-          "cote_estimee": 1.87,
+          "proba": 56.4,
+          "cote_estimee": 1.77,
           "selections": [
             "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
-            "Fulham - Brighton Hove : Moins de 3,5 buts (87.6 %)",
-            "Lincoln City - West Brom : West Brom ou nul (83.1 %)",
-            "Blackburn - Birmingham : Plus de 1,5 buts (82.4 %)"
+            "QPR - Bristol City : QPR ou nul (88.7 %)",
+            "Portsmouth - Watford : Moins de 3,5 buts (85.1 %)",
+            "Tottenham - Bournemouth : Moins de 3,5 buts (84.0 %)"
           ]
         },
         {
           "taille": 5,
-          "proba": 43.9,
-          "cote_estimee": 2.28,
+          "proba": 46.6,
+          "cote_estimee": 2.15,
           "selections": [
             "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
-            "Fulham - Brighton Hove : Moins de 3,5 buts (87.6 %)",
-            "Lincoln City - West Brom : West Brom ou nul (83.1 %)",
-            "Blackburn - Birmingham : Plus de 1,5 buts (82.4 %)",
-            "Sheffield Utd - Middlesbrough : Moins de 3,5 buts (82.2 %)"
+            "QPR - Bristol City : QPR ou nul (88.7 %)",
+            "Portsmouth - Watford : Moins de 3,5 buts (85.1 %)",
+            "Tottenham - Bournemouth : Moins de 3,5 buts (84.0 %)",
+            "Cardiff - Millwall : But en 1re mi-temps (82.5 %)"
           ]
         }
       ]
@@ -1230,32 +1226,32 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 68.5,
+            "proba": 68.4,
             "cote_estimee": 1.46
           },
           {
-            "marche": "1re équipe à marquer : Chelsea",
-            "proba": 53.9,
+            "marche": "Coventry City ou nul",
+            "proba": 53.8,
             "cote_estimee": 1.86
           },
           {
-            "marche": "Coventry City ou nul",
-            "proba": 53.7,
+            "marche": "1re équipe à marquer : Chelsea",
+            "proba": 53.8,
             "cote_estimee": 1.86
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 53.0,
-            "cote_estimee": 1.89
+            "proba": 53.1,
+            "cote_estimee": 1.88
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 47.0,
+            "proba": 46.9,
             "cote_estimee": 2.13
           },
           {
             "marche": "Victoire Chelsea",
-            "proba": 46.3,
+            "proba": 46.2,
             "cote_estimee": 2.16
           },
           {
@@ -1266,27 +1262,27 @@
           {
             "marche": "Victoire Coventry City",
             "proba": 30.5,
-            "cote_estimee": 3.28
+            "cote_estimee": 3.27
           },
           {
             "marche": "Coventry City ou nul et moins de 3,5 buts",
             "proba": 29.9,
-            "cote_estimee": 3.35
+            "cote_estimee": 3.34
           },
           {
             "marche": "Coventry City gagne et plus de 1,5 but",
-            "proba": 26.6,
+            "proba": 26.7,
             "cote_estimee": 3.75
           },
           {
             "marche": "Match nul",
             "proba": 23.2,
-            "cote_estimee": 4.31
+            "cote_estimee": 4.3
           },
           {
             "marche": "Score exact : 1-1",
             "proba": 9.7,
-            "cote_estimee": 10.27
+            "cote_estimee": 10.26
           }
         ],
         "Santa Clara - Amadora": [
@@ -1297,7 +1293,7 @@
           },
           {
             "marche": "Santa Clara ou nul",
-            "proba": 74.1,
+            "proba": 74.0,
             "cote_estimee": 1.35
           },
           {
@@ -1307,7 +1303,7 @@
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 67.0,
+            "proba": 67.1,
             "cote_estimee": 1.49
           },
           {
@@ -1357,7 +1353,7 @@
           },
           {
             "marche": "Victoire Amadora",
-            "proba": 25.9,
+            "proba": 26.0,
             "cote_estimee": 3.85
           },
           {
@@ -1414,7 +1410,7 @@
           },
           {
             "marche": "1re équipe à marquer : Man United",
-            "proba": 46.8,
+            "proba": 46.9,
             "cote_estimee": 2.13
           },
           {
@@ -1450,7 +1446,7 @@
           {
             "marche": "Score exact : 1-1",
             "proba": 10.2,
-            "cote_estimee": 9.77
+            "cote_estimee": 9.76
           }
         ],
         "Crystal Palace - Arsenal": [
@@ -1486,7 +1482,7 @@
           },
           {
             "marche": "1re équipe à marquer : Arsenal",
-            "proba": 58.6,
+            "proba": 58.5,
             "cote_estimee": 1.71
           },
           {
@@ -1501,13 +1497,13 @@
           },
           {
             "marche": "1re équipe à marquer : Crystal Palace",
-            "proba": 39.9,
+            "proba": 40.0,
             "cote_estimee": 2.5
           },
           {
             "marche": "Moins de 3,5 buts",
             "proba": 39.6,
-            "cote_estimee": 2.53
+            "cote_estimee": 2.52
           },
           {
             "marche": "Victoire Crystal Palace",
@@ -1517,7 +1513,7 @@
           {
             "marche": "Crystal Palace gagne et plus de 1,5 but",
             "proba": 23.3,
-            "cote_estimee": 4.29
+            "cote_estimee": 4.28
           },
           {
             "marche": "Match nul",
@@ -1527,12 +1523,12 @@
           {
             "marche": "Crystal Palace ou nul et moins de 3,5 buts",
             "proba": 19.8,
-            "cote_estimee": 5.05
+            "cote_estimee": 5.04
           },
           {
             "marche": "Score exact : 1-2",
             "proba": 8.0,
-            "cote_estimee": 12.55
+            "cote_estimee": 12.54
           }
         ]
       },
@@ -1647,7 +1643,7 @@
           "forme_ext": "NNDVV",
           "buts_attendus": [
             1.7,
-            2.5
+            2.49
           ],
           "scores": [
             [
@@ -1733,28 +1729,28 @@
           },
           {
             "marche": "Victoire Braga",
-            "proba": 65.1,
+            "proba": 65.0,
             "cote_estimee": 1.54
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 60.0,
+            "proba": 60.1,
             "cote_estimee": 1.67
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 55.5,
+            "proba": 55.6,
             "cote_estimee": 1.8
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 44.5,
+            "proba": 44.4,
             "cote_estimee": 2.25
           },
           {
             "marche": "Marítimo ou nul",
-            "proba": 34.9,
-            "cote_estimee": 2.87
+            "proba": 35.0,
+            "cote_estimee": 2.86
           },
           {
             "marche": "1re équipe à marquer : Marítimo",
@@ -1764,33 +1760,33 @@
           {
             "marche": "Marítimo ou nul et moins de 3,5 buts",
             "proba": 22.7,
-            "cote_estimee": 4.41
+            "cote_estimee": 4.4
           },
           {
             "marche": "Match nul",
-            "proba": 19.7,
-            "cote_estimee": 5.07
+            "proba": 19.8,
+            "cote_estimee": 5.06
           },
           {
             "marche": "Victoire Marítimo",
             "proba": 15.2,
-            "cote_estimee": 6.59
+            "cote_estimee": 6.58
           },
           {
             "marche": "Marítimo gagne et plus de 1,5 but",
             "proba": 12.3,
-            "cote_estimee": 8.13
+            "cote_estimee": 8.11
           },
           {
             "marche": "Score exact : 1-2",
             "proba": 9.7,
-            "cote_estimee": 10.34
+            "cote_estimee": 10.33
           }
         ],
         "Gil Vicente - Arouca": [
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 88.0,
+            "proba": 87.9,
             "cote_estimee": 1.14
           },
           {
@@ -1809,13 +1805,13 @@
             "cote_estimee": 1.68
           },
           {
-            "marche": "But en 1re mi-temps",
+            "marche": "Plus de 1,5 buts",
             "proba": 56.9,
             "cote_estimee": 1.76
           },
           {
-            "marche": "Plus de 1,5 buts",
-            "proba": 56.8,
+            "marche": "But en 1re mi-temps",
+            "proba": 56.9,
             "cote_estimee": 1.76
           },
           {
@@ -1850,8 +1846,8 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 28.8,
-            "cote_estimee": 3.47
+            "proba": 28.9,
+            "cote_estimee": 3.46
           },
           {
             "marche": "Gil Vicente gagne et plus de 1,5 but",
@@ -1861,12 +1857,12 @@
           {
             "marche": "Score exact : 0-0",
             "proba": 16.5,
-            "cote_estimee": 6.07
+            "cote_estimee": 6.08
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 12.0,
-            "cote_estimee": 8.32
+            "proba": 12.1,
+            "cote_estimee": 8.29
           }
         ],
         "Porto - CD Nacional": [
@@ -1888,11 +1884,11 @@
           {
             "marche": "1re équipe à marquer : Porto",
             "proba": 69.2,
-            "cote_estimee": 1.44
+            "cote_estimee": 1.45
           },
           {
             "marche": "Victoire Porto",
-            "proba": 68.7,
+            "proba": 68.6,
             "cote_estimee": 1.46
           },
           {
@@ -1902,7 +1898,7 @@
           },
           {
             "marche": "Porto gagne et plus de 1,5 but",
-            "proba": 60.2,
+            "proba": 60.1,
             "cote_estimee": 1.66
           },
           {
@@ -1912,7 +1908,7 @@
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 54.5,
+            "proba": 54.6,
             "cote_estimee": 1.83
           },
           {
@@ -1923,12 +1919,12 @@
           {
             "marche": "Plus de 3,5 buts",
             "proba": 40.7,
-            "cote_estimee": 2.45
+            "cote_estimee": 2.46
           },
           {
             "marche": "CD Nacional ou nul",
-            "proba": 31.3,
-            "cote_estimee": 3.19
+            "proba": 31.4,
+            "cote_estimee": 3.18
           },
           {
             "marche": "1re équipe à marquer : CD Nacional",
@@ -1937,18 +1933,18 @@
           },
           {
             "marche": "Match nul",
-            "proba": 19.0,
-            "cote_estimee": 5.25
+            "proba": 19.1,
+            "cote_estimee": 5.24
           },
           {
             "marche": "Victoire CD Nacional",
             "proba": 12.3,
-            "cote_estimee": 8.13
+            "cote_estimee": 8.11
           },
           {
             "marche": "Score exact : 2-0",
             "proba": 10.6,
-            "cote_estimee": 9.39
+            "cote_estimee": 9.4
           }
         ]
       },
@@ -2056,19 +2052,19 @@
       "combines": [
         {
           "taille": 2,
-          "proba": 77.2,
+          "proba": 77.1,
           "cote_estimee": 1.3,
           "selections": [
-            "Gil Vicente - Arouca : Moins de 3,5 buts (88.0 %)",
+            "Gil Vicente - Arouca : Moins de 3,5 buts (87.9 %)",
             "Porto - CD Nacional : Porto ou nul (87.7 %)"
           ]
         },
         {
           "taille": 3,
           "proba": 66.4,
-          "cote_estimee": 1.5,
+          "cote_estimee": 1.51,
           "selections": [
-            "Gil Vicente - Arouca : Moins de 3,5 buts (88.0 %)",
+            "Gil Vicente - Arouca : Moins de 3,5 buts (87.9 %)",
             "Porto - CD Nacional : Porto ou nul (87.7 %)",
             "Marítimo - Braga : Plus de 1,5 buts (86.1 %)"
           ]
@@ -2120,7 +2116,7 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 40.0,
+            "proba": 40.1,
             "cote_estimee": 2.5
           },
           {
@@ -2141,7 +2137,7 @@
           {
             "marche": "1re équipe à marquer : Blackburn",
             "proba": 25.0,
-            "cote_estimee": 4.0
+            "cote_estimee": 3.99
           },
           {
             "marche": "Plus de 3,5 buts",
@@ -2151,12 +2147,12 @@
           {
             "marche": "Score exact : 1-0",
             "proba": 15.9,
-            "cote_estimee": 6.28
+            "cote_estimee": 6.29
           },
           {
             "marche": "Victoire Blackburn",
             "proba": 13.2,
-            "cote_estimee": 7.58
+            "cote_estimee": 7.56
           }
         ],
         "Casa Pia - Famalicão": [
@@ -2202,7 +2198,7 @@
           },
           {
             "marche": "1re équipe à marquer : Casa Pia",
-            "proba": 44.0,
+            "proba": 44.1,
             "cote_estimee": 2.27
           },
           {
@@ -2238,13 +2234,95 @@
           {
             "marche": "Score exact : 1-1",
             "proba": 11.3,
-            "cote_estimee": 8.82
+            "cote_estimee": 8.81
+          }
+        ],
+        "Tottenham - Brighton Hove": [
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 89.8,
+            "cote_estimee": 1.11
+          },
+          {
+            "marche": "Brighton Hove ou nul",
+            "proba": 68.3,
+            "cote_estimee": 1.46
+          },
+          {
+            "marche": "Tottenham ou nul",
+            "proba": 67.2,
+            "cote_estimee": 1.49
+          },
+          {
+            "marche": "Tottenham ou nul et moins de 3,5 buts",
+            "proba": 60.8,
+            "cote_estimee": 1.64
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 54.6,
+            "cote_estimee": 1.83
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 53.5,
+            "cote_estimee": 1.87
+          },
+          {
+            "marche": "1re équipe à marquer : Brighton Hove",
+            "proba": 41.9,
+            "cote_estimee": 2.39
+          },
+          {
+            "marche": "1re équipe à marquer : Tottenham",
+            "proba": 40.9,
+            "cote_estimee": 2.45
+          },
+          {
+            "marche": "Match nul",
+            "proba": 35.5,
+            "cote_estimee": 2.82
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 35.2,
+            "cote_estimee": 2.84
+          },
+          {
+            "marche": "Victoire Brighton Hove",
+            "proba": 32.8,
+            "cote_estimee": 3.05
+          },
+          {
+            "marche": "Victoire Tottenham",
+            "proba": 31.7,
+            "cote_estimee": 3.16
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 25.8,
+            "cote_estimee": 3.88
+          },
+          {
+            "marche": "Score exact : 0-0",
+            "proba": 18.3,
+            "cote_estimee": 5.45
+          },
+          {
+            "marche": "Tottenham gagne et plus de 1,5 but",
+            "proba": 17.7,
+            "cote_estimee": 5.63
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 10.2,
+            "cote_estimee": 9.83
           }
         ],
         "Hull City - Leeds United": [
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 85.5,
+            "proba": 85.4,
             "cote_estimee": 1.17
           },
           {
@@ -2254,7 +2332,7 @@
           },
           {
             "marche": "Leeds United ou nul",
-            "proba": 66.4,
+            "proba": 66.3,
             "cote_estimee": 1.51
           },
           {
@@ -2285,11 +2363,11 @@
           {
             "marche": "Les deux équipes marquent",
             "proba": 41.4,
-            "cote_estimee": 2.42
+            "cote_estimee": 2.41
           },
           {
             "marche": "Victoire Hull City",
-            "proba": 33.6,
+            "proba": 33.7,
             "cote_estimee": 2.97
           },
           {
@@ -2304,8 +2382,8 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 32.7,
-            "cote_estimee": 3.06
+            "proba": 32.8,
+            "cote_estimee": 3.05
           },
           {
             "marche": "Hull City gagne et plus de 1,5 but",
@@ -2313,245 +2391,158 @@
             "cote_estimee": 4.7
           },
           {
+            "marche": "Plus de 3,5 buts",
+            "proba": 14.6,
+            "cote_estimee": 6.86
+          },
+          {
             "marche": "Score exact : 1-1",
             "proba": 14.6,
             "cote_estimee": 6.84
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 14.5,
-            "cote_estimee": 6.87
           }
         ],
-        "Tottenham - Brighton Hove": [
+        "Swansea - QPR": [
           {
-            "marche": "Moins de 3,5 buts",
-            "proba": 89.9,
-            "cote_estimee": 1.11
+            "marche": "Plus de 1,5 buts",
+            "proba": 81.3,
+            "cote_estimee": 1.23
           },
           {
-            "marche": "Brighton Hove ou nul",
-            "proba": 68.4,
-            "cote_estimee": 1.46
-          },
-          {
-            "marche": "Tottenham ou nul",
-            "proba": 67.2,
-            "cote_estimee": 1.49
-          },
-          {
-            "marche": "Tottenham ou nul et moins de 3,5 buts",
-            "proba": 60.8,
-            "cote_estimee": 1.64
+            "marche": "Swansea ou nul",
+            "proba": 81.2,
+            "cote_estimee": 1.23
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 54.6,
-            "cote_estimee": 1.83
+            "proba": 74.4,
+            "cote_estimee": 1.34
           },
           {
-            "marche": "Plus de 1,5 buts",
-            "proba": 53.4,
-            "cote_estimee": 1.87
+            "marche": "Moins de 3,5 buts",
+            "proba": 64.0,
+            "cote_estimee": 1.56
           },
           {
-            "marche": "1re équipe à marquer : Brighton Hove",
+            "marche": "1re équipe à marquer : Swansea",
+            "proba": 62.2,
+            "cote_estimee": 1.61
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 58.4,
+            "cote_estimee": 1.71
+          },
+          {
+            "marche": "Victoire Swansea",
+            "proba": 58.1,
+            "cote_estimee": 1.72
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 56.9,
+            "cote_estimee": 1.76
+          },
+          {
+            "marche": "Swansea ou nul et moins de 3,5 buts",
+            "proba": 50.9,
+            "cote_estimee": 1.97
+          },
+          {
+            "marche": "Swansea gagne et plus de 1,5 but",
+            "proba": 49.4,
+            "cote_estimee": 2.03
+          },
+          {
+            "marche": "QPR ou nul",
             "proba": 41.9,
             "cote_estimee": 2.39
           },
           {
-            "marche": "1re équipe à marquer : Tottenham",
-            "proba": 40.8,
-            "cote_estimee": 2.45
+            "marche": "Plus de 3,5 buts",
+            "proba": 36.0,
+            "cote_estimee": 2.78
+          },
+          {
+            "marche": "1re équipe à marquer : QPR",
+            "proba": 33.0,
+            "cote_estimee": 3.03
           },
           {
             "marche": "Match nul",
-            "proba": 35.5,
-            "cote_estimee": 2.81
+            "proba": 23.1,
+            "cote_estimee": 4.33
           },
           {
-            "marche": "Les deux équipes marquent",
-            "proba": 35.2,
-            "cote_estimee": 2.84
-          },
-          {
-            "marche": "Victoire Brighton Hove",
-            "proba": 32.8,
-            "cote_estimee": 3.05
-          },
-          {
-            "marche": "Victoire Tottenham",
-            "proba": 31.6,
-            "cote_estimee": 3.16
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 25.7,
-            "cote_estimee": 3.89
-          },
-          {
-            "marche": "Score exact : 0-0",
-            "proba": 18.4,
-            "cote_estimee": 5.44
-          },
-          {
-            "marche": "Tottenham gagne et plus de 1,5 but",
-            "proba": 17.7,
-            "cote_estimee": 5.65
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 10.1,
-            "cote_estimee": 9.86
-          }
-        ],
-        "Watford - Wolverhampton": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 78.2,
-            "cote_estimee": 1.28
-          },
-          {
-            "marche": "Wolverhampton ou nul",
-            "proba": 78.0,
-            "cote_estimee": 1.28
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 72.0,
-            "cote_estimee": 1.39
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 68.6,
-            "cote_estimee": 1.46
-          },
-          {
-            "marche": "1re équipe à marquer : Wolverhampton",
-            "proba": 58.6,
-            "cote_estimee": 1.71
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 55.2,
-            "cote_estimee": 1.81
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 53.7,
-            "cote_estimee": 1.86
-          },
-          {
-            "marche": "Victoire Wolverhampton",
-            "proba": 52.7,
-            "cote_estimee": 1.9
-          },
-          {
-            "marche": "Watford ou nul",
-            "proba": 47.3,
-            "cote_estimee": 2.12
-          },
-          {
-            "marche": "1re équipe à marquer : Watford",
-            "proba": 35.5,
-            "cote_estimee": 2.82
-          },
-          {
-            "marche": "Watford ou nul et moins de 3,5 buts",
-            "proba": 34.7,
-            "cote_estimee": 2.88
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 31.4,
-            "cote_estimee": 3.19
-          },
-          {
-            "marche": "Match nul",
-            "proba": 25.3,
-            "cote_estimee": 3.96
-          },
-          {
-            "marche": "Victoire Watford",
-            "proba": 22.0,
-            "cote_estimee": 4.54
-          },
-          {
-            "marche": "Watford gagne et plus de 1,5 but",
-            "proba": 16.6,
-            "cote_estimee": 6.03
+            "marche": "Victoire QPR",
+            "proba": 18.8,
+            "cote_estimee": 5.32
           },
           {
             "marche": "Score exact : 1-1",
-            "proba": 12.0,
-            "cote_estimee": 8.33
+            "proba": 10.8,
+            "cote_estimee": 9.22
           }
         ],
-        "Middlesbrough - Bolton": [
+        "West Brom - Preston NE": [
           {
-            "marche": "Middlesbrough ou nul",
-            "proba": 82.6,
-            "cote_estimee": 1.21
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 77.5,
-            "cote_estimee": 1.29
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 71.5,
-            "cote_estimee": 1.4
+            "marche": "West Brom ou nul",
+            "proba": 87.4,
+            "cote_estimee": 1.14
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 69.5,
-            "cote_estimee": 1.44
+            "proba": 76.7,
+            "cote_estimee": 1.3
           },
           {
-            "marche": "1re équipe à marquer : Middlesbrough",
-            "proba": 62.7,
-            "cote_estimee": 1.59
+            "marche": "Plus de 1,5 buts",
+            "proba": 71.1,
+            "cote_estimee": 1.41
           },
           {
-            "marche": "Victoire Middlesbrough",
-            "proba": 58.5,
-            "cote_estimee": 1.71
+            "marche": "But en 1re mi-temps",
+            "proba": 66.9,
+            "cote_estimee": 1.5
           },
           {
-            "marche": "Middlesbrough ou nul et moins de 3,5 buts",
-            "proba": 56.3,
-            "cote_estimee": 1.78
+            "marche": "1re équipe à marquer : West Brom",
+            "proba": 66.5,
+            "cote_estimee": 1.5
+          },
+          {
+            "marche": "West Brom ou nul et moins de 3,5 buts",
+            "proba": 66.1,
+            "cote_estimee": 1.51
+          },
+          {
+            "marche": "Victoire West Brom",
+            "proba": 63.5,
+            "cote_estimee": 1.58
+          },
+          {
+            "marche": "West Brom gagne et plus de 1,5 but",
+            "proba": 48.9,
+            "cote_estimee": 2.04
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 52.8,
-            "cote_estimee": 1.89
+            "proba": 44.4,
+            "cote_estimee": 2.25
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 51.8,
-            "cote_estimee": 1.93
+            "proba": 41.4,
+            "cote_estimee": 2.42
           },
           {
-            "marche": "Middlesbrough gagne et plus de 1,5 but",
-            "proba": 47.9,
-            "cote_estimee": 2.09
+            "marche": "Preston NE ou nul",
+            "proba": 36.5,
+            "cote_estimee": 2.74
           },
           {
-            "marche": "Bolton ou nul",
-            "proba": 41.5,
-            "cote_estimee": 2.41
-          },
-          {
-            "marche": "1re équipe à marquer : Bolton",
-            "proba": 31.1,
-            "cote_estimee": 3.21
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 30.5,
-            "cote_estimee": 3.27
+            "marche": "1re équipe à marquer : Preston NE",
+            "proba": 24.9,
+            "cote_estimee": 4.02
           },
           {
             "marche": "Match nul",
@@ -2559,178 +2550,183 @@
             "cote_estimee": 4.17
           },
           {
-            "marche": "Victoire Bolton",
-            "proba": 17.4,
-            "cote_estimee": 5.73
+            "marche": "Plus de 3,5 buts",
+            "proba": 23.3,
+            "cote_estimee": 4.3
           },
           {
-            "marche": "Score exact : 1-1",
-            "proba": 11.5,
-            "cote_estimee": 8.73
+            "marche": "Score exact : 1-0",
+            "proba": 14.5,
+            "cote_estimee": 6.88
+          },
+          {
+            "marche": "Victoire Preston NE",
+            "proba": 12.6,
+            "cote_estimee": 7.96
           }
         ],
-        "Norwich - Charlton": [
+        "Bristol City - Stoke": [
           {
-            "marche": "Norwich ou nul",
-            "proba": 87.2,
-            "cote_estimee": 1.15
+            "marche": "Stoke ou nul",
+            "proba": 85.6,
+            "cote_estimee": 1.17
           },
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 82.2,
-            "cote_estimee": 1.22
+            "proba": 77.0,
+            "cote_estimee": 1.3
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 75.2,
-            "cote_estimee": 1.33
-          },
-          {
-            "marche": "1re équipe à marquer : Norwich",
-            "proba": 68.4,
-            "cote_estimee": 1.46
-          },
-          {
-            "marche": "Victoire Norwich",
-            "proba": 67.1,
-            "cote_estimee": 1.49
+            "proba": 71.1,
+            "cote_estimee": 1.41
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 62.6,
-            "cote_estimee": 1.6
+            "proba": 70.1,
+            "cote_estimee": 1.43
+          },
+          {
+            "marche": "1re équipe à marquer : Stoke",
+            "proba": 65.7,
+            "cote_estimee": 1.52
+          },
+          {
+            "marche": "Victoire Stoke",
+            "proba": 62.7,
+            "cote_estimee": 1.59
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 59.8,
-            "cote_estimee": 1.67
-          },
-          {
-            "marche": "Norwich gagne et plus de 1,5 but",
-            "proba": 57.8,
-            "cote_estimee": 1.73
-          },
-          {
-            "marche": "Norwich ou nul et moins de 3,5 buts",
-            "proba": 53.2,
-            "cote_estimee": 1.88
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 52.8,
-            "cote_estimee": 1.89
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 37.4,
-            "cote_estimee": 2.67
-          },
-          {
-            "marche": "Charlton ou nul",
-            "proba": 32.9,
-            "cote_estimee": 3.04
-          },
-          {
-            "marche": "1re équipe à marquer : Charlton",
-            "proba": 27.1,
-            "cote_estimee": 3.69
-          },
-          {
-            "marche": "Match nul",
-            "proba": 20.1,
-            "cote_estimee": 4.98
-          },
-          {
-            "marche": "Victoire Charlton",
-            "proba": 12.8,
-            "cote_estimee": 7.81
-          },
-          {
-            "marche": "Score exact : 2-0",
-            "proba": 11.1,
-            "cote_estimee": 8.99
-          }
-        ],
-        "Derby County - Sheffield Utd": [
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 75.7,
-            "cote_estimee": 1.32
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 72.4,
-            "cote_estimee": 1.38
-          },
-          {
-            "marche": "Sheffield Utd ou nul",
-            "proba": 72.1,
-            "cote_estimee": 1.39
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 67.6,
-            "cote_estimee": 1.48
-          },
-          {
-            "marche": "Derby County ou nul",
-            "proba": 56.5,
-            "cote_estimee": 1.77
-          },
-          {
-            "marche": "1re équipe à marquer : Sheffield Utd",
-            "proba": 51.9,
+            "proba": 52.1,
             "cote_estimee": 1.92
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 51.2,
-            "cote_estimee": 1.95
+            "proba": 48.8,
+            "cote_estimee": 2.05
           },
           {
-            "marche": "Plus de 2,5 buts",
-            "proba": 45.7,
-            "cote_estimee": 2.19
+            "marche": "Bristol City ou nul",
+            "proba": 37.3,
+            "cote_estimee": 2.68
           },
           {
-            "marche": "Derby County ou nul et moins de 3,5 buts",
-            "proba": 44.1,
-            "cote_estimee": 2.27
+            "marche": "Plus de 3,5 buts",
+            "proba": 29.9,
+            "cote_estimee": 3.34
           },
           {
-            "marche": "Victoire Sheffield Utd",
-            "proba": 43.5,
-            "cote_estimee": 2.3
+            "marche": "Bristol City ou nul et moins de 3,5 buts",
+            "proba": 29.3,
+            "cote_estimee": 3.41
           },
           {
-            "marche": "1re équipe à marquer : Derby County",
-            "proba": 39.9,
-            "cote_estimee": 2.51
-          },
-          {
-            "marche": "Match nul",
-            "proba": 28.5,
-            "cote_estimee": 3.5
-          },
-          {
-            "marche": "Victoire Derby County",
+            "marche": "1re équipe à marquer : Bristol City",
             "proba": 27.9,
             "cote_estimee": 3.58
           },
           {
-            "marche": "Plus de 3,5 buts",
-            "proba": 24.3,
-            "cote_estimee": 4.11
+            "marche": "Match nul",
+            "proba": 22.9,
+            "cote_estimee": 4.38
           },
           {
-            "marche": "Derby County gagne et plus de 1,5 but",
-            "proba": 20.0,
-            "cote_estimee": 4.99
+            "marche": "Victoire Bristol City",
+            "proba": 14.4,
+            "cote_estimee": 6.93
+          },
+          {
+            "marche": "Score exact : 0-2",
+            "proba": 11.9,
+            "cote_estimee": 8.43
+          },
+          {
+            "marche": "Bristol City gagne et plus de 1,5 but",
+            "proba": 10.0,
+            "cote_estimee": 9.98
+          }
+        ],
+        "Burnley - Lincoln City": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 78.6,
+            "cote_estimee": 1.27
+          },
+          {
+            "marche": "Burnley ou nul",
+            "proba": 76.3,
+            "cote_estimee": 1.31
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 72.3,
+            "cote_estimee": 1.38
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 68.1,
+            "cote_estimee": 1.47
+          },
+          {
+            "marche": "1re équipe à marquer : Burnley",
+            "proba": 57.2,
+            "cote_estimee": 1.75
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 56.3,
+            "cote_estimee": 1.78
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 54.2,
+            "cote_estimee": 1.84
+          },
+          {
+            "marche": "Burnley ou nul et moins de 3,5 buts",
+            "proba": 51.2,
+            "cote_estimee": 1.95
+          },
+          {
+            "marche": "Victoire Burnley",
+            "proba": 50.8,
+            "cote_estimee": 1.97
+          },
+          {
+            "marche": "Lincoln City ou nul",
+            "proba": 49.2,
+            "cote_estimee": 2.03
+          },
+          {
+            "marche": "Burnley gagne et plus de 1,5 but",
+            "proba": 41.7,
+            "cote_estimee": 2.4
+          },
+          {
+            "marche": "1re équipe à marquer : Lincoln City",
+            "proba": 37.0,
+            "cote_estimee": 2.7
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 31.9,
+            "cote_estimee": 3.13
+          },
+          {
+            "marche": "Match nul",
+            "proba": 25.5,
+            "cote_estimee": 3.92
+          },
+          {
+            "marche": "Victoire Lincoln City",
+            "proba": 23.7,
+            "cote_estimee": 4.22
           },
           {
             "marche": "Score exact : 1-1",
-            "proba": 13.6,
-            "cote_estimee": 7.35
+            "proba": 12.1,
+            "cote_estimee": 8.26
           }
         ],
         "Millwall - Portsmouth": [
@@ -2746,7 +2742,7 @@
           },
           {
             "marche": "Millwall ou nul et moins de 3,5 buts",
-            "proba": 65.7,
+            "proba": 65.6,
             "cote_estimee": 1.52
           },
           {
@@ -2772,7 +2768,7 @@
           {
             "marche": "Victoire Millwall",
             "proba": 38.5,
-            "cote_estimee": 2.6
+            "cote_estimee": 2.59
           },
           {
             "marche": "1re équipe à marquer : Portsmouth",
@@ -2782,7 +2778,7 @@
           {
             "marche": "Les deux équipes marquent",
             "proba": 35.4,
-            "cote_estimee": 2.83
+            "cote_estimee": 2.82
           },
           {
             "marche": "Match nul",
@@ -2796,7 +2792,7 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 26.5,
+            "proba": 26.6,
             "cote_estimee": 3.77
           },
           {
@@ -2806,95 +2802,95 @@
           },
           {
             "marche": "Score exact : 0-0",
-            "proba": 17.9,
-            "cote_estimee": 5.6
+            "proba": 17.8,
+            "cote_estimee": 5.61
           },
           {
             "marche": "Plus de 3,5 buts",
             "proba": 10.6,
-            "cote_estimee": 9.43
+            "cote_estimee": 9.4
           }
         ],
-        "West Brom - Preston NE": [
-          {
-            "marche": "West Brom ou nul",
-            "proba": 87.5,
-            "cote_estimee": 1.14
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 76.7,
-            "cote_estimee": 1.3
-          },
+        "Watford - Wolverhampton": [
           {
             "marche": "Plus de 1,5 buts",
-            "proba": 71.1,
-            "cote_estimee": 1.41
+            "proba": 78.2,
+            "cote_estimee": 1.28
+          },
+          {
+            "marche": "Wolverhampton ou nul",
+            "proba": 78.0,
+            "cote_estimee": 1.28
           },
           {
             "marche": "But en 1re mi-temps",
-            "proba": 66.9,
-            "cote_estimee": 1.5
+            "proba": 72.0,
+            "cote_estimee": 1.39
           },
           {
-            "marche": "1re équipe à marquer : West Brom",
-            "proba": 66.6,
-            "cote_estimee": 1.5
+            "marche": "Moins de 3,5 buts",
+            "proba": 68.6,
+            "cote_estimee": 1.46
           },
           {
-            "marche": "West Brom ou nul et moins de 3,5 buts",
-            "proba": 66.1,
-            "cote_estimee": 1.51
-          },
-          {
-            "marche": "Victoire West Brom",
-            "proba": 63.5,
-            "cote_estimee": 1.57
-          },
-          {
-            "marche": "West Brom gagne et plus de 1,5 but",
-            "proba": 49.0,
-            "cote_estimee": 2.04
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 44.4,
-            "cote_estimee": 2.25
+            "marche": "1re équipe à marquer : Wolverhampton",
+            "proba": 58.5,
+            "cote_estimee": 1.71
           },
           {
             "marche": "Les deux équipes marquent",
-            "proba": 41.3,
-            "cote_estimee": 2.42
+            "proba": 55.2,
+            "cote_estimee": 1.81
           },
           {
-            "marche": "Preston NE ou nul",
-            "proba": 36.5,
-            "cote_estimee": 2.74
+            "marche": "Plus de 2,5 buts",
+            "proba": 53.7,
+            "cote_estimee": 1.86
           },
           {
-            "marche": "1re équipe à marquer : Preston NE",
-            "proba": 24.8,
-            "cote_estimee": 4.03
+            "marche": "Victoire Wolverhampton",
+            "proba": 52.7,
+            "cote_estimee": 1.9
           },
           {
-            "marche": "Match nul",
-            "proba": 24.0,
-            "cote_estimee": 4.17
+            "marche": "Watford ou nul",
+            "proba": 47.3,
+            "cote_estimee": 2.11
+          },
+          {
+            "marche": "1re équipe à marquer : Watford",
+            "proba": 35.5,
+            "cote_estimee": 2.81
+          },
+          {
+            "marche": "Watford ou nul et moins de 3,5 buts",
+            "proba": 34.8,
+            "cote_estimee": 2.88
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 23.3,
-            "cote_estimee": 4.3
+            "proba": 31.4,
+            "cote_estimee": 3.19
           },
           {
-            "marche": "Score exact : 1-0",
-            "proba": 14.5,
-            "cote_estimee": 6.87
+            "marche": "Match nul",
+            "proba": 25.3,
+            "cote_estimee": 3.96
           },
           {
-            "marche": "Victoire Preston NE",
-            "proba": 12.5,
-            "cote_estimee": 7.98
+            "marche": "Victoire Watford",
+            "proba": 22.0,
+            "cote_estimee": 4.54
+          },
+          {
+            "marche": "Watford gagne et plus de 1,5 but",
+            "proba": 16.6,
+            "cote_estimee": 6.02
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 12.0,
+            "cote_estimee": 8.33
           }
         ]
       },
@@ -2965,6 +2961,39 @@
             "Match équilibré (1,5 - 1,7 buts attendus)."
           ]
         },
+        "Tottenham - Brighton Hove": {
+          "heure": "2026-12-29T19:30:00Z",
+          "ligue": "Premier League",
+          "dom": "Tottenham",
+          "ext": "Brighton Hove",
+          "logo_dom": "https://crests.football-data.org/73.png",
+          "logo_ext": "https://crests.football-data.org/397.png",
+          "forme_dom": "VNNDD",
+          "forme_ext": "DNNVV",
+          "buts_attendus": [
+            0.87,
+            0.89
+          ],
+          "scores": [
+            [
+              "0-0",
+              18.3
+            ],
+            [
+              "1-1",
+              14.4
+            ],
+            [
+              "0-1",
+              14.3
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Tottenham 1V 2N 2D, Brighton Hove 2V 2N 1D.",
+            "Tottenham encaisse peu; Brighton Hove encaisse peu.",
+            "Match équilibré (0,9 - 0,9 buts attendus)."
+          ]
+        },
         "Hull City - Leeds United": {
           "heure": "2026-12-29T19:30:00Z",
           "ligue": "Premier League",
@@ -2998,202 +3027,37 @@
             "Match équilibré (1,0 - 1,0 buts attendus)."
           ]
         },
-        "Tottenham - Brighton Hove": {
-          "heure": "2026-12-29T19:30:00Z",
-          "ligue": "Premier League",
-          "dom": "Tottenham",
-          "ext": "Brighton Hove",
-          "logo_dom": "https://crests.football-data.org/73.png",
-          "logo_ext": "https://crests.football-data.org/397.png",
-          "forme_dom": "VNNDD",
-          "forme_ext": "DNNVV",
-          "buts_attendus": [
-            0.87,
-            0.89
-          ],
-          "scores": [
-            [
-              "0-0",
-              18.4
-            ],
-            [
-              "1-1",
-              14.4
-            ],
-            [
-              "0-1",
-              14.3
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Tottenham 1V 2N 2D, Brighton Hove 2V 2N 1D.",
-            "Tottenham encaisse peu; Brighton Hove encaisse peu.",
-            "Match équilibré (0,9 - 0,9 buts attendus)."
-          ]
-        },
-        "Watford - Wolverhampton": {
+        "Swansea - QPR": {
           "heure": "2026-12-29T19:45:00Z",
           "ligue": "Championship",
-          "dom": "Watford",
-          "ext": "Wolverhampton",
-          "logo_dom": "https://crests.football-data.org/346.png",
-          "logo_ext": "https://crests.football-data.org/76.png",
-          "forme_dom": "NDNDV",
-          "forme_ext": "NVVND",
+          "dom": "Swansea",
+          "ext": "QPR",
+          "logo_dom": "https://crests.football-data.org/72.png",
+          "logo_ext": "https://crests.football-data.org/69.png",
+          "forme_dom": "VVDNN",
+          "forme_ext": "NDDVD",
           "buts_attendus": [
-            1.07,
-            1.76
+            1.98,
+            1.05
           ],
           "scores": [
             [
               "1-1",
-              12.0
-            ],
-            [
-              "1-2",
-              9.8
-            ],
-            [
-              "0-1",
-              9.5
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Watford 1V 2N 2D, Wolverhampton 2V 2N 1D.",
-            "Watford encaisse beaucoup; Wolverhampton marque plus que la moyenne; Wolverhampton encaisse peu.",
-            "Wolverhampton est favori (1,8 but attendu contre 1,1) malgré le déplacement."
-          ]
-        },
-        "Middlesbrough - Bolton": {
-          "heure": "2026-12-29T19:45:00Z",
-          "ligue": "Championship",
-          "dom": "Middlesbrough",
-          "ext": "Bolton",
-          "logo_dom": "https://crests.football-data.org/343.png",
-          "logo_ext": "https://crests.football-data.org/60.png",
-          "forme_dom": "DNVVV",
-          "forme_ext": "VVVVD",
-          "buts_attendus": [
-            1.86,
-            0.93
-          ],
-          "scores": [
-            [
-              "1-1",
-              11.5
-            ],
-            [
-              "2-0",
-              10.7
-            ],
-            [
-              "1-0",
-              10.6
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Middlesbrough 3V 1N 1D, Bolton 4V 0N 1D.",
-            "Middlesbrough encaisse peu; Bolton marque plus que la moyenne.",
-            "Middlesbrough est favori (1,9 but attendu contre 0,9), aidé par le terrain."
-          ]
-        },
-        "Norwich - Charlton": {
-          "heure": "2026-12-29T19:45:00Z",
-          "ligue": "Championship",
-          "dom": "Norwich",
-          "ext": "Charlton",
-          "logo_dom": "https://crests.football-data.org/68.png",
-          "logo_ext": "https://crests.football-data.org/348.png",
-          "forme_dom": "NNNNV",
-          "forme_ext": "DVDNN",
-          "buts_attendus": [
-            2.22,
-            0.88
-          ],
-          "scores": [
-            [
-              "2-0",
-              11.1
+              10.8
             ],
             [
               "2-1",
-              9.8
+              9.9
             ],
             [
-              "1-1",
+              "2-0",
               9.5
             ]
           ],
           "explication": [
-            "Forme sur les 5 derniers matchs : Norwich 1V 4N 0D, Charlton 1V 2N 2D.",
-            "Norwich marque plus que la moyenne.",
-            "Norwich est favori (2,2 buts attendus contre 0,9), aidé par le terrain."
-          ]
-        },
-        "Derby County - Sheffield Utd": {
-          "heure": "2026-12-29T19:45:00Z",
-          "ligue": "Championship",
-          "dom": "Derby County",
-          "ext": "Sheffield Utd",
-          "logo_dom": "https://crests.football-data.org/342.png",
-          "logo_ext": "https://crests.football-data.org/356.png",
-          "forme_dom": "NNVVN",
-          "forme_ext": "NNNVD",
-          "buts_attendus": [
-            1.09,
-            1.42
-          ],
-          "scores": [
-            [
-              "1-1",
-              13.6
-            ],
-            [
-              "0-1",
-              10.6
-            ],
-            [
-              "0-0",
-              9.2
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Derby County 2V 3N 0D, Sheffield Utd 1V 3N 1D.",
-            "Derby County marque peu; Sheffield Utd encaisse peu.",
-            "Sheffield Utd est favori (1,4 but attendu contre 1,1) malgré le déplacement."
-          ]
-        },
-        "Millwall - Portsmouth": {
-          "heure": "2026-12-29T19:45:00Z",
-          "ligue": "Championship",
-          "dom": "Millwall",
-          "ext": "Portsmouth",
-          "logo_dom": "https://crests.football-data.org/384.png",
-          "logo_ext": "https://crests.football-data.org/325.png",
-          "forme_dom": "DVNNN",
-          "forme_ext": "DDVDD",
-          "buts_attendus": [
-            1.0,
-            0.78
-          ],
-          "scores": [
-            [
-              "0-0",
-              17.9
-            ],
-            [
-              "1-0",
-              15.8
-            ],
-            [
-              "1-1",
-              14.2
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Millwall 1V 3N 1D, Portsmouth 1V 0N 4D.",
-            "Millwall marque peu; Portsmouth marque peu; Portsmouth encaisse peu.",
-            "Millwall est favori (1,0 but attendu contre 0,8), aidé par le terrain."
+            "Forme sur les 5 derniers matchs : Swansea 2V 2N 1D, QPR 1V 1N 3D.",
+            "Swansea marque plus que la moyenne; QPR marque peu.",
+            "Swansea est favori (2,0 buts attendus contre 1,1), aidé par le terrain."
           ]
         },
         "West Brom - Preston NE": {
@@ -3228,219 +3092,187 @@
             "West Brom marque plus que la moyenne; West Brom encaisse peu.",
             "West Brom est favori (1,8 but attendu contre 0,7), aidé par le terrain."
           ]
+        },
+        "Bristol City - Stoke": {
+          "heure": "2026-12-29T19:45:00Z",
+          "ligue": "Championship",
+          "dom": "Bristol City",
+          "ext": "Stoke",
+          "logo_dom": "https://crests.football-data.org/387.png",
+          "logo_ext": "https://crests.football-data.org/70.png",
+          "forme_dom": "DDDDD",
+          "forme_ext": "DVDVN",
+          "buts_attendus": [
+            0.82,
+            1.94
+          ],
+          "scores": [
+            [
+              "0-2",
+              11.9
+            ],
+            [
+              "0-1",
+              11.5
+            ],
+            [
+              "1-1",
+              10.9
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Bristol City 0V 0N 5D, Stoke 2V 1N 2D.",
+            "Bristol City marque peu; Bristol City encaisse beaucoup; Stoke encaisse peu.",
+            "Stoke est favori (1,9 but attendu contre 0,8) malgré le déplacement."
+          ]
+        },
+        "Burnley - Lincoln City": {
+          "heure": "2026-12-29T19:45:00Z",
+          "ligue": "Championship",
+          "dom": "Burnley",
+          "ext": "Lincoln City",
+          "logo_dom": "https://crests.football-data.org/328.png",
+          "logo_ext": "https://crests.football-data.org/1126.png",
+          "forme_dom": "VNNDN",
+          "forme_ext": "NDVNN",
+          "buts_attendus": [
+            1.73,
+            1.12
+          ],
+          "scores": [
+            [
+              "1-1",
+              12.1
+            ],
+            [
+              "2-1",
+              9.7
+            ],
+            [
+              "1-0",
+              9.1
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Burnley 1V 3N 1D, Lincoln City 1V 3N 1D.",
+            "Burnley encaisse beaucoup; Lincoln City marque peu.",
+            "Burnley est favori (1,7 but attendu contre 1,1), aidé par le terrain."
+          ]
+        },
+        "Millwall - Portsmouth": {
+          "heure": "2026-12-29T19:45:00Z",
+          "ligue": "Championship",
+          "dom": "Millwall",
+          "ext": "Portsmouth",
+          "logo_dom": "https://crests.football-data.org/384.png",
+          "logo_ext": "https://crests.football-data.org/325.png",
+          "forme_dom": "DVNNN",
+          "forme_ext": "DDVDD",
+          "buts_attendus": [
+            1.0,
+            0.78
+          ],
+          "scores": [
+            [
+              "0-0",
+              17.8
+            ],
+            [
+              "1-0",
+              15.7
+            ],
+            [
+              "1-1",
+              14.2
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Millwall 1V 3N 1D, Portsmouth 1V 0N 4D.",
+            "Millwall marque peu; Portsmouth marque peu; Portsmouth encaisse peu.",
+            "Millwall est favori (1,0 but attendu contre 0,8), aidé par le terrain."
+          ]
+        },
+        "Watford - Wolverhampton": {
+          "heure": "2026-12-29T19:45:00Z",
+          "ligue": "Championship",
+          "dom": "Watford",
+          "ext": "Wolverhampton",
+          "logo_dom": "https://crests.football-data.org/346.png",
+          "logo_ext": "https://crests.football-data.org/76.png",
+          "forme_dom": "NDNDV",
+          "forme_ext": "NVVND",
+          "buts_attendus": [
+            1.07,
+            1.76
+          ],
+          "scores": [
+            [
+              "1-1",
+              12.0
+            ],
+            [
+              "1-2",
+              9.8
+            ],
+            [
+              "0-1",
+              9.5
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Watford 1V 2N 2D, Wolverhampton 2V 2N 1D.",
+            "Watford encaisse beaucoup; Wolverhampton marque plus que la moyenne; Wolverhampton encaisse peu.",
+            "Wolverhampton est favori (1,8 but attendu contre 1,1) malgré le déplacement."
+          ]
         }
       },
       "combines": [
         {
           "taille": 2,
-          "proba": 80.4,
-          "cote_estimee": 1.24,
+          "proba": 80.3,
+          "cote_estimee": 1.25,
           "selections": [
-            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.9 %)",
+            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.8 %)",
             "Millwall - Portsmouth : Moins de 3,5 buts (89.4 %)"
           ]
         },
         {
           "taille": 3,
-          "proba": 70.3,
-          "cote_estimee": 1.42,
+          "proba": 70.2,
+          "cote_estimee": 1.43,
           "selections": [
-            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.9 %)",
+            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.8 %)",
             "Millwall - Portsmouth : Moins de 3,5 buts (89.4 %)",
-            "West Brom - Preston NE : West Brom ou nul (87.5 %)"
+            "West Brom - Preston NE : West Brom ou nul (87.4 %)"
           ]
         },
         {
           "taille": 4,
-          "proba": 61.3,
-          "cote_estimee": 1.63,
+          "proba": 60.9,
+          "cote_estimee": 1.64,
           "selections": [
-            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.9 %)",
+            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.8 %)",
             "Millwall - Portsmouth : Moins de 3,5 buts (89.4 %)",
-            "West Brom - Preston NE : West Brom ou nul (87.5 %)",
-            "Norwich - Charlton : Norwich ou nul (87.2 %)"
+            "West Brom - Preston NE : West Brom ou nul (87.4 %)",
+            "Wrexham - Blackburn : Wrexham ou nul (86.8 %)"
           ]
         },
         {
           "taille": 5,
-          "proba": 53.2,
-          "cote_estimee": 1.88,
+          "proba": 52.1,
+          "cote_estimee": 1.92,
           "selections": [
-            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.9 %)",
+            "Tottenham - Brighton Hove : Moins de 3,5 buts (89.8 %)",
             "Millwall - Portsmouth : Moins de 3,5 buts (89.4 %)",
-            "West Brom - Preston NE : West Brom ou nul (87.5 %)",
-            "Norwich - Charlton : Norwich ou nul (87.2 %)",
-            "Wrexham - Blackburn : Wrexham ou nul (86.8 %)"
+            "West Brom - Preston NE : West Brom ou nul (87.4 %)",
+            "Wrexham - Blackburn : Wrexham ou nul (86.8 %)",
+            "Bristol City - Stoke : Stoke ou nul (85.6 %)"
           ]
         }
       ]
     },
     "2026-12-30": {
       "matchs": {
-        "Fulham - Arsenal": [
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 78.3,
-            "cote_estimee": 1.28
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 72.0,
-            "cote_estimee": 1.39
-          },
-          {
-            "marche": "Arsenal ou nul",
-            "proba": 71.9,
-            "cote_estimee": 1.39
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 68.6,
-            "cote_estimee": 1.46
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 57.3,
-            "cote_estimee": 1.74
-          },
-          {
-            "marche": "Fulham ou nul",
-            "proba": 54.6,
-            "cote_estimee": 1.83
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 53.7,
-            "cote_estimee": 1.86
-          },
-          {
-            "marche": "1re équipe à marquer : Arsenal",
-            "proba": 53.4,
-            "cote_estimee": 1.87
-          },
-          {
-            "marche": "Victoire Arsenal",
-            "proba": 45.4,
-            "cote_estimee": 2.2
-          },
-          {
-            "marche": "1re équipe à marquer : Fulham",
-            "proba": 40.6,
-            "cote_estimee": 2.46
-          },
-          {
-            "marche": "Fulham ou nul et moins de 3,5 buts",
-            "proba": 39.0,
-            "cote_estimee": 2.57
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 31.4,
-            "cote_estimee": 3.18
-          },
-          {
-            "marche": "Victoire Fulham",
-            "proba": 28.1,
-            "cote_estimee": 3.55
-          },
-          {
-            "marche": "Match nul",
-            "proba": 26.5,
-            "cote_estimee": 3.78
-          },
-          {
-            "marche": "Fulham gagne et plus de 1,5 but",
-            "proba": 21.8,
-            "cote_estimee": 4.58
-          },
-          {
-            "marche": "Score exact : 1-1",
-            "proba": 12.5,
-            "cote_estimee": 7.98
-          }
-        ],
-        "Newcastle - Nottingham": [
-          {
-            "marche": "Newcastle ou nul",
-            "proba": 83.1,
-            "cote_estimee": 1.2
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 77.3,
-            "cote_estimee": 1.29
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 70.7,
-            "cote_estimee": 1.42
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 66.5,
-            "cote_estimee": 1.5
-          },
-          {
-            "marche": "Newcastle ou nul et moins de 3,5 buts",
-            "proba": 63.3,
-            "cote_estimee": 1.58
-          },
-          {
-            "marche": "1re équipe à marquer : Newcastle",
-            "proba": 61.6,
-            "cote_estimee": 1.62
-          },
-          {
-            "marche": "Victoire Newcastle",
-            "proba": 56.8,
-            "cote_estimee": 1.76
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 44.8,
-            "cote_estimee": 2.23
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 43.7,
-            "cote_estimee": 2.29
-          },
-          {
-            "marche": "Nottingham ou nul",
-            "proba": 43.2,
-            "cote_estimee": 2.32
-          },
-          {
-            "marche": "Newcastle gagne et plus de 1,5 but",
-            "proba": 43.2,
-            "cote_estimee": 2.31
-          },
-          {
-            "marche": "1re équipe à marquer : Nottingham",
-            "proba": 29.5,
-            "cote_estimee": 3.38
-          },
-          {
-            "marche": "Match nul",
-            "proba": 26.3,
-            "cote_estimee": 3.8
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 22.7,
-            "cote_estimee": 4.4
-          },
-          {
-            "marche": "Victoire Nottingham",
-            "proba": 16.9,
-            "cote_estimee": 5.92
-          },
-          {
-            "marche": "Score exact : 1-0",
-            "proba": 13.6,
-            "cote_estimee": 7.37
-          }
-        ],
         "Crystal Palace - Bournemouth": [
           {
             "marche": "Plus de 1,5 buts",
@@ -3479,12 +3311,12 @@
           },
           {
             "marche": "Victoire Bournemouth",
-            "proba": 52.3,
-            "cote_estimee": 1.91
+            "proba": 52.2,
+            "cote_estimee": 1.92
           },
           {
             "marche": "Crystal Palace ou nul",
-            "proba": 47.7,
+            "proba": 47.8,
             "cote_estimee": 2.09
           },
           {
@@ -3500,12 +3332,12 @@
           {
             "marche": "Crystal Palace ou nul et moins de 3,5 buts",
             "proba": 30.9,
-            "cote_estimee": 3.24
+            "cote_estimee": 3.23
           },
           {
             "marche": "Victoire Crystal Palace",
             "proba": 24.1,
-            "cote_estimee": 4.16
+            "cote_estimee": 4.15
           },
           {
             "marche": "Match nul",
@@ -3638,28 +3470,28 @@
           },
           {
             "marche": "Victoire Brentford",
-            "proba": 58.6,
+            "proba": 58.5,
             "cote_estimee": 1.71
           },
           {
             "marche": "Moins de 3,5 buts",
-            "proba": 57.4,
+            "proba": 57.5,
             "cote_estimee": 1.74
           },
           {
             "marche": "Plus de 3,5 buts",
-            "proba": 42.6,
+            "proba": 42.5,
             "cote_estimee": 2.35
           },
           {
             "marche": "Coventry City ou nul",
-            "proba": 41.4,
+            "proba": 41.5,
             "cote_estimee": 2.41
           },
           {
             "marche": "1re équipe à marquer : Coventry City",
             "proba": 34.3,
-            "cote_estimee": 2.92
+            "cote_estimee": 2.91
           },
           {
             "marche": "Coventry City ou nul et moins de 3,5 buts",
@@ -3668,23 +3500,269 @@
           },
           {
             "marche": "Match nul",
-            "proba": 21.8,
-            "cote_estimee": 4.58
+            "proba": 21.9,
+            "cote_estimee": 4.57
           },
           {
             "marche": "Victoire Coventry City",
             "proba": 19.6,
-            "cote_estimee": 5.1
+            "cote_estimee": 5.09
           },
           {
             "marche": "Coventry City gagne et plus de 1,5 but",
             "proba": 16.1,
-            "cote_estimee": 6.22
+            "cote_estimee": 6.21
           },
           {
             "marche": "Score exact : 1-1",
             "proba": 9.8,
-            "cote_estimee": 10.17
+            "cote_estimee": 10.16
+          }
+        ],
+        "Newcastle - Nottingham": [
+          {
+            "marche": "Newcastle ou nul",
+            "proba": 83.1,
+            "cote_estimee": 1.2
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 77.3,
+            "cote_estimee": 1.29
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 70.7,
+            "cote_estimee": 1.41
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 66.5,
+            "cote_estimee": 1.5
+          },
+          {
+            "marche": "Newcastle ou nul et moins de 3,5 buts",
+            "proba": 63.3,
+            "cote_estimee": 1.58
+          },
+          {
+            "marche": "1re équipe à marquer : Newcastle",
+            "proba": 61.6,
+            "cote_estimee": 1.62
+          },
+          {
+            "marche": "Victoire Newcastle",
+            "proba": 56.8,
+            "cote_estimee": 1.76
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 44.9,
+            "cote_estimee": 2.23
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 43.8,
+            "cote_estimee": 2.28
+          },
+          {
+            "marche": "Nottingham ou nul",
+            "proba": 43.2,
+            "cote_estimee": 2.31
+          },
+          {
+            "marche": "Newcastle gagne et plus de 1,5 but",
+            "proba": 43.2,
+            "cote_estimee": 2.31
+          },
+          {
+            "marche": "1re équipe à marquer : Nottingham",
+            "proba": 29.6,
+            "cote_estimee": 3.38
+          },
+          {
+            "marche": "Match nul",
+            "proba": 26.3,
+            "cote_estimee": 3.8
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 22.7,
+            "cote_estimee": 4.4
+          },
+          {
+            "marche": "Victoire Nottingham",
+            "proba": 16.9,
+            "cote_estimee": 5.91
+          },
+          {
+            "marche": "Score exact : 1-0",
+            "proba": 13.6,
+            "cote_estimee": 7.38
+          }
+        ],
+        "Fulham - Arsenal": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 78.3,
+            "cote_estimee": 1.28
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 72.0,
+            "cote_estimee": 1.39
+          },
+          {
+            "marche": "Arsenal ou nul",
+            "proba": 71.8,
+            "cote_estimee": 1.39
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 68.6,
+            "cote_estimee": 1.46
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 57.3,
+            "cote_estimee": 1.74
+          },
+          {
+            "marche": "Fulham ou nul",
+            "proba": 54.6,
+            "cote_estimee": 1.83
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 53.7,
+            "cote_estimee": 1.86
+          },
+          {
+            "marche": "1re équipe à marquer : Arsenal",
+            "proba": 53.4,
+            "cote_estimee": 1.87
+          },
+          {
+            "marche": "Victoire Arsenal",
+            "proba": 45.4,
+            "cote_estimee": 2.2
+          },
+          {
+            "marche": "1re équipe à marquer : Fulham",
+            "proba": 40.7,
+            "cote_estimee": 2.46
+          },
+          {
+            "marche": "Fulham ou nul et moins de 3,5 buts",
+            "proba": 39.0,
+            "cote_estimee": 2.56
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 31.4,
+            "cote_estimee": 3.18
+          },
+          {
+            "marche": "Victoire Fulham",
+            "proba": 28.2,
+            "cote_estimee": 3.55
+          },
+          {
+            "marche": "Match nul",
+            "proba": 26.5,
+            "cote_estimee": 3.78
+          },
+          {
+            "marche": "Fulham gagne et plus de 1,5 but",
+            "proba": 21.9,
+            "cote_estimee": 4.57
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 12.5,
+            "cote_estimee": 7.98
+          }
+        ],
+        "Estoril Praia - Alverca": [
+          {
+            "marche": "Alverca ou nul",
+            "proba": 84.9,
+            "cote_estimee": 1.18
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 77.5,
+            "cote_estimee": 1.29
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 71.5,
+            "cote_estimee": 1.4
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 69.5,
+            "cote_estimee": 1.44
+          },
+          {
+            "marche": "1re équipe à marquer : Alverca",
+            "proba": 65.1,
+            "cote_estimee": 1.54
+          },
+          {
+            "marche": "Victoire Alverca",
+            "proba": 61.9,
+            "cote_estimee": 1.62
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 52.8,
+            "cote_estimee": 1.9
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 49.9,
+            "cote_estimee": 2.0
+          },
+          {
+            "marche": "Estoril Praia ou nul",
+            "proba": 38.1,
+            "cote_estimee": 2.62
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 30.5,
+            "cote_estimee": 3.27
+          },
+          {
+            "marche": "Estoril Praia ou nul et moins de 3,5 buts",
+            "proba": 29.6,
+            "cote_estimee": 3.38
+          },
+          {
+            "marche": "1re équipe à marquer : Estoril Praia",
+            "proba": 28.8,
+            "cote_estimee": 3.48
+          },
+          {
+            "marche": "Match nul",
+            "proba": 23.0,
+            "cote_estimee": 4.35
+          },
+          {
+            "marche": "Victoire Estoril Praia",
+            "proba": 15.1,
+            "cote_estimee": 6.62
+          },
+          {
+            "marche": "Score exact : 0-2",
+            "proba": 11.5,
+            "cote_estimee": 8.69
+          },
+          {
+            "marche": "Estoril Praia gagne et plus de 1,5 but",
+            "proba": 10.7,
+            "cote_estimee": 9.38
           }
         ],
         "Ipswich Town - Chelsea": [
@@ -3705,7 +3783,7 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 62.3,
+            "proba": 62.2,
             "cote_estimee": 1.61
           },
           {
@@ -3720,17 +3798,17 @@
           },
           {
             "marche": "1re équipe à marquer : Chelsea",
-            "proba": 58.8,
+            "proba": 58.7,
             "cote_estimee": 1.7
           },
           {
             "marche": "Victoire Chelsea",
-            "proba": 53.4,
-            "cote_estimee": 1.87
+            "proba": 53.3,
+            "cote_estimee": 1.88
           },
           {
             "marche": "Ipswich Town ou nul",
-            "proba": 46.6,
+            "proba": 46.7,
             "cote_estimee": 2.14
           },
           {
@@ -3746,7 +3824,7 @@
           {
             "marche": "Ipswich Town ou nul et moins de 3,5 buts",
             "proba": 30.3,
-            "cote_estimee": 3.31
+            "cote_estimee": 3.3
           },
           {
             "marche": "Match nul",
@@ -3756,17 +3834,17 @@
           {
             "marche": "Victoire Ipswich Town",
             "proba": 23.2,
-            "cote_estimee": 4.31
+            "cote_estimee": 4.3
           },
           {
             "marche": "Ipswich Town gagne et plus de 1,5 but",
             "proba": 19.0,
-            "cote_estimee": 5.27
+            "cote_estimee": 5.26
           },
           {
             "marche": "Score exact : 1-1",
             "proba": 10.7,
-            "cote_estimee": 9.39
+            "cote_estimee": 9.38
           }
         ],
         "Aston Villa - Liverpool": [
@@ -3792,7 +3870,7 @@
           },
           {
             "marche": "Plus de 2,5 buts",
-            "proba": 64.2,
+            "proba": 64.1,
             "cote_estimee": 1.56
           },
           {
@@ -3850,157 +3928,9 @@
             "proba": 10.7,
             "cote_estimee": 9.38
           }
-        ],
-        "Estoril Praia - Alverca": [
-          {
-            "marche": "Alverca ou nul",
-            "proba": 84.9,
-            "cote_estimee": 1.18
-          },
-          {
-            "marche": "Plus de 1,5 buts",
-            "proba": 77.5,
-            "cote_estimee": 1.29
-          },
-          {
-            "marche": "But en 1re mi-temps",
-            "proba": 71.5,
-            "cote_estimee": 1.4
-          },
-          {
-            "marche": "Moins de 3,5 buts",
-            "proba": 69.5,
-            "cote_estimee": 1.44
-          },
-          {
-            "marche": "1re équipe à marquer : Alverca",
-            "proba": 65.1,
-            "cote_estimee": 1.54
-          },
-          {
-            "marche": "Victoire Alverca",
-            "proba": 62.0,
-            "cote_estimee": 1.61
-          },
-          {
-            "marche": "Plus de 2,5 buts",
-            "proba": 52.8,
-            "cote_estimee": 1.89
-          },
-          {
-            "marche": "Les deux équipes marquent",
-            "proba": 49.9,
-            "cote_estimee": 2.0
-          },
-          {
-            "marche": "Estoril Praia ou nul",
-            "proba": 38.0,
-            "cote_estimee": 2.63
-          },
-          {
-            "marche": "Plus de 3,5 buts",
-            "proba": 30.5,
-            "cote_estimee": 3.27
-          },
-          {
-            "marche": "Estoril Praia ou nul et moins de 3,5 buts",
-            "proba": 29.6,
-            "cote_estimee": 3.38
-          },
-          {
-            "marche": "1re équipe à marquer : Estoril Praia",
-            "proba": 28.7,
-            "cote_estimee": 3.48
-          },
-          {
-            "marche": "Match nul",
-            "proba": 23.0,
-            "cote_estimee": 4.35
-          },
-          {
-            "marche": "Victoire Estoril Praia",
-            "proba": 15.1,
-            "cote_estimee": 6.64
-          },
-          {
-            "marche": "Score exact : 0-2",
-            "proba": 11.5,
-            "cote_estimee": 8.68
-          },
-          {
-            "marche": "Estoril Praia gagne et plus de 1,5 but",
-            "proba": 10.6,
-            "cote_estimee": 9.41
-          }
         ]
       },
       "infos": {
-        "Fulham - Arsenal": {
-          "heure": "2026-12-30T19:30:00Z",
-          "ligue": "Premier League",
-          "dom": "Fulham",
-          "ext": "Arsenal",
-          "logo_dom": "https://crests.football-data.org/63.png",
-          "logo_ext": "https://crests.football-data.org/57.png",
-          "forme_dom": "DNNDD",
-          "forme_ext": "NNDVV",
-          "buts_attendus": [
-            1.22,
-            1.61
-          ],
-          "scores": [
-            [
-              "1-1",
-              12.5
-            ],
-            [
-              "1-2",
-              9.3
-            ],
-            [
-              "0-1",
-              8.6
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Fulham 0V 2N 3D, Arsenal 2V 2N 1D.",
-            "Fulham marque peu; Arsenal marque plus que la moyenne.",
-            "Arsenal est favori (1,6 but attendu contre 1,2) malgré le déplacement."
-          ]
-        },
-        "Newcastle - Nottingham": {
-          "heure": "2026-12-30T19:30:00Z",
-          "ligue": "Premier League",
-          "dom": "Newcastle",
-          "ext": "Nottingham",
-          "logo_dom": "https://crests.football-data.org/67.png",
-          "logo_ext": "https://crests.football-data.org/351.png",
-          "forme_dom": "VVDVV",
-          "forme_ext": "VNNNV",
-          "buts_attendus": [
-            1.64,
-            0.79
-          ],
-          "scores": [
-            [
-              "1-0",
-              13.6
-            ],
-            [
-              "1-1",
-              12.3
-            ],
-            [
-              "2-0",
-              11.9
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Newcastle 4V 0N 1D, Nottingham 2V 3N 0D.",
-            "Newcastle encaisse peu.",
-            "Newcastle est favori (1,6 but attendu contre 0,8), aidé par le terrain."
-          ]
-        },
         "Crystal Palace - Bournemouth": {
           "heure": "2026-12-30T19:30:00Z",
           "ligue": "Premier League",
@@ -4100,6 +4030,105 @@
             "Brentford est favori (2,1 buts attendus contre 1,2) malgré le déplacement."
           ]
         },
+        "Newcastle - Nottingham": {
+          "heure": "2026-12-30T19:30:00Z",
+          "ligue": "Premier League",
+          "dom": "Newcastle",
+          "ext": "Nottingham",
+          "logo_dom": "https://crests.football-data.org/67.png",
+          "logo_ext": "https://crests.football-data.org/351.png",
+          "forme_dom": "VVDVV",
+          "forme_ext": "VNNNV",
+          "buts_attendus": [
+            1.64,
+            0.79
+          ],
+          "scores": [
+            [
+              "1-0",
+              13.6
+            ],
+            [
+              "1-1",
+              12.3
+            ],
+            [
+              "2-0",
+              11.9
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Newcastle 4V 0N 1D, Nottingham 2V 3N 0D.",
+            "Newcastle encaisse peu.",
+            "Newcastle est favori (1,6 but attendu contre 0,8), aidé par le terrain."
+          ]
+        },
+        "Fulham - Arsenal": {
+          "heure": "2026-12-30T19:30:00Z",
+          "ligue": "Premier League",
+          "dom": "Fulham",
+          "ext": "Arsenal",
+          "logo_dom": "https://crests.football-data.org/63.png",
+          "logo_ext": "https://crests.football-data.org/57.png",
+          "forme_dom": "DNNDD",
+          "forme_ext": "NNDVV",
+          "buts_attendus": [
+            1.22,
+            1.61
+          ],
+          "scores": [
+            [
+              "1-1",
+              12.5
+            ],
+            [
+              "1-2",
+              9.3
+            ],
+            [
+              "0-1",
+              8.6
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Fulham 0V 2N 3D, Arsenal 2V 2N 1D.",
+            "Fulham marque peu; Arsenal marque plus que la moyenne.",
+            "Arsenal est favori (1,6 but attendu contre 1,2) malgré le déplacement."
+          ]
+        },
+        "Estoril Praia - Alverca": {
+          "heure": "2026-12-30T20:15:00Z",
+          "ligue": "Primeira Liga",
+          "dom": "Estoril Praia",
+          "ext": "Alverca",
+          "logo_dom": "https://crests.football-data.org/582.png",
+          "logo_ext": "https://crests.football-data.org/7822.png",
+          "forme_dom": "DDNVD",
+          "forme_ext": "NVVDD",
+          "buts_attendus": [
+            0.85,
+            1.93
+          ],
+          "scores": [
+            [
+              "0-2",
+              11.5
+            ],
+            [
+              "0-1",
+              11.1
+            ],
+            [
+              "1-1",
+              11.0
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Estoril Praia 1V 1N 3D, Alverca 2V 1N 2D.",
+            "Estoril Praia marque peu; Estoril Praia encaisse beaucoup.",
+            "Alverca est favori (1,9 but attendu contre 0,9) malgré le déplacement."
+          ]
+        },
         "Ipswich Town - Chelsea": {
           "heure": "2026-12-30T20:15:00Z",
           "ligue": "Premier League",
@@ -4165,39 +4194,6 @@
             "Aston Villa marque plus que la moyenne; Liverpool marque plus que la moyenne.",
             "Aston Villa est favori (1,9 but attendu contre 1,4), aidé par le terrain."
           ]
-        },
-        "Estoril Praia - Alverca": {
-          "heure": "2026-12-30T20:15:00Z",
-          "ligue": "Primeira Liga",
-          "dom": "Estoril Praia",
-          "ext": "Alverca",
-          "logo_dom": "https://crests.football-data.org/582.png",
-          "logo_ext": "https://crests.football-data.org/7822.png",
-          "forme_dom": "DDNVD",
-          "forme_ext": "NVVDD",
-          "buts_attendus": [
-            0.85,
-            1.94
-          ],
-          "scores": [
-            [
-              "0-2",
-              11.5
-            ],
-            [
-              "0-1",
-              11.1
-            ],
-            [
-              "1-1",
-              11.0
-            ]
-          ],
-          "explication": [
-            "Forme sur les 5 derniers matchs : Estoril Praia 1V 1N 3D, Alverca 2V 1N 2D.",
-            "Estoril Praia marque peu; Estoril Praia encaisse beaucoup.",
-            "Alverca est favori (1,9 but attendu contre 0,9) malgré le déplacement."
-          ]
         }
       },
       "combines": [
@@ -4249,29 +4245,2424 @@
       "matchs": {},
       "infos": {},
       "combines": []
+    },
+    "2027-01-01": {
+      "matchs": {
+        "Millwall - Wolverhampton": [
+          {
+            "marche": "Wolverhampton ou nul",
+            "proba": 77.2,
+            "cote_estimee": 1.29
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 75.8,
+            "cote_estimee": 1.32
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 72.2,
+            "cote_estimee": 1.39
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 67.5,
+            "cote_estimee": 1.48
+          },
+          {
+            "marche": "1re équipe à marquer : Wolverhampton",
+            "proba": 56.4,
+            "cote_estimee": 1.77
+          },
+          {
+            "marche": "Millwall ou nul",
+            "proba": 50.4,
+            "cote_estimee": 1.98
+          },
+          {
+            "marche": "Victoire Wolverhampton",
+            "proba": 49.6,
+            "cote_estimee": 2.02
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 49.5,
+            "cote_estimee": 2.02
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 45.5,
+            "cote_estimee": 2.2
+          },
+          {
+            "marche": "Millwall ou nul et moins de 3,5 buts",
+            "proba": 40.2,
+            "cote_estimee": 2.49
+          },
+          {
+            "marche": "1re équipe à marquer : Millwall",
+            "proba": 35.4,
+            "cote_estimee": 2.83
+          },
+          {
+            "marche": "Match nul",
+            "proba": 27.6,
+            "cote_estimee": 3.62
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 24.2,
+            "cote_estimee": 4.14
+          },
+          {
+            "marche": "Victoire Millwall",
+            "proba": 22.8,
+            "cote_estimee": 4.39
+          },
+          {
+            "marche": "Millwall gagne et plus de 1,5 but",
+            "proba": 15.8,
+            "cote_estimee": 6.33
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 13.1,
+            "cote_estimee": 7.61
+          }
+        ],
+        "Derby County - Blackburn": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 75.4,
+            "cote_estimee": 1.33
+          },
+          {
+            "marche": "Derby County ou nul",
+            "proba": 73.3,
+            "cote_estimee": 1.36
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 72.2,
+            "cote_estimee": 1.38
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 69.8,
+            "cote_estimee": 1.43
+          },
+          {
+            "marche": "Blackburn ou nul",
+            "proba": 54.0,
+            "cote_estimee": 1.85
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 53.9,
+            "cote_estimee": 1.85
+          },
+          {
+            "marche": "1re équipe à marquer : Derby County",
+            "proba": 53.9,
+            "cote_estimee": 1.86
+          },
+          {
+            "marche": "Derby County ou nul et moins de 3,5 buts",
+            "proba": 52.6,
+            "cote_estimee": 1.9
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 49.7,
+            "cote_estimee": 2.01
+          },
+          {
+            "marche": "Victoire Derby County",
+            "proba": 46.0,
+            "cote_estimee": 2.17
+          },
+          {
+            "marche": "1re équipe à marquer : Blackburn",
+            "proba": 39.2,
+            "cote_estimee": 2.55
+          },
+          {
+            "marche": "Derby County gagne et plus de 1,5 but",
+            "proba": 36.3,
+            "cote_estimee": 2.76
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 27.8,
+            "cote_estimee": 3.6
+          },
+          {
+            "marche": "Match nul",
+            "proba": 27.3,
+            "cote_estimee": 3.67
+          },
+          {
+            "marche": "Victoire Blackburn",
+            "proba": 26.7,
+            "cote_estimee": 3.75
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 13.0,
+            "cote_estimee": 7.68
+          }
+        ],
+        "Middlesbrough - Preston NE": [
+          {
+            "marche": "Middlesbrough ou nul",
+            "proba": 84.7,
+            "cote_estimee": 1.18
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 81.8,
+            "cote_estimee": 1.22
+          },
+          {
+            "marche": "Middlesbrough ou nul et moins de 3,5 buts",
+            "proba": 68.4,
+            "cote_estimee": 1.46
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 65.6,
+            "cote_estimee": 1.52
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 62.9,
+            "cote_estimee": 1.59
+          },
+          {
+            "marche": "1re équipe à marquer : Middlesbrough",
+            "proba": 61.9,
+            "cote_estimee": 1.62
+          },
+          {
+            "marche": "Victoire Middlesbrough",
+            "proba": 57.2,
+            "cote_estimee": 1.75
+          },
+          {
+            "marche": "Preston NE ou nul",
+            "proba": 42.8,
+            "cote_estimee": 2.34
+          },
+          {
+            "marche": "Middlesbrough gagne et plus de 1,5 but",
+            "proba": 41.2,
+            "cote_estimee": 2.43
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 39.3,
+            "cote_estimee": 2.54
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 37.9,
+            "cote_estimee": 2.64
+          },
+          {
+            "marche": "Match nul",
+            "proba": 27.5,
+            "cote_estimee": 3.64
+          },
+          {
+            "marche": "1re équipe à marquer : Preston NE",
+            "proba": 27.1,
+            "cote_estimee": 3.69
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 18.2,
+            "cote_estimee": 5.5
+          },
+          {
+            "marche": "Score exact : 1-0",
+            "proba": 16.0,
+            "cote_estimee": 6.26
+          },
+          {
+            "marche": "Victoire Preston NE",
+            "proba": 15.3,
+            "cote_estimee": 6.52
+          }
+        ],
+        "West Brom - Stoke": [
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 82.0,
+            "cote_estimee": 1.22
+          },
+          {
+            "marche": "West Brom ou nul",
+            "proba": 81.8,
+            "cote_estimee": 1.22
+          },
+          {
+            "marche": "West Brom ou nul et moins de 3,5 buts",
+            "proba": 66.5,
+            "cote_estimee": 1.5
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 65.4,
+            "cote_estimee": 1.53
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 62.7,
+            "cote_estimee": 1.59
+          },
+          {
+            "marche": "1re équipe à marquer : West Brom",
+            "proba": 58.8,
+            "cote_estimee": 1.7
+          },
+          {
+            "marche": "Victoire West Brom",
+            "proba": 53.1,
+            "cote_estimee": 1.88
+          },
+          {
+            "marche": "Stoke ou nul",
+            "proba": 46.9,
+            "cote_estimee": 2.13
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 41.1,
+            "cote_estimee": 2.43
+          },
+          {
+            "marche": "West Brom gagne et plus de 1,5 but",
+            "proba": 37.9,
+            "cote_estimee": 2.64
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 37.6,
+            "cote_estimee": 2.66
+          },
+          {
+            "marche": "1re équipe à marquer : Stoke",
+            "proba": 30.1,
+            "cote_estimee": 3.33
+          },
+          {
+            "marche": "Match nul",
+            "proba": 28.7,
+            "cote_estimee": 3.48
+          },
+          {
+            "marche": "Victoire Stoke",
+            "proba": 18.2,
+            "cote_estimee": 5.51
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 18.0,
+            "cote_estimee": 5.57
+          },
+          {
+            "marche": "Score exact : 1-0",
+            "proba": 15.2,
+            "cote_estimee": 6.57
+          }
+        ],
+        "Watford - QPR": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 76.6,
+            "cote_estimee": 1.3
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 70.7,
+            "cote_estimee": 1.41
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 70.7,
+            "cote_estimee": 1.41
+          },
+          {
+            "marche": "Watford ou nul",
+            "proba": 69.1,
+            "cote_estimee": 1.45
+          },
+          {
+            "marche": "QPR ou nul",
+            "proba": 58.2,
+            "cote_estimee": 1.72
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 56.1,
+            "cote_estimee": 1.78
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 51.4,
+            "cote_estimee": 1.95
+          },
+          {
+            "marche": "1re équipe à marquer : Watford",
+            "proba": 50.8,
+            "cote_estimee": 1.97
+          },
+          {
+            "marche": "Watford ou nul et moins de 3,5 buts",
+            "proba": 48.9,
+            "cote_estimee": 2.04
+          },
+          {
+            "marche": "1re équipe à marquer : QPR",
+            "proba": 42.7,
+            "cote_estimee": 2.34
+          },
+          {
+            "marche": "Victoire Watford",
+            "proba": 41.8,
+            "cote_estimee": 2.39
+          },
+          {
+            "marche": "Watford gagne et plus de 1,5 but",
+            "proba": 33.0,
+            "cote_estimee": 3.03
+          },
+          {
+            "marche": "Victoire QPR",
+            "proba": 30.9,
+            "cote_estimee": 3.24
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 29.3,
+            "cote_estimee": 3.42
+          },
+          {
+            "marche": "Match nul",
+            "proba": 27.4,
+            "cote_estimee": 3.65
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 13.0,
+            "cote_estimee": 7.68
+          }
+        ],
+        "Swansea - Charlton": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 79.8,
+            "cote_estimee": 1.25
+          },
+          {
+            "marche": "Swansea ou nul",
+            "proba": 79.5,
+            "cote_estimee": 1.26
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 73.2,
+            "cote_estimee": 1.37
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 66.4,
+            "cote_estimee": 1.51
+          },
+          {
+            "marche": "1re équipe à marquer : Swansea",
+            "proba": 60.3,
+            "cote_estimee": 1.66
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 56.1,
+            "cote_estimee": 1.78
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 56.0,
+            "cote_estimee": 1.79
+          },
+          {
+            "marche": "Victoire Swansea",
+            "proba": 55.3,
+            "cote_estimee": 1.81
+          },
+          {
+            "marche": "Swansea ou nul et moins de 3,5 buts",
+            "proba": 51.8,
+            "cote_estimee": 1.93
+          },
+          {
+            "marche": "Swansea gagne et plus de 1,5 but",
+            "proba": 46.1,
+            "cote_estimee": 2.17
+          },
+          {
+            "marche": "Charlton ou nul",
+            "proba": 44.7,
+            "cote_estimee": 2.24
+          },
+          {
+            "marche": "1re équipe à marquer : Charlton",
+            "proba": 34.3,
+            "cote_estimee": 2.91
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 33.6,
+            "cote_estimee": 2.97
+          },
+          {
+            "marche": "Match nul",
+            "proba": 24.2,
+            "cote_estimee": 4.13
+          },
+          {
+            "marche": "Victoire Charlton",
+            "proba": 20.5,
+            "cote_estimee": 4.88
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 11.5,
+            "cote_estimee": 8.73
+          }
+        ],
+        "Wrexham - Bolton": [
+          {
+            "marche": "Wrexham ou nul",
+            "proba": 80.4,
+            "cote_estimee": 1.24
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 77.1,
+            "cote_estimee": 1.3
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 70.9,
+            "cote_estimee": 1.41
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 66.6,
+            "cote_estimee": 1.5
+          },
+          {
+            "marche": "Wrexham ou nul et moins de 3,5 buts",
+            "proba": 61.2,
+            "cote_estimee": 1.63
+          },
+          {
+            "marche": "1re équipe à marquer : Wrexham",
+            "proba": 58.9,
+            "cote_estimee": 1.7
+          },
+          {
+            "marche": "Victoire Wrexham",
+            "proba": 53.1,
+            "cote_estimee": 1.88
+          },
+          {
+            "marche": "Bolton ou nul",
+            "proba": 46.9,
+            "cote_estimee": 2.13
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 46.7,
+            "cote_estimee": 2.14
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 43.9,
+            "cote_estimee": 2.28
+          },
+          {
+            "marche": "Wrexham gagne et plus de 1,5 but",
+            "proba": 40.3,
+            "cote_estimee": 2.48
+          },
+          {
+            "marche": "1re équipe à marquer : Bolton",
+            "proba": 32.3,
+            "cote_estimee": 3.09
+          },
+          {
+            "marche": "Match nul",
+            "proba": 27.2,
+            "cote_estimee": 3.67
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 22.9,
+            "cote_estimee": 4.38
+          },
+          {
+            "marche": "Victoire Bolton",
+            "proba": 19.6,
+            "cote_estimee": 5.09
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 12.8,
+            "cote_estimee": 7.79
+          }
+        ],
+        "Birmingham - Portsmouth": [
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 84.3,
+            "cote_estimee": 1.19
+          },
+          {
+            "marche": "Birmingham ou nul",
+            "proba": 80.0,
+            "cote_estimee": 1.25
+          },
+          {
+            "marche": "Birmingham ou nul et moins de 3,5 buts",
+            "proba": 66.9,
+            "cote_estimee": 1.49
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 62.4,
+            "cote_estimee": 1.6
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 60.7,
+            "cote_estimee": 1.65
+          },
+          {
+            "marche": "1re équipe à marquer : Birmingham",
+            "proba": 56.0,
+            "cote_estimee": 1.79
+          },
+          {
+            "marche": "Portsmouth ou nul",
+            "proba": 50.5,
+            "cote_estimee": 1.98
+          },
+          {
+            "marche": "Victoire Birmingham",
+            "proba": 49.5,
+            "cote_estimee": 2.02
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 39.7,
+            "cote_estimee": 2.52
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 34.4,
+            "cote_estimee": 2.91
+          },
+          {
+            "marche": "Birmingham gagne et plus de 1,5 but",
+            "proba": 33.9,
+            "cote_estimee": 2.95
+          },
+          {
+            "marche": "1re équipe à marquer : Portsmouth",
+            "proba": 31.5,
+            "cote_estimee": 3.18
+          },
+          {
+            "marche": "Match nul",
+            "proba": 30.4,
+            "cote_estimee": 3.29
+          },
+          {
+            "marche": "Victoire Portsmouth",
+            "proba": 20.0,
+            "cote_estimee": 4.99
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 15.7,
+            "cote_estimee": 6.37
+          },
+          {
+            "marche": "Score exact : 1-0",
+            "proba": 15.7,
+            "cote_estimee": 6.39
+          }
+        ],
+        "Southampton - Cardiff": [
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 93.9,
+            "cote_estimee": 1.06
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 86.3,
+            "cote_estimee": 1.16
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 81.7,
+            "cote_estimee": 1.22
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 78.0,
+            "cote_estimee": 1.28
+          },
+          {
+            "marche": "Southampton ou nul",
+            "proba": 73.7,
+            "cote_estimee": 1.36
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 64.3,
+            "cote_estimee": 1.56
+          },
+          {
+            "marche": "1re équipe à marquer : Southampton",
+            "proba": 58.1,
+            "cote_estimee": 1.72
+          },
+          {
+            "marche": "Victoire Southampton",
+            "proba": 54.3,
+            "cote_estimee": 1.84
+          },
+          {
+            "marche": "Southampton gagne et plus de 1,5 but",
+            "proba": 51.6,
+            "cote_estimee": 1.94
+          },
+          {
+            "marche": "Cardiff ou nul",
+            "proba": 45.7,
+            "cote_estimee": 2.19
+          },
+          {
+            "marche": "1re équipe à marquer : Cardiff",
+            "proba": 40.7,
+            "cote_estimee": 2.46
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 35.7,
+            "cote_estimee": 2.8
+          },
+          {
+            "marche": "Victoire Cardiff",
+            "proba": 26.3,
+            "cote_estimee": 3.8
+          },
+          {
+            "marche": "Southampton ou nul et moins de 3,5 buts",
+            "proba": 25.5,
+            "cote_estimee": 3.92
+          },
+          {
+            "marche": "Match nul",
+            "proba": 19.4,
+            "cote_estimee": 5.16
+          },
+          {
+            "marche": "Score exact : 2-1",
+            "proba": 7.4,
+            "cote_estimee": 13.49
+          }
+        ],
+        "Bristol City - West Ham": [
+          {
+            "marche": "West Ham ou nul",
+            "proba": 80.3,
+            "cote_estimee": 1.24
+          },
+          {
+            "marche": "Plus de 1,5 buts",
+            "proba": 76.2,
+            "cote_estimee": 1.31
+          },
+          {
+            "marche": "Moins de 3,5 buts",
+            "proba": 71.2,
+            "cote_estimee": 1.4
+          },
+          {
+            "marche": "But en 1re mi-temps",
+            "proba": 70.4,
+            "cote_estimee": 1.42
+          },
+          {
+            "marche": "1re équipe à marquer : West Ham",
+            "proba": 60.3,
+            "cote_estimee": 1.66
+          },
+          {
+            "marche": "Victoire West Ham",
+            "proba": 55.0,
+            "cote_estimee": 1.82
+          },
+          {
+            "marche": "Les deux équipes marquent",
+            "proba": 51.9,
+            "cote_estimee": 1.93
+          },
+          {
+            "marche": "Plus de 2,5 buts",
+            "proba": 50.8,
+            "cote_estimee": 1.97
+          },
+          {
+            "marche": "Bristol City ou nul",
+            "proba": 45.0,
+            "cote_estimee": 2.22
+          },
+          {
+            "marche": "Bristol City ou nul et moins de 3,5 buts",
+            "proba": 34.6,
+            "cote_estimee": 2.89
+          },
+          {
+            "marche": "1re équipe à marquer : Bristol City",
+            "proba": 33.1,
+            "cote_estimee": 3.02
+          },
+          {
+            "marche": "Plus de 3,5 buts",
+            "proba": 28.8,
+            "cote_estimee": 3.48
+          },
+          {
+            "marche": "Match nul",
+            "proba": 25.3,
+            "cote_estimee": 3.95
+          },
+          {
+            "marche": "Victoire Bristol City",
+            "proba": 19.7,
+            "cote_estimee": 5.09
+          },
+          {
+            "marche": "Bristol City gagne et plus de 1,5 but",
+            "proba": 14.2,
+            "cote_estimee": 7.06
+          },
+          {
+            "marche": "Score exact : 1-1",
+            "proba": 12.1,
+            "cote_estimee": 8.28
+          }
+        ]
+      },
+      "infos": {
+        "Millwall - Wolverhampton": {
+          "heure": "2027-01-01T12:30:00Z",
+          "ligue": "Championship",
+          "dom": "Millwall",
+          "ext": "Wolverhampton",
+          "logo_dom": "https://crests.football-data.org/384.png",
+          "logo_ext": "https://crests.football-data.org/76.png",
+          "forme_dom": "DVNNN",
+          "forme_ext": "NVVND",
+          "buts_attendus": [
+            0.96,
+            1.53
+          ],
+          "scores": [
+            [
+              "1-1",
+              13.1
+            ],
+            [
+              "0-1",
+              11.7
+            ],
+            [
+              "0-2",
+              9.7
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Millwall 1V 3N 1D, Wolverhampton 2V 2N 1D.",
+            "Millwall marque peu; Wolverhampton marque plus que la moyenne; Wolverhampton encaisse peu.",
+            "Wolverhampton est favori (1,5 but attendu contre 1,0) malgré le déplacement."
+          ]
+        },
+        "Derby County - Blackburn": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Derby County",
+          "ext": "Blackburn",
+          "logo_dom": "https://crests.football-data.org/342.png",
+          "logo_ext": "https://crests.football-data.org/59.png",
+          "forme_dom": "NNVVN",
+          "forme_ext": "VDNDD",
+          "buts_attendus": [
+            1.54,
+            1.12
+          ],
+          "scores": [
+            [
+              "1-1",
+              13.0
+            ],
+            [
+              "1-0",
+              9.8
+            ],
+            [
+              "2-1",
+              9.3
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Derby County 2V 3N 0D, Blackburn 1V 1N 3D.",
+            "Derby County marque peu; Blackburn encaisse beaucoup.",
+            "Derby County est favori (1,5 but attendu contre 1,1), aidé par le terrain."
+          ]
+        },
+        "Middlesbrough - Preston NE": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Middlesbrough",
+          "ext": "Preston NE",
+          "logo_dom": "https://crests.football-data.org/343.png",
+          "logo_ext": "https://crests.football-data.org/1081.png",
+          "forme_dom": "DNVVV",
+          "forme_ext": "NNDDN",
+          "buts_attendus": [
+            1.53,
+            0.67
+          ],
+          "scores": [
+            [
+              "1-0",
+              16.0
+            ],
+            [
+              "2-0",
+              13.0
+            ],
+            [
+              "1-1",
+              12.3
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Middlesbrough 3V 1N 1D, Preston NE 0V 3N 2D.",
+            "Middlesbrough encaisse peu.",
+            "Middlesbrough est favori (1,5 but attendu contre 0,7), aidé par le terrain."
+          ]
+        },
+        "West Brom - Stoke": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "West Brom",
+          "ext": "Stoke",
+          "logo_dom": "https://crests.football-data.org/74.png",
+          "logo_ext": "https://crests.football-data.org/70.png",
+          "forme_dom": "VVNDV",
+          "forme_ext": "DVDVN",
+          "buts_attendus": [
+            1.45,
+            0.74
+          ],
+          "scores": [
+            [
+              "1-0",
+              15.2
+            ],
+            [
+              "1-1",
+              13.0
+            ],
+            [
+              "0-0",
+              12.1
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : West Brom 3V 1N 1D, Stoke 2V 1N 2D.",
+            "West Brom marque plus que la moyenne; West Brom encaisse peu; Stoke encaisse peu.",
+            "West Brom est favori (1,5 but attendu contre 0,7), aidé par le terrain."
+          ]
+        },
+        "Watford - QPR": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Watford",
+          "ext": "QPR",
+          "logo_dom": "https://crests.football-data.org/346.png",
+          "logo_ext": "https://crests.football-data.org/69.png",
+          "forme_dom": "NDNDV",
+          "forme_ext": "NDDVD",
+          "buts_attendus": [
+            1.48,
+            1.25
+          ],
+          "scores": [
+            [
+              "1-1",
+              13.0
+            ],
+            [
+              "2-1",
+              8.9
+            ],
+            [
+              "1-0",
+              8.7
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Watford 1V 2N 2D, QPR 1V 1N 3D.",
+            "Watford encaisse beaucoup; QPR marque peu.",
+            "Match équilibré (1,5 - 1,2 buts attendus)."
+          ]
+        },
+        "Swansea - Charlton": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Swansea",
+          "ext": "Charlton",
+          "logo_dom": "https://crests.football-data.org/72.png",
+          "logo_ext": "https://crests.football-data.org/348.png",
+          "forme_dom": "VVDNN",
+          "forme_ext": "DVDNN",
+          "buts_attendus": [
+            1.86,
+            1.06
+          ],
+          "scores": [
+            [
+              "1-1",
+              11.5
+            ],
+            [
+              "2-1",
+              9.9
+            ],
+            [
+              "2-0",
+              9.3
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Swansea 2V 2N 1D, Charlton 1V 2N 2D.",
+            "Swansea marque plus que la moyenne.",
+            "Swansea est favori (1,9 but attendu contre 1,1), aidé par le terrain."
+          ]
+        },
+        "Wrexham - Bolton": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Wrexham",
+          "ext": "Bolton",
+          "logo_dom": "https://crests.football-data.org/404.png",
+          "logo_ext": "https://crests.football-data.org/60.png",
+          "forme_dom": "VNVDV",
+          "forme_ext": "VVVVD",
+          "buts_attendus": [
+            1.57,
+            0.86
+          ],
+          "scores": [
+            [
+              "1-1",
+              12.8
+            ],
+            [
+              "1-0",
+              12.8
+            ],
+            [
+              "2-0",
+              10.8
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Wrexham 3V 1N 1D, Bolton 4V 0N 1D.",
+            "Wrexham encaisse peu; Bolton marque plus que la moyenne.",
+            "Wrexham est favori (1,6 but attendu contre 0,9), aidé par le terrain."
+          ]
+        },
+        "Birmingham - Portsmouth": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Birmingham",
+          "ext": "Portsmouth",
+          "logo_dom": "https://crests.football-data.org/332.png",
+          "logo_ext": "https://crests.football-data.org/325.png",
+          "forme_dom": "DDNVD",
+          "forme_ext": "DDVDD",
+          "buts_attendus": [
+            1.33,
+            0.75
+          ],
+          "scores": [
+            [
+              "1-0",
+              15.7
+            ],
+            [
+              "0-0",
+              13.5
+            ],
+            [
+              "1-1",
+              13.5
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Birmingham 1V 1N 3D, Portsmouth 1V 0N 4D.",
+            "Portsmouth marque peu; Portsmouth encaisse peu.",
+            "Birmingham est favori (1,3 but attendu contre 0,7), aidé par le terrain."
+          ]
+        },
+        "Southampton - Cardiff": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Southampton",
+          "ext": "Cardiff",
+          "logo_dom": "https://crests.football-data.org/340.png",
+          "logo_ext": "https://crests.football-data.org/715.png",
+          "forme_dom": "VDNDV",
+          "forme_ext": "DVNVV",
+          "buts_attendus": [
+            2.59,
+            1.82
+          ],
+          "scores": [
+            [
+              "2-1",
+              7.4
+            ],
+            [
+              "2-2",
+              6.7
+            ],
+            [
+              "3-1",
+              6.4
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Southampton 2V 1N 2D, Cardiff 3V 1N 1D.",
+            "Cardiff marque plus que la moyenne; Cardiff encaisse beaucoup.",
+            "Southampton est favori (2,6 buts attendus contre 1,8), aidé par le terrain."
+          ]
+        },
+        "Bristol City - West Ham": {
+          "heure": "2027-01-01T15:00:00Z",
+          "ligue": "Championship",
+          "dom": "Bristol City",
+          "ext": "West Ham",
+          "logo_dom": "https://crests.football-data.org/387.png",
+          "logo_ext": "https://crests.football-data.org/563.png",
+          "forme_dom": "DDDDD",
+          "forme_ext": "VNDVV",
+          "buts_attendus": [
+            0.96,
+            1.75
+          ],
+          "scores": [
+            [
+              "1-1",
+              12.1
+            ],
+            [
+              "0-1",
+              10.8
+            ],
+            [
+              "0-2",
+              10.2
+            ]
+          ],
+          "explication": [
+            "Forme sur les 5 derniers matchs : Bristol City 0V 0N 5D, West Ham 3V 1N 1D.",
+            "Bristol City marque peu; Bristol City encaisse beaucoup.",
+            "West Ham est favori (1,7 but attendu contre 1,0) malgré le déplacement."
+          ]
+        }
+      },
+      "combines": [
+        {
+          "taille": 2,
+          "proba": 73.1,
+          "cote_estimee": 1.37,
+          "selections": [
+            "Southampton - Cardiff : But en 1re mi-temps (86.3 %)",
+            "Middlesbrough - Preston NE : Middlesbrough ou nul (84.7 %)"
+          ]
+        },
+        {
+          "taille": 3,
+          "proba": 61.6,
+          "cote_estimee": 1.62,
+          "selections": [
+            "Southampton - Cardiff : But en 1re mi-temps (86.3 %)",
+            "Middlesbrough - Preston NE : Middlesbrough ou nul (84.7 %)",
+            "Birmingham - Portsmouth : Moins de 3,5 buts (84.3 %)"
+          ]
+        },
+        {
+          "taille": 4,
+          "proba": 50.5,
+          "cote_estimee": 1.98,
+          "selections": [
+            "Southampton - Cardiff : But en 1re mi-temps (86.3 %)",
+            "Middlesbrough - Preston NE : Middlesbrough ou nul (84.7 %)",
+            "Birmingham - Portsmouth : Moins de 3,5 buts (84.3 %)",
+            "West Brom - Stoke : Moins de 3,5 buts (82.0 %)"
+          ]
+        },
+        {
+          "taille": 5,
+          "proba": 40.6,
+          "cote_estimee": 2.46,
+          "selections": [
+            "Southampton - Cardiff : But en 1re mi-temps (86.3 %)",
+            "Middlesbrough - Preston NE : Middlesbrough ou nul (84.7 %)",
+            "Birmingham - Portsmouth : Moins de 3,5 buts (84.3 %)",
+            "West Brom - Stoke : Moins de 3,5 buts (82.0 %)",
+            "Wrexham - Bolton : Wrexham ou nul (80.4 %)"
+          ]
+        }
+      ]
     }
   },
-  "matchs": {},
-  "infos": {},
-  "combines": [],
+  "matchs": {
+    "Bolton - Burnley": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 89.0,
+        "cote_estimee": 1.12
+      },
+      {
+        "marche": "Bolton ou nul",
+        "proba": 81.1,
+        "cote_estimee": 1.23
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 81.1,
+        "cote_estimee": 1.23
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 71.4,
+        "cote_estimee": 1.4
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 66.8,
+        "cote_estimee": 1.5
+      },
+      {
+        "marche": "1re équipe à marquer : Bolton",
+        "proba": 63.2,
+        "cote_estimee": 1.58
+      },
+      {
+        "marche": "Victoire Bolton",
+        "proba": 61.1,
+        "cote_estimee": 1.64
+      },
+      {
+        "marche": "Bolton gagne et plus de 1,5 but",
+        "proba": 55.8,
+        "cote_estimee": 1.79
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 50.6,
+        "cote_estimee": 1.98
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 49.4,
+        "cote_estimee": 2.02
+      },
+      {
+        "marche": "Burnley ou nul",
+        "proba": 38.9,
+        "cote_estimee": 2.57
+      },
+      {
+        "marche": "Bolton ou nul et moins de 3,5 buts",
+        "proba": 38.8,
+        "cote_estimee": 2.58
+      },
+      {
+        "marche": "1re équipe à marquer : Burnley",
+        "proba": 34.3,
+        "cote_estimee": 2.92
+      },
+      {
+        "marche": "Match nul",
+        "proba": 20.0,
+        "cote_estimee": 5.0
+      },
+      {
+        "marche": "Victoire Burnley",
+        "proba": 18.9,
+        "cote_estimee": 5.29
+      },
+      {
+        "marche": "Score exact : 2-1",
+        "proba": 9.3,
+        "cote_estimee": 10.8
+      }
+    ],
+    "Aston Villa - Leeds United": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 74.3,
+        "cote_estimee": 1.35
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 73.6,
+        "cote_estimee": 1.36
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 69.0,
+        "cote_estimee": 1.45
+      },
+      {
+        "marche": "Aston Villa ou nul",
+        "proba": 65.1,
+        "cote_estimee": 1.54
+      },
+      {
+        "marche": "Leeds United ou nul",
+        "proba": 63.3,
+        "cote_estimee": 1.58
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 53.9,
+        "cote_estimee": 1.85
+      },
+      {
+        "marche": "Aston Villa ou nul et moins de 3,5 buts",
+        "proba": 48.3,
+        "cote_estimee": 2.07
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 48.2,
+        "cote_estimee": 2.08
+      },
+      {
+        "marche": "1re équipe à marquer : Aston Villa",
+        "proba": 47.0,
+        "cote_estimee": 2.13
+      },
+      {
+        "marche": "1re équipe à marquer : Leeds United",
+        "proba": 45.6,
+        "cote_estimee": 2.19
+      },
+      {
+        "marche": "Victoire Aston Villa",
+        "proba": 36.7,
+        "cote_estimee": 2.72
+      },
+      {
+        "marche": "Victoire Leeds United",
+        "proba": 34.9,
+        "cote_estimee": 2.86
+      },
+      {
+        "marche": "Match nul",
+        "proba": 28.4,
+        "cote_estimee": 3.52
+      },
+      {
+        "marche": "Aston Villa gagne et plus de 1,5 but",
+        "proba": 27.9,
+        "cote_estimee": 3.58
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 26.4,
+        "cote_estimee": 3.78
+      },
+      {
+        "marche": "Score exact : 1-1",
+        "proba": 13.5,
+        "cote_estimee": 7.38
+      }
+    ],
+    "Sheffield Utd - Middlesbrough": [
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 82.2,
+        "cote_estimee": 1.22
+      },
+      {
+        "marche": "Sheffield Utd ou nul",
+        "proba": 69.0,
+        "cote_estimee": 1.45
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 65.3,
+        "cote_estimee": 1.53
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 62.7,
+        "cote_estimee": 1.6
+      },
+      {
+        "marche": "Middlesbrough ou nul",
+        "proba": 62.3,
+        "cote_estimee": 1.6
+      },
+      {
+        "marche": "Sheffield Utd ou nul et moins de 3,5 buts",
+        "proba": 56.9,
+        "cote_estimee": 1.76
+      },
+      {
+        "marche": "1re équipe à marquer : Sheffield Utd",
+        "proba": 47.1,
+        "cote_estimee": 2.12
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 45.2,
+        "cote_estimee": 2.21
+      },
+      {
+        "marche": "1re équipe à marquer : Middlesbrough",
+        "proba": 41.7,
+        "cote_estimee": 2.4
+      },
+      {
+        "marche": "Victoire Sheffield Utd",
+        "proba": 37.7,
+        "cote_estimee": 2.65
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 37.4,
+        "cote_estimee": 2.67
+      },
+      {
+        "marche": "Match nul",
+        "proba": 31.3,
+        "cote_estimee": 3.2
+      },
+      {
+        "marche": "Victoire Middlesbrough",
+        "proba": 31.0,
+        "cote_estimee": 3.22
+      },
+      {
+        "marche": "Sheffield Utd gagne et plus de 1,5 but",
+        "proba": 25.7,
+        "cote_estimee": 3.88
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 17.8,
+        "cote_estimee": 5.6
+      },
+      {
+        "marche": "Score exact : 1-1",
+        "proba": 14.4,
+        "cote_estimee": 6.92
+      }
+    ],
+    "West Ham - Norwich": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 78.1,
+        "cote_estimee": 1.28
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 71.9,
+        "cote_estimee": 1.39
+      },
+      {
+        "marche": "Norwich ou nul",
+        "proba": 71.1,
+        "cote_estimee": 1.41
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 68.8,
+        "cote_estimee": 1.45
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 57.3,
+        "cote_estimee": 1.74
+      },
+      {
+        "marche": "West Ham ou nul",
+        "proba": 55.6,
+        "cote_estimee": 1.8
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 53.5,
+        "cote_estimee": 1.87
+      },
+      {
+        "marche": "1re équipe à marquer : Norwich",
+        "proba": 52.8,
+        "cote_estimee": 1.89
+      },
+      {
+        "marche": "Victoire Norwich",
+        "proba": 44.4,
+        "cote_estimee": 2.25
+      },
+      {
+        "marche": "1re équipe à marquer : West Ham",
+        "proba": 41.3,
+        "cote_estimee": 2.42
+      },
+      {
+        "marche": "West Ham ou nul et moins de 3,5 buts",
+        "proba": 39.6,
+        "cote_estimee": 2.52
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 31.2,
+        "cote_estimee": 3.2
+      },
+      {
+        "marche": "Victoire West Ham",
+        "proba": 28.9,
+        "cote_estimee": 3.46
+      },
+      {
+        "marche": "Match nul",
+        "proba": 26.6,
+        "cote_estimee": 3.76
+      },
+      {
+        "marche": "West Ham gagne et plus de 1,5 but",
+        "proba": 22.5,
+        "cote_estimee": 4.45
+      },
+      {
+        "marche": "Score exact : 1-1",
+        "proba": 12.6,
+        "cote_estimee": 7.93
+      }
+    ],
+    "Preston NE - Derby County": [
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 78.3,
+        "cote_estimee": 1.28
+      },
+      {
+        "marche": "Preston NE ou nul",
+        "proba": 78.0,
+        "cote_estimee": 1.28
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 69.7,
+        "cote_estimee": 1.44
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 65.7,
+        "cote_estimee": 1.52
+      },
+      {
+        "marche": "Preston NE ou nul et moins de 3,5 buts",
+        "proba": 60.5,
+        "cote_estimee": 1.65
+      },
+      {
+        "marche": "1re équipe à marquer : Preston NE",
+        "proba": 56.3,
+        "cote_estimee": 1.78
+      },
+      {
+        "marche": "Derby County ou nul",
+        "proba": 50.4,
+        "cote_estimee": 1.98
+      },
+      {
+        "marche": "Victoire Preston NE",
+        "proba": 49.6,
+        "cote_estimee": 2.02
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 46.8,
+        "cote_estimee": 2.13
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 42.5,
+        "cote_estimee": 2.35
+      },
+      {
+        "marche": "Preston NE gagne et plus de 1,5 but",
+        "proba": 36.9,
+        "cote_estimee": 2.71
+      },
+      {
+        "marche": "1re équipe à marquer : Derby County",
+        "proba": 34.4,
+        "cote_estimee": 2.91
+      },
+      {
+        "marche": "Match nul",
+        "proba": 28.4,
+        "cote_estimee": 3.53
+      },
+      {
+        "marche": "Victoire Derby County",
+        "proba": 22.0,
+        "cote_estimee": 4.54
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 21.7,
+        "cote_estimee": 4.61
+      },
+      {
+        "marche": "Score exact : 1-1",
+        "proba": 13.3,
+        "cote_estimee": 7.5
+      }
+    ],
+    "QPR - Bristol City": [
+      {
+        "marche": "QPR ou nul",
+        "proba": 88.7,
+        "cote_estimee": 1.13
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 80.9,
+        "cote_estimee": 1.24
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 74.1,
+        "cote_estimee": 1.35
+      },
+      {
+        "marche": "1re équipe à marquer : QPR",
+        "proba": 70.0,
+        "cote_estimee": 1.43
+      },
+      {
+        "marche": "Victoire QPR",
+        "proba": 69.0,
+        "cote_estimee": 1.45
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 64.6,
+        "cote_estimee": 1.55
+      },
+      {
+        "marche": "QPR gagne et plus de 1,5 but",
+        "proba": 58.8,
+        "cote_estimee": 1.7
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 57.8,
+        "cote_estimee": 1.73
+      },
+      {
+        "marche": "QPR ou nul et moins de 3,5 buts",
+        "proba": 55.9,
+        "cote_estimee": 1.79
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 49.5,
+        "cote_estimee": 2.02
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 35.4,
+        "cote_estimee": 2.82
+      },
+      {
+        "marche": "Bristol City ou nul",
+        "proba": 31.0,
+        "cote_estimee": 3.23
+      },
+      {
+        "marche": "1re équipe à marquer : Bristol City",
+        "proba": 25.1,
+        "cote_estimee": 3.98
+      },
+      {
+        "marche": "Match nul",
+        "proba": 19.7,
+        "cote_estimee": 5.08
+      },
+      {
+        "marche": "Score exact : 2-0",
+        "proba": 12.1,
+        "cote_estimee": 8.26
+      },
+      {
+        "marche": "Victoire Bristol City",
+        "proba": 11.3,
+        "cote_estimee": 8.84
+      }
+    ],
+    "Tottenham - Bournemouth": [
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 84.0,
+        "cote_estimee": 1.19
+      },
+      {
+        "marche": "Tottenham ou nul",
+        "proba": 73.5,
+        "cote_estimee": 1.36
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 62.9,
+        "cote_estimee": 1.59
+      },
+      {
+        "marche": "Tottenham ou nul et moins de 3,5 buts",
+        "proba": 61.6,
+        "cote_estimee": 1.62
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 61.0,
+        "cote_estimee": 1.64
+      },
+      {
+        "marche": "Bournemouth ou nul",
+        "proba": 58.2,
+        "cote_estimee": 1.72
+      },
+      {
+        "marche": "1re équipe à marquer : Tottenham",
+        "proba": 50.1,
+        "cote_estimee": 2.0
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 42.4,
+        "cote_estimee": 2.36
+      },
+      {
+        "marche": "Victoire Tottenham",
+        "proba": 41.8,
+        "cote_estimee": 2.39
+      },
+      {
+        "marche": "1re équipe à marquer : Bournemouth",
+        "proba": 37.6,
+        "cote_estimee": 2.66
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 34.8,
+        "cote_estimee": 2.87
+      },
+      {
+        "marche": "Match nul",
+        "proba": 31.7,
+        "cote_estimee": 3.16
+      },
+      {
+        "marche": "Tottenham gagne et plus de 1,5 but",
+        "proba": 28.1,
+        "cote_estimee": 3.56
+      },
+      {
+        "marche": "Victoire Bournemouth",
+        "proba": 26.5,
+        "cote_estimee": 3.77
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 16.0,
+        "cote_estimee": 6.25
+      },
+      {
+        "marche": "Score exact : 1-1",
+        "proba": 14.3,
+        "cote_estimee": 7.0
+      }
+    ],
+    "Portsmouth - Watford": [
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 85.1,
+        "cote_estimee": 1.17
+      },
+      {
+        "marche": "Portsmouth ou nul",
+        "proba": 75.7,
+        "cote_estimee": 1.32
+      },
+      {
+        "marche": "Portsmouth ou nul et moins de 3,5 buts",
+        "proba": 64.2,
+        "cote_estimee": 1.56
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 61.3,
+        "cote_estimee": 1.63
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 59.9,
+        "cote_estimee": 1.67
+      },
+      {
+        "marche": "Watford ou nul",
+        "proba": 56.2,
+        "cote_estimee": 1.78
+      },
+      {
+        "marche": "1re équipe à marquer : Portsmouth",
+        "proba": 51.5,
+        "cote_estimee": 1.94
+      },
+      {
+        "marche": "Victoire Portsmouth",
+        "proba": 43.8,
+        "cote_estimee": 2.28
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 40.5,
+        "cote_estimee": 2.47
+      },
+      {
+        "marche": "1re équipe à marquer : Watford",
+        "proba": 35.4,
+        "cote_estimee": 2.83
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 33.2,
+        "cote_estimee": 3.01
+      },
+      {
+        "marche": "Match nul",
+        "proba": 31.9,
+        "cote_estimee": 3.14
+      },
+      {
+        "marche": "Portsmouth gagne et plus de 1,5 but",
+        "proba": 29.1,
+        "cote_estimee": 3.44
+      },
+      {
+        "marche": "Victoire Watford",
+        "proba": 24.3,
+        "cote_estimee": 4.11
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 14.9,
+        "cote_estimee": 6.72
+      },
+      {
+        "marche": "Score exact : 1-0",
+        "proba": 14.7,
+        "cote_estimee": 6.79
+      }
+    ],
+    "Everton - Sunderland": [
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 79.7,
+        "cote_estimee": 1.26
+      },
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 68.3,
+        "cote_estimee": 1.46
+      },
+      {
+        "marche": "Everton ou nul",
+        "proba": 67.8,
+        "cote_estimee": 1.47
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 64.7,
+        "cote_estimee": 1.55
+      },
+      {
+        "marche": "Sunderland ou nul",
+        "proba": 62.5,
+        "cote_estimee": 1.6
+      },
+      {
+        "marche": "Everton ou nul et moins de 3,5 buts",
+        "proba": 54.3,
+        "cote_estimee": 1.84
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 48.0,
+        "cote_estimee": 2.08
+      },
+      {
+        "marche": "1re équipe à marquer : Everton",
+        "proba": 47.1,
+        "cote_estimee": 2.12
+      },
+      {
+        "marche": "1re équipe à marquer : Sunderland",
+        "proba": 43.0,
+        "cote_estimee": 2.33
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 40.8,
+        "cote_estimee": 2.45
+      },
+      {
+        "marche": "Victoire Everton",
+        "proba": 37.5,
+        "cote_estimee": 2.67
+      },
+      {
+        "marche": "Victoire Sunderland",
+        "proba": 32.2,
+        "cote_estimee": 3.11
+      },
+      {
+        "marche": "Match nul",
+        "proba": 30.3,
+        "cote_estimee": 3.3
+      },
+      {
+        "marche": "Everton gagne et plus de 1,5 but",
+        "proba": 26.6,
+        "cote_estimee": 3.76
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 20.3,
+        "cote_estimee": 4.91
+      },
+      {
+        "marche": "Score exact : 1-1",
+        "proba": 14.3,
+        "cote_estimee": 7.01
+      }
+    ],
+    "Cardiff - Millwall": [
+      {
+        "marche": "Plus de 1,5 buts",
+        "proba": 90.5,
+        "cote_estimee": 1.11
+      },
+      {
+        "marche": "But en 1re mi-temps",
+        "proba": 82.5,
+        "cote_estimee": 1.21
+      },
+      {
+        "marche": "Cardiff ou nul",
+        "proba": 77.7,
+        "cote_estimee": 1.29
+      },
+      {
+        "marche": "Plus de 2,5 buts",
+        "proba": 74.3,
+        "cote_estimee": 1.35
+      },
+      {
+        "marche": "Les deux équipes marquent",
+        "proba": 70.8,
+        "cote_estimee": 1.41
+      },
+      {
+        "marche": "1re équipe à marquer : Cardiff",
+        "proba": 60.6,
+        "cote_estimee": 1.65
+      },
+      {
+        "marche": "Victoire Cardiff",
+        "proba": 57.4,
+        "cote_estimee": 1.74
+      },
+      {
+        "marche": "Plus de 3,5 buts",
+        "proba": 54.2,
+        "cote_estimee": 1.84
+      },
+      {
+        "marche": "Cardiff gagne et plus de 1,5 but",
+        "proba": 53.1,
+        "cote_estimee": 1.88
+      },
+      {
+        "marche": "Moins de 3,5 buts",
+        "proba": 45.8,
+        "cote_estimee": 2.18
+      },
+      {
+        "marche": "Millwall ou nul",
+        "proba": 42.6,
+        "cote_estimee": 2.35
+      },
+      {
+        "marche": "1re équipe à marquer : Millwall",
+        "proba": 37.3,
+        "cote_estimee": 2.68
+      },
+      {
+        "marche": "Cardiff ou nul et moins de 3,5 buts",
+        "proba": 34.5,
+        "cote_estimee": 2.9
+      },
+      {
+        "marche": "Victoire Millwall",
+        "proba": 22.3,
+        "cote_estimee": 4.49
+      },
+      {
+        "marche": "Match nul",
+        "proba": 20.3,
+        "cote_estimee": 4.92
+      },
+      {
+        "marche": "Score exact : 2-1",
+        "proba": 8.8,
+        "cote_estimee": 11.35
+      }
+    ]
+  },
+  "infos": {
+    "Bolton - Burnley": {
+      "heure": "2026-12-26T12:30:00Z",
+      "ligue": "Championship",
+      "dom": "Bolton",
+      "ext": "Burnley",
+      "logo_dom": "https://crests.football-data.org/60.png",
+      "logo_ext": "https://crests.football-data.org/328.png",
+      "forme_dom": "VVVVD",
+      "forme_ext": "VNNDN",
+      "buts_attendus": [
+        2.4,
+        1.3
+      ],
+      "scores": [
+        [
+          "2-1",
+          9.3
+        ],
+        [
+          "1-1",
+          8.3
+        ],
+        [
+          "3-1",
+          7.4
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Bolton 4V 0N 1D, Burnley 1V 3N 1D.",
+        "Bolton marque plus que la moyenne; Burnley encaisse beaucoup.",
+        "Bolton est favori (2,4 buts attendus contre 1,3), aidé par le terrain."
+      ]
+    },
+    "Aston Villa - Leeds United": {
+      "heure": "2026-12-26T12:30:00Z",
+      "ligue": "Premier League",
+      "dom": "Aston Villa",
+      "ext": "Leeds United",
+      "logo_dom": "https://crests.football-data.org/58.png",
+      "logo_ext": "https://crests.football-data.org/341.png",
+      "forme_dom": "VNNVV",
+      "forme_ext": "VDVNV",
+      "buts_attendus": [
+        1.32,
+        1.28
+      ],
+      "scores": [
+        [
+          "1-1",
+          13.5
+        ],
+        [
+          "1-0",
+          8.8
+        ],
+        [
+          "0-1",
+          8.5
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Aston Villa 3V 2N 0D, Leeds United 3V 1N 1D.",
+        "Aston Villa marque plus que la moyenne; Leeds United encaisse peu.",
+        "Match équilibré (1,3 - 1,3 buts attendus)."
+      ]
+    },
+    "Sheffield Utd - Middlesbrough": {
+      "heure": "2026-12-26T12:30:00Z",
+      "ligue": "Championship",
+      "dom": "Sheffield Utd",
+      "ext": "Middlesbrough",
+      "logo_dom": "https://crests.football-data.org/356.png",
+      "logo_ext": "https://crests.football-data.org/343.png",
+      "forme_dom": "NNNVD",
+      "forme_ext": "DNVVV",
+      "buts_attendus": [
+        1.16,
+        1.03
+      ],
+      "scores": [
+        [
+          "1-1",
+          14.4
+        ],
+        [
+          "0-0",
+          12.3
+        ],
+        [
+          "1-0",
+          11.9
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Sheffield Utd 1V 3N 1D, Middlesbrough 3V 1N 1D.",
+        "Middlesbrough encaisse peu.",
+        "Match équilibré (1,2 - 1,0 buts attendus)."
+      ]
+    },
+    "West Ham - Norwich": {
+      "heure": "2026-12-26T15:00:00Z",
+      "ligue": "Championship",
+      "dom": "West Ham",
+      "ext": "Norwich",
+      "logo_dom": "https://crests.football-data.org/563.png",
+      "logo_ext": "https://crests.football-data.org/68.png",
+      "forme_dom": "VNDVV",
+      "forme_ext": "NNNNV",
+      "buts_attendus": [
+        1.24,
+        1.58
+      ],
+      "scores": [
+        [
+          "1-1",
+          12.6
+        ],
+        [
+          "1-2",
+          9.2
+        ],
+        [
+          "0-1",
+          8.5
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : West Ham 3V 1N 1D, Norwich 1V 4N 0D.",
+        "Norwich marque plus que la moyenne.",
+        "Norwich est favori (1,6 but attendu contre 1,2) malgré le déplacement."
+      ]
+    },
+    "Preston NE - Derby County": {
+      "heure": "2026-12-26T15:00:00Z",
+      "ligue": "Championship",
+      "dom": "Preston NE",
+      "ext": "Derby County",
+      "logo_dom": "https://crests.football-data.org/1081.png",
+      "logo_ext": "https://crests.football-data.org/342.png",
+      "forme_dom": "NNDDN",
+      "forme_ext": "NNVVN",
+      "buts_attendus": [
+        1.48,
+        0.9
+      ],
+      "scores": [
+        [
+          "1-1",
+          13.3
+        ],
+        [
+          "1-0",
+          12.7
+        ],
+        [
+          "0-0",
+          10.3
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Preston NE 0V 3N 2D, Derby County 2V 3N 0D.",
+        "Derby County marque peu.",
+        "Preston NE est favori (1,5 but attendu contre 0,9), aidé par le terrain."
+      ]
+    },
+    "QPR - Bristol City": {
+      "heure": "2026-12-26T15:00:00Z",
+      "ligue": "Championship",
+      "dom": "QPR",
+      "ext": "Bristol City",
+      "logo_dom": "https://crests.football-data.org/69.png",
+      "logo_ext": "https://crests.football-data.org/387.png",
+      "forme_dom": "NDDVD",
+      "forme_ext": "DDDDD",
+      "buts_attendus": [
+        2.21,
+        0.79
+      ],
+      "scores": [
+        [
+          "2-0",
+          12.1
+        ],
+        [
+          "1-0",
+          10.3
+        ],
+        [
+          "2-1",
+          9.6
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : QPR 1V 1N 3D, Bristol City 0V 0N 5D.",
+        "QPR marque peu; Bristol City marque peu; Bristol City encaisse beaucoup.",
+        "QPR est favori (2,2 buts attendus contre 0,8), aidé par le terrain."
+      ]
+    },
+    "Tottenham - Bournemouth": {
+      "heure": "2026-12-26T15:00:00Z",
+      "ligue": "Premier League",
+      "dom": "Tottenham",
+      "ext": "Bournemouth",
+      "logo_dom": "https://crests.football-data.org/73.png",
+      "logo_ext": "https://crests.football-data.org/bournemouth.png",
+      "forme_dom": "VNNDD",
+      "forme_ext": "VNDDN",
+      "buts_attendus": [
+        1.2,
+        0.9
+      ],
+      "scores": [
+        [
+          "1-1",
+          14.3
+        ],
+        [
+          "1-0",
+          13.7
+        ],
+        [
+          "0-0",
+          13.4
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Tottenham 1V 2N 2D, Bournemouth 1V 2N 2D.",
+        "Tottenham encaisse peu; Bournemouth encaisse peu.",
+        "Tottenham est favori (1,2 but attendu contre 0,9), aidé par le terrain."
+      ]
+    },
+    "Portsmouth - Watford": {
+      "heure": "2026-12-26T15:00:00Z",
+      "ligue": "Championship",
+      "dom": "Portsmouth",
+      "ext": "Watford",
+      "logo_dom": "https://crests.football-data.org/325.png",
+      "logo_ext": "https://crests.football-data.org/346.png",
+      "forme_dom": "DDVDD",
+      "forme_ext": "NDNDV",
+      "buts_attendus": [
+        1.21,
+        0.83
+      ],
+      "scores": [
+        [
+          "1-0",
+          14.7
+        ],
+        [
+          "0-0",
+          14.1
+        ],
+        [
+          "1-1",
+          14.1
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Portsmouth 1V 0N 4D, Watford 1V 2N 2D.",
+        "Portsmouth marque peu; Portsmouth encaisse peu; Watford encaisse beaucoup.",
+        "Portsmouth est favori (1,2 but attendu contre 0,8), aidé par le terrain."
+      ]
+    },
+    "Everton - Sunderland": {
+      "heure": "2026-12-26T15:00:00Z",
+      "ligue": "Premier League",
+      "dom": "Everton",
+      "ext": "Sunderland",
+      "logo_dom": "https://crests.football-data.org/62.png",
+      "logo_ext": "https://crests.football-data.org/71.png",
+      "forme_dom": "NDNDD",
+      "forme_ext": "DDVNN",
+      "buts_attendus": [
+        1.21,
+        1.1
+      ],
+      "scores": [
+        [
+          "1-1",
+          14.3
+        ],
+        [
+          "0-0",
+          10.9
+        ],
+        [
+          "1-0",
+          10.9
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Everton 0V 2N 3D, Sunderland 1V 2N 2D.",
+        "Everton marque peu; Everton encaisse beaucoup; Sunderland marque peu.",
+        "Match équilibré (1,2 - 1,1 buts attendus)."
+      ]
+    },
+    "Cardiff - Millwall": {
+      "heure": "2026-12-26T15:00:00Z",
+      "ligue": "Championship",
+      "dom": "Cardiff",
+      "ext": "Millwall",
+      "logo_dom": "https://crests.football-data.org/715.png",
+      "logo_ext": "https://crests.football-data.org/384.png",
+      "forme_dom": "DVNVV",
+      "forme_ext": "DVNNN",
+      "buts_attendus": [
+        2.4,
+        1.48
+      ],
+      "scores": [
+        [
+          "2-1",
+          8.8
+        ],
+        [
+          "1-1",
+          7.9
+        ],
+        [
+          "3-1",
+          7.1
+        ]
+      ],
+      "explication": [
+        "Forme sur les 5 derniers matchs : Cardiff 3V 1N 1D, Millwall 1V 3N 1D.",
+        "Cardiff marque plus que la moyenne; Cardiff encaisse beaucoup; Millwall marque peu.",
+        "Cardiff est favori (2,4 buts attendus contre 1,5), aidé par le terrain."
+      ]
+    }
+  },
+  "combines": [
+    {
+      "taille": 2,
+      "proba": 78.9,
+      "cote_estimee": 1.27,
+      "selections": [
+        "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
+        "QPR - Bristol City : QPR ou nul (88.7 %)"
+      ]
+    },
+    {
+      "taille": 3,
+      "proba": 67.2,
+      "cote_estimee": 1.49,
+      "selections": [
+        "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
+        "QPR - Bristol City : QPR ou nul (88.7 %)",
+        "Portsmouth - Watford : Moins de 3,5 buts (85.1 %)"
+      ]
+    },
+    {
+      "taille": 4,
+      "proba": 56.4,
+      "cote_estimee": 1.77,
+      "selections": [
+        "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
+        "QPR - Bristol City : QPR ou nul (88.7 %)",
+        "Portsmouth - Watford : Moins de 3,5 buts (85.1 %)",
+        "Tottenham - Bournemouth : Moins de 3,5 buts (84.0 %)"
+      ]
+    },
+    {
+      "taille": 5,
+      "proba": 46.6,
+      "cote_estimee": 2.15,
+      "selections": [
+        "Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
+        "QPR - Bristol City : QPR ou nul (88.7 %)",
+        "Portsmouth - Watford : Moins de 3,5 buts (85.1 %)",
+        "Tottenham - Bournemouth : Moins de 3,5 buts (84.0 %)",
+        "Cardiff - Millwall : But en 1re mi-temps (82.5 %)"
+      ]
+    }
+  ],
   "couverture_selections": null,
-  "genere_le": "2026-12-25T03:54:58.572063+00:00",
+  "genere_le": "2026-12-26T03:54:37.529097+00:00",
   "combines_semaine": [
     {
       "taille": 10,
       "proba": 28.0,
       "cote_estimee": 3.57,
       "selections": [
-        "29/12 · Tottenham - Brighton Hove : Moins de 3,5 buts (89.9 %)",
+        "29/12 · Tottenham - Brighton Hove : Moins de 3,5 buts (89.8 %)",
         "29/12 · Millwall - Portsmouth : Moins de 3,5 buts (89.4 %)",
         "26/12 · Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
-        "28/12 · Gil Vicente - Arouca : Moins de 3,5 buts (88.0 %)",
+        "26/12 · QPR - Bristol City : QPR ou nul (88.7 %)",
+        "28/12 · Gil Vicente - Arouca : Moins de 3,5 buts (87.9 %)",
         "28/12 · Porto - CD Nacional : Porto ou nul (87.7 %)",
-        "26/12 · Fulham - Brighton Hove : Moins de 3,5 buts (87.6 %)",
-        "29/12 · West Brom - Preston NE : West Brom ou nul (87.5 %)",
         "27/12 · Coventry City - Chelsea : Plus de 1,5 buts (87.4 %)",
-        "29/12 · Norwich - Charlton : Norwich ou nul (87.2 %)",
-        "29/12 · Wrexham - Blackburn : Wrexham ou nul (86.8 %)"
+        "29/12 · West Brom - Preston NE : West Brom ou nul (87.4 %)",
+        "29/12 · Wrexham - Blackburn : Wrexham ou nul (86.8 %)",
+        "27/12 · Man United - Nottingham : Plus de 1,5 buts (86.5 %)"
       ]
     },
     {
@@ -4279,22 +6670,22 @@
       "proba": 20.8,
       "cote_estimee": 4.8,
       "selections": [
-        "29/12 · Tottenham - Brighton Hove : Moins de 3,5 buts (89.9 %)",
+        "29/12 · Tottenham - Brighton Hove : Moins de 3,5 buts (89.8 %)",
         "29/12 · Millwall - Portsmouth : Moins de 3,5 buts (89.4 %)",
         "26/12 · Bolton - Burnley : Plus de 1,5 buts (89.0 %)",
-        "28/12 · Gil Vicente - Arouca : Moins de 3,5 buts (88.0 %)",
+        "26/12 · QPR - Bristol City : QPR ou nul (88.7 %)",
+        "28/12 · Gil Vicente - Arouca : Moins de 3,5 buts (87.9 %)",
         "28/12 · Porto - CD Nacional : Porto ou nul (87.7 %)",
-        "26/12 · Fulham - Brighton Hove : Moins de 3,5 buts (87.6 %)",
-        "29/12 · West Brom - Preston NE : West Brom ou nul (87.5 %)",
         "27/12 · Coventry City - Chelsea : Plus de 1,5 buts (87.4 %)",
-        "29/12 · Norwich - Charlton : Norwich ou nul (87.2 %)",
+        "29/12 · West Brom - Preston NE : West Brom ou nul (87.4 %)",
         "29/12 · Wrexham - Blackburn : Wrexham ou nul (86.8 %)",
         "27/12 · Man United - Nottingham : Plus de 1,5 buts (86.5 %)",
+        "01/01 · Southampton - Cardiff : But en 1re mi-temps (86.3 %)",
         "28/12 · Marítimo - Braga : Plus de 1,5 buts (86.1 %)"
       ]
     }
   ],
   "combines_semaine_info": {
-    "matchs_eligibles": 35
+    "matchs_eligibles": 45
   }
 }
